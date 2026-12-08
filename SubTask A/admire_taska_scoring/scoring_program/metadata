@@ -1,0 +1,1 @@
+command: python3 task_a_scoring.py ../reference_data ../submission ../scores test
