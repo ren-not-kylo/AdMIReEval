@@ -1,32 +1,32 @@
-compound	rater1_1to5	rater2_1to5
-acid test	2	
-agony aunt	1	
-banana republic	1	
-beached whale	3	
-bear market	2	
-black box	4	
-brass ring	1	
-bull market	2	
-bun in the oven	2	
-close shave	4	
-devil's advocate	4	
-dirty word	4	
-elbow grease	3	
-eye candy	4	
-ghost town	3	
-green fingers	3	
-heart of gold	2	
-hot potato	1	
-lounge lizard	4	
-nest egg	2	
-night owl	4	
-piece of cake	1	
-pins and needles	3	
-pipe dream	3	
-private eye	4	
-rocket science	5	
-secret santa	5	
-shrinking violet	2	
-silver bullet	1	
-top dog	4	
-white hat	2	
+compound	rater1_1to5	rater2_1to5	rater3_1to5	avg_rating
+acid test	2	2	2	2
+agony aunt	1	3	3	2
+banana republic	1	1	2	1
+beached whale	3	4	2	3
+bear market	2	1	4	2
+black box	4	2	2	2
+brass ring	1	3	1	1
+bull market	2	2	4	2
+bun in the oven	2	3	5	3
+close shave	4	3	3	3
+devil's advocate	4	5	5	4
+dirty word	4	5	3	4
+elbow grease	3	2	4	3
+eye candy	4	3	5	4
+ghost town	3	2	5	3
+green fingers	3	2	3	2
+heart of gold	2	3	5	3
+hot potato	1	3	2	2
+lounge lizard	4	3	4	3
+nest egg	2	2	3	2
+night owl	4	2	5	3
+piece of cake	1	1	5	2
+pins and needles	3	2	4	3
+pipe dream	3	3	4	3
+private eye	4	3	3	3
+rocket science	5	3	3	3
+secret santa	5	3	4	4
+shrinking violet	2	2	1	1
+silver bullet	1	1	3	1
+top dog	4	4	4	4
+white hat	2	2	2	2
