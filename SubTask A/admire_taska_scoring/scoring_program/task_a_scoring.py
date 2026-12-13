@@ -16,8 +16,8 @@ from scipy.stats import spearmanr
 # Default I/O directories:
 root_dir = "~/admire_taska_scoring/"
 
-default_ref_dir = root_dir + "task_a/reference_data"
-default_pred_dir = root_dir + "task_a/"
+default_ref_dir = root_dir + "reference_data"
+default_pred_dir = root_dir
 default_score_dir = root_dir
 
 
