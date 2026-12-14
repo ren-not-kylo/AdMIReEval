@@ -60,3 +60,17 @@ def evaluate(predictions, items):
         for m in ["top1", "dcg", "spearman"]:
             out[f"{m}_{label}"] = round(float(part[m].mean()), 3)
     return out
+
+SHEET_NAME = "subtask_a_experiment_sample-j.tsv"
+
+
+def find_sheet(data):
+    """The Stream C sample sheet: next to train/test/xeval, or inside train/ (older layout), else searched for."""
+    data = Path(data)
+    for p in (data / SHEET_NAME, data / "train" / SHEET_NAME):
+        if p.exists():
+            return p
+    hits = sorted(data.rglob(SHEET_NAME))
+    if hits:
+        return hits[0]
+    raise FileNotFoundError(f"{SHEET_NAME} not found under {data}")

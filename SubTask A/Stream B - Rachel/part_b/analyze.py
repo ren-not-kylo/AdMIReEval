@@ -22,7 +22,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import binomtest, spearmanr, wilcoxon
 
-from admire_data import DCG_WEIGHTS, score_item
+from admire_data import DCG_WEIGHTS, find_sheet, score_item
 
 HERE = Path(__file__).resolve().parent
 CONDITIONS = ["original", "paraphrase", "sense_flip", "compound_only"]
@@ -56,7 +56,7 @@ def agreement(a, b):
 
 
 def load_sheet(data):
-    sheet = pd.read_csv(Path(data) / "train" / "subtask_a_experiment_sample-j.tsv", sep="\t")
+    sheet = pd.read_csv(find_sheet(data), sep="\t")
     sheet["item_id"] = "sheet:" + sheet["compound"]
     assert sheet["item_id"].is_unique
     return sheet

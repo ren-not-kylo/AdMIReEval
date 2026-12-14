@@ -22,17 +22,18 @@ on the first GPU run; run `--limit 2` first.
 ## Run the two models (about 30 minutes on one 16 GB or larger GPU)
 
 ```bash
+# run from inside part_b; "../.." is the SubTask A folder when part_b sits in SubTask A/Stream B - Rachel/
 pip install "transformers>=4.57" accelerate pillow pandas scipy torch
 pip install git+https://github.com/openai/CLIP.git     # only needed for the CLIP rows
 # pip install bitsandbytes                              # only with --load-4bit (a 16 GB card or smaller)
 
 # smoke test: 2 sheet items x 4 inputs x 5 images per model
-python run_scores.py --data "AdMIReEval/SubTask A" --models llava-1.5-7b qwen3-vl-8b --limit 2 --out /tmp/smoke
+python run_scores.py --data "../.." --models llava-1.5-7b qwen3-vl-8b --limit 2 --out ../smoke
 
 # full run: 31 items x 4 inputs x 5 images = 620 images per model; safe to stop and restart
-python run_scores.py --data "AdMIReEval/SubTask A" --models clip-vit-b32 llava-1.5-7b qwen3-vl-8b
+python run_scores.py --data "../.." --models clip-vit-b32 llava-1.5-7b qwen3-vl-8b
 
-python analyze.py --data "AdMIReEval/SubTask A"
+python analyze.py --data "../.."
 ```
 Add `--load-4bit` on a small GPU, or `--dtype float16` on a card without bfloat16. If you change the precision,
 use the same for both models and say so in the write-up. Then commit `scores/` (including `run_info.json`, which records

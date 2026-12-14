@@ -145,7 +145,7 @@ def _score_vlm(bundle, sentence, compound, image_paths):
     text = processor.apply_chat_template(messages, add_generation_prompt=True)
     scores = []
     for p in image_paths:
-        inputs = processor(images=[load_image(p)], text=[text], return_tensors="pt").to(model.device)
+        inputs = processor(images=[load_image(p)], text=[text], return_tensors="pt").to(model.device, model.dtype)  # moves tensors; casts only floating ones (pixel values) to the model precision
         with torch.no_grad():                      # one forward pass, no sampling: nothing is random
             logits = model(**inputs).logits[0, -1].float().cpu().numpy()
         scores.append(yes_no_score(logits, bundle["yes"], bundle["no"]))

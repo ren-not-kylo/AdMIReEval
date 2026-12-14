@@ -18,6 +18,7 @@ from pathlib import Path
 import pandas as pd
 
 import models
+from admire_data import find_sheet
 
 HERE = Path(__file__).resolve().parent
 VARIANTS = {"original": "sentence", "paraphrase": "paraphrase", "sense_flip": "sense_flip", "compound_only": None}
@@ -25,7 +26,7 @@ FIELDS = ["item_id", "model", "input_variant", "image_idx", "score", "image_name
 
 
 def sheet_path(data):
-    return Path(data) / "train" / "subtask_a_experiment_sample-j.tsv"
+    return find_sheet(data)
 
 
 def find_images(data):
