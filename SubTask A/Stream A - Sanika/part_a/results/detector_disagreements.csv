@@ -1,0 +1,65 @@
+compound,name,role,label,person_score
+night owl,61697797701.png,idiom_img,H,0.212230384349823
+night owl,93189810779.png,idiom_rel,H,0.5466814637184143
+heart of gold,78062290185.png,idiom_rel,H,0.0
+banana republic,54445954523.png,distractor,H,0.4281269311904907
+devil's advocate,45875492932.png,lit_img,H,0.6923337578773499
+pipe dream,02795863019.png,idiom_img,H,0.10043718665838242
+pipe dream,57336253001.png,lit_rel,H,0.0
+pipe dream,89899531949.png,lit_img,H,0.12301956862211227
+rocket science,05490541317.png,lit_img,H,0.050528816878795624
+ghost town,77229322693.png,lit_img,N,0.9976639747619629
+bull market,55188636806.png,idiom_img,H,0.4580638110637665
+flower child,27113356190.png,idiom_img,H,0.21045280992984772
+secret santa,43012219877.png,lit_img,H,0.2634483873844147
+secret santa,53937857464.png,lit_rel,H,0.11691629886627197
+close shave,15095694666.png,idiom_rel,H,0.38087254762649536
+close shave,61687169887.png,lit_img,H,0.23527979850769043
+close shave,89483662888.png,distractor,H,0.5173515677452087
+donkey work,20662025964.png,idiom_rel,H,0.0
+bear market,41056104334.png,idiom_img,H,0.5996564626693726
+bear market,81444958673.png,lit_rel,H,0.20286989212036133
+old flame,47140387353.png,distractor,H,0.5451294183731079
+black sheep,40244159873.png,idiom_rel,H,0.3979243338108063
+armchair critic,67127914712.png,distractor,H,0.3757977783679962
+gravy train,65809438894.png,idiom_img,H,0.166758194565773
+rat race,27816548474.png,idiom_img,H,0.3757782578468323
+rat race,28647406758.png,idiom_rel,H,0.17987996339797974
+love triangle,56377316808.png,distractor,H,0.2644965350627899
+acid test,02817176209.png,idiom_rel,H,0.4054587483406067
+acid test,76398012989.png,distractor,H,0.0
+bad apple,43074669652.png,idiom_rel,H,0.180914968252182
+pins and needles,69262707128.png,idiom_rel,H,0.5581039786338806
+bun in the oven,64309391652.png,distractor,H,0.0
+loan shark,32211216966.png,distractor,H,0.0
+loan shark,57469910132.png,lit_img,N,0.8798734545707703
+loan shark,91154880140.png,lit_rel,N,0.8518022894859314
+silver bullet,87765926961.png,idiom_img,H,0.20701627433300018
+brain surgery,14221797226.png,idiom_img,H,0.5127444267272949
+brain surgery,20059340578.png,lit_rel,H,0.19032731652259827
+brain surgery,77652241695.png,lit_img,H,0.24533414840698242
+red flag,49339545808.png,idiom_img,H,0.5962297916412354
+two-way street,77388092739.png,lit_rel,N,0.8434056639671326
+graveyard shift,11712779940.png,distractor,H,0.5440693497657776
+graveyard shift,50466267708.png,idiom_img,H,0.6735267639160156
+high life,49177713448.png,lit_img,H,0.40133097767829895
+pain in the neck,86378892255.png,idiom_img,H,0.25224047899246216
+pain in the neck,99595459963.png,lit_rel,H,0.05413956567645073
+guinea pig,05733696351.png,idiom_rel,H,0.05949946120381355
+guinea pig,14575503360.png,distractor,H,0.0
+cold turkey,53986444390.png,idiom_img,H,0.6518560647964478
+fancy dress,45389865852.png,distractor,H,0.5075649619102478
+party animal,08721273042.png,idiom_img,H,0.5805708169937134
+cold feet,92168331118.png,idiom_rel,H,0.07951734215021133
+couch potato,09002878437.png,idiom_img,H,0.0
+couch potato,84891772104.png,idiom_rel,H,0.0
+sour grapes,92101799580.png,idiom_img,H,0.5050435662269592
+act of god,81503831939.png,lit_rel,N,0.9737913608551025
+act of god,96149522237.png,idiom_rel,H,0.06092296168208122
+big wig,66170384579.png,distractor,H,0.48067507147789
+marching orders,91213056375.png,idiom_rel,H,0.6739135384559631
+best man,79689178430.png,lit_rel,H,0.20149490237236023
+big cheese,99012169162.png,lit_rel,H,0.2921028733253479
+hair of the dog,30816803108.png,idiom_img,H,0.07034590095281601
+thin ice,68558715707.png,idiom_rel,H,0.0
+big fish,28669494669.png,distractor,H,0.22144682705402374

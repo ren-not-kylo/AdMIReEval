@@ -1,0 +1,32 @@
+compound,images_found,sentence_in_official_data,gold_matches_official,compound_in_paraphrase,compound_in_sense_flip,sheet_flip_order_is_full_reversal,sheet_flip_order_puts_distractor_first,corrected_flip_matches_official_opposite_item,sense_flip_is_an_official_sentence,sentence_over_clip_limit,paraphrase_over_clip_limit,sense_flip_over_clip_limit
+elbow grease,True,True,True,True,True,False,False,True,True,False,False,False
+night owl,True,True,True,True,True,False,False,True,True,False,False,False
+heart of gold,True,True,True,True,True,False,False,True,True,False,False,False
+agony aunt,True,True,True,True,True,False,False,True,True,False,False,False
+shrinking violet,True,True,True,True,True,False,False,True,True,False,False,False
+banana republic,True,True,True,True,True,False,False,True,True,False,False,False
+private eye,True,True,True,True,True,False,False,True,True,False,False,False
+pipe dream,True,True,True,True,True,False,False,True,True,False,False,False
+rocket science,True,True,True,True,True,False,False,True,True,False,False,False
+nest egg,True,True,True,True,True,False,False,True,True,False,False,False
+bull market,True,True,True,True,True,False,False,True,True,False,False,False
+beached whale,True,True,True,True,True,False,False,True,True,False,False,False
+lounge lizard,True,True,True,True,True,False,False,True,True,False,False,False
+bear market,True,True,True,True,True,False,False,True,True,False,False,False
+white hat,True,True,True,True,True,False,False,True,True,False,False,False
+green fingers,True,True,True,True,True,False,False,True,True,False,False,False
+devil's advocate,True,True,True,True,True,False,False,True,True,False,False,False
+piece of cake,True,True,True,True,True,False,False,True,True,False,False,False
+brass ring,True,True,True,True,True,False,False,True,True,False,False,False
+ghost town,True,True,True,True,True,False,False,True,True,False,False,False
+secret santa,True,True,True,True,True,False,False,True,True,False,False,False
+dirty word,True,True,True,True,True,False,False,True,True,False,False,False
+close shave,True,True,True,True,True,False,False,True,True,False,False,False
+top dog,True,True,True,True,True,False,False,True,True,False,False,False
+eye candy,True,True,True,True,True,False,False,True,True,False,False,False
+hot potato,True,True,True,True,True,False,False,True,True,False,False,False
+black box,True,True,True,True,True,False,False,True,True,False,False,False
+acid test,True,True,True,True,True,False,False,True,True,False,False,False
+pins and needles,True,True,True,True,True,False,False,True,True,False,False,False
+bun in the oven,True,True,True,True,True,False,False,True,True,False,False,False
+silver bullet,True,True,True,True,True,False,False,True,True,False,False,False

@@ -1,0 +1,4 @@
+baseline,top1,dcg,spearman,n,top1_ci_low,top1_ci_high
+random ranking (exact expectation),0.2,2.359,0.0,31,,
+Stream A blind baseline: caption words only,0.484,,,31,0.323,0.677
+Stream A blind baseline: image features only (logistic regression),0.323,,,31,0.161,0.484

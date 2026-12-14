@@ -1,0 +1,4 @@
+target,accuracy,ci_low,ci_high,split_sd
+idiom_img,0.496,0.408,0.582,0.028
+lit_img,0.278,0.206,0.35,0.029
+distractor,0.232,0.166,0.302,0.03

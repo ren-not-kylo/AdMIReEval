@@ -1,0 +1,36 @@
+subset,method,n,top1_all,dcg_all,spearman_all,top1_idiomatic,dcg_idiomatic,spearman_idiomatic,top1_literal,dcg_literal,spearman_literal
+train (70),listed filename order,70.0,0.214,2.443,0.147,0.263,2.503,0.192,0.156,2.372,0.094
+train (70),random ranking,70.0,0.203,2.361,0.001,0.202,2.357,-0.002,0.205,2.366,0.005
+train (70),shortest caption,70.0,0.2,2.385,-0.031,0.237,2.437,0.029,0.156,2.323,-0.103
+train (70),longest caption,70.0,0.2,2.384,0.04,0.184,2.355,-0.024,0.219,2.419,0.116
+train (70),caption TF-IDF: seek idiom image,70.0,0.378,2.663,0.201,0.634,3.234,0.556,0.073,1.986,-0.22
+train (70),caption TF-IDF: seek literal image,70.0,0.154,2.207,-0.153,0.034,1.855,-0.433,0.297,2.625,0.179
+train (70),caption TF-IDF: distractor last,70.0,0.314,2.531,0.121,0.509,2.977,0.428,0.083,2.003,-0.243
+train (70),image colour+texture (logistic): seek idiom image,70.0,0.288,2.528,0.138,0.378,2.758,0.316,0.181,2.254,-0.074
+train (70),image colour+texture (logistic): seek literal image,70.0,0.189,2.251,-0.108,0.12,2.08,-0.245,0.272,2.455,0.055
+train (70),image colour+texture (logistic): distractor last,70.0,0.286,2.516,0.095,0.36,2.725,0.279,0.199,2.267,-0.123
+train (70),image colour+texture (forest): seek idiom image,70.0,0.267,2.498,0.128,0.363,2.725,0.297,0.153,2.228,-0.074
+train (70),image colour+texture (forest): seek literal image,70.0,0.171,2.287,-0.073,0.066,2.048,-0.211,0.297,2.57,0.09
+train (70),image colour+texture (forest): distractor last,70.0,0.27,2.504,0.144,0.32,2.632,0.262,0.211,2.352,0.004
+all sentences (185),listed filename order,185.0,0.205,2.364,0.017,0.269,2.434,0.058,0.141,2.293,-0.025
+all sentences (185),random ranking,185.0,0.201,2.36,0.001,0.202,2.361,0.001,0.2,2.359,0.002
+all sentences (185),shortest caption,185.0,0.2,2.366,-0.016,0.247,2.424,0.011,0.152,2.307,-0.042
+all sentences (185),longest caption,185.0,0.184,2.352,0.017,0.161,2.32,-0.014,0.207,2.384,0.049
+all sentences (185),caption TF-IDF: seek idiom image,185.0,0.31,2.54,0.131,0.561,3.132,0.497,0.057,1.941,-0.239
+all sentences (185),caption TF-IDF: seek literal image,185.0,0.168,2.284,-0.075,0.044,1.909,-0.361,0.293,2.663,0.215
+all sentences (185),caption TF-IDF: distractor last,185.0,0.267,2.477,0.106,0.423,2.866,0.354,0.11,2.085,-0.145
+all sentences (185),image colour+texture (logistic): seek idiom image,185.0,0.251,2.459,0.101,0.325,2.668,0.263,0.177,2.248,-0.064
+all sentences (185),image colour+texture (logistic): seek literal image,185.0,0.193,2.335,-0.029,0.124,2.121,-0.193,0.262,2.551,0.137
+all sentences (185),image colour+texture (logistic): distractor last,185.0,0.276,2.469,0.059,0.34,2.641,0.187,0.211,2.295,-0.07
+all sentences (185),image colour+texture (forest): seek idiom image,185.0,0.223,2.423,0.091,0.297,2.618,0.235,0.148,2.225,-0.054
+all sentences (185),image colour+texture (forest): seek literal image,185.0,0.176,2.324,-0.031,0.075,2.067,-0.209,0.278,2.584,0.149
+all sentences (185),image colour+texture (forest): distractor last,185.0,0.228,2.407,0.084,0.278,2.535,0.178,0.178,2.277,-0.011
+"test (15), fit on train",caption TF-IDF: idiom_img,15.0,0.2,2.4,0.113,0.25,2.743,0.362,0.143,2.007,-0.171
+"test (15), fit on train",caption TF-IDF: lit_img,15.0,0.267,2.379,0.0,0.125,1.981,-0.287,0.429,2.833,0.329
+"test (15), fit on train",caption TF-IDF: distractor,15.0,0.2,2.428,0.14,0.25,2.618,0.25,0.143,2.21,0.014
+"test (15), fit on train",image colour+texture (logistic): idiom_img,15.0,0.2,2.264,0.02,0.375,2.719,0.425,0.0,1.743,-0.443
+"test (15), fit on train",image colour+texture (logistic): lit_img,15.0,0.133,2.392,0.007,0.125,2.123,-0.287,0.143,2.699,0.343
+"test (15), fit on train",image colour+texture (logistic): distractor,15.0,0.2,2.464,0.12,0.375,2.74,0.25,0.0,2.149,-0.029
+"test (15), fit on train",image colour+texture (forest): idiom_img,15.0,0.133,2.378,0.18,0.25,2.786,0.5,0.0,1.913,-0.186
+"test (15), fit on train",image colour+texture (forest): lit_img,15.0,0.267,2.466,0.053,0.125,2.141,-0.237,0.429,2.837,0.386
+"test (15), fit on train",image colour+texture (forest): distractor,15.0,0.067,2.185,0.087,0.125,2.441,0.287,0.0,1.894,-0.143

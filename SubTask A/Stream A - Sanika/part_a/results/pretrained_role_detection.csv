@@ -1,0 +1,16 @@
+method,target,accuracy,ci_low,ci_high
+clip ViT-B/32 image,idiom_img,0.538,0.448,0.627
+clip ViT-B/32 image,lit_img,0.359,0.276,0.44
+clip ViT-B/32 image,distractor,0.353,0.272,0.434
+clip ViT-B/32 image relative to its set,idiom_img,0.538,0.444,0.628
+clip ViT-B/32 image relative to its set,lit_img,0.344,0.262,0.428
+clip ViT-B/32 image relative to its set,distractor,0.36,0.279,0.439
+clip ViT-B/32 image odd one out,distractor,0.34,0.25,0.43
+resnet50,idiom_img,0.4,0.32,0.492
+resnet50,lit_img,0.301,0.226,0.381
+resnet50,distractor,0.328,0.251,0.401
+resnet50 relative to its set,idiom_img,0.404,0.32,0.494
+resnet50 relative to its set,lit_img,0.295,0.219,0.376
+resnet50 relative to its set,distractor,0.327,0.248,0.404
+resnet50 odd one out,distractor,0.32,0.23,0.41
+detector: pick an image with a person,idiom_img,0.369,0.316,0.424

@@ -1,0 +1,6 @@
+method,target,accuracy,ci_low,ci_high
+odd one out: colour histogram,distractor,0.25,0.17,0.34
+odd one out: 16x16 thumbnail,distractor,0.3,0.21,0.39
+odd one out: edge shapes (HOG),distractor,0.31,0.22,0.4
+odd one out: all three,distractor,0.29,0.2,0.38
+odd one out: captions (for contrast),distractor,0.35,0.26,0.44

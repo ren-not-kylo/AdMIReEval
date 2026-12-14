@@ -1,0 +1,21 @@
+items,condition,n,top1_correct,top1,top1_ci_low,top1_ci_high,dcg,spearman_with_gold,same_top_as_original,agreement_with_original,lost,gained,mcnemar_p,wilcoxon_p,right_in_both_senses
+all items,original,31,15,0.484,0.323,0.645,2.94,0.506,,,,,,,
+all items,paraphrase,31,14,0.452,0.29,0.613,2.9,0.471,25.0,0.929,3.0,2.0,1.0,0.4627,
+all items,sense_flip,31,17,0.548,0.387,0.71,2.909,0.406,11.0,0.406,,,,,5.0
+all items,compound_only,31,14,0.452,0.29,0.613,2.759,0.419,17.0,0.655,4.0,3.0,1.0,0.0824,
+idiomatic,original,15,3,0.2,0.0,0.4,2.564,0.327,,,,,,,
+idiomatic,paraphrase,15,4,0.267,0.067,0.533,2.555,0.273,13.0,0.92,0.0,1.0,1.0,0.4452,
+idiomatic,sense_flip,15,12,0.8,0.6,1.0,3.401,0.74,5.0,0.347,,,,,1.0
+idiomatic,compound_only,15,2,0.133,0.0,0.333,2.209,0.167,7.0,0.62,1.0,0.0,1.0,0.0631,
+literal,original,16,12,0.75,0.5,0.938,3.292,0.675,,,,,,,
+literal,paraphrase,16,10,0.625,0.375,0.875,3.224,0.656,12.0,0.937,3.0,1.0,0.625,0.7532,
+literal,sense_flip,16,5,0.312,0.125,0.562,2.448,0.094,6.0,0.462,,,,,4.0
+literal,compound_only,16,12,0.75,0.5,0.938,3.274,0.656,10.0,0.687,3.0,3.0,1.0,0.48,
+CLIP right on original,original,15,15,1.0,1.0,1.0,3.591,0.753,,,,,,,
+CLIP right on original,paraphrase,15,12,0.8,0.6,1.0,3.401,0.64,12.0,0.927,3.0,0.0,0.25,0.0277,
+CLIP right on original,sense_flip,15,5,0.333,0.133,0.6,2.539,0.133,6.0,0.367,,,,,5.0
+CLIP right on original,compound_only,15,11,0.733,0.533,0.933,3.238,0.56,11.0,0.793,4.0,0.0,0.125,0.0093,
+paraphrase keeps compound,original,30,14,0.467,0.3,0.633,2.921,0.493,,,,,,,
+paraphrase keeps compound,paraphrase,30,13,0.433,0.267,0.6,2.88,0.457,24.0,0.927,3.0,2.0,1.0,0.4627,
+paraphrase keeps compound,sense_flip,30,17,0.567,0.4,0.733,2.926,0.407,10.0,0.397,,,,,5.0
+paraphrase keeps compound,compound_only,30,14,0.467,0.3,0.633,2.787,0.423,17.0,0.663,3.0,3.0,1.0,0.1225,

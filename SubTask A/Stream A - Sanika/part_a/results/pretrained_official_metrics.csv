@@ -1,0 +1,25 @@
+method,subset,n,top1_all,dcg_all,spearman_all,top1_idiomatic,dcg_idiomatic,spearman_idiomatic,top1_literal,dcg_literal,spearman_literal
+clip ViT-B/32 image: idiom_img,train (70),70.0,0.349,2.582,0.166,0.634,3.19,0.552,0.009,1.859,-0.292
+clip ViT-B/32 image: idiom_img,all sentences (185),185.0,0.298,2.522,0.132,0.544,3.12,0.513,0.049,1.917,-0.253
+clip ViT-B/32 image: lit_img,train (70),70.0,0.182,2.253,-0.133,0.046,1.835,-0.47,0.344,2.749,0.269
+clip ViT-B/32 image: lit_img,all sentences (185),185.0,0.197,2.349,-0.043,0.046,1.887,-0.388,0.35,2.816,0.305
+clip ViT-B/32 image: distractor,train (70),70.0,0.281,2.48,0.121,0.458,2.895,0.441,0.072,1.988,-0.259
+clip ViT-B/32 image: distractor,all sentences (185),185.0,0.291,2.524,0.162,0.466,2.938,0.419,0.114,2.106,-0.097
+clip ViT-B/32 image relative to its set: idiom_img,train (70),70.0,0.339,2.573,0.168,0.623,3.182,0.559,0.003,1.85,-0.296
+clip ViT-B/32 image relative to its set: idiom_img,all sentences (185),185.0,0.296,2.525,0.139,0.54,3.122,0.517,0.049,1.921,-0.244
+clip ViT-B/32 image relative to its set: lit_img,train (70),70.0,0.178,2.244,-0.132,0.046,1.822,-0.478,0.334,2.747,0.278
+clip ViT-B/32 image relative to its set: lit_img,all sentences (185),185.0,0.187,2.338,-0.043,0.04,1.876,-0.389,0.335,2.805,0.307
+clip ViT-B/32 image relative to its set: distractor,train (70),70.0,0.271,2.471,0.123,0.45,2.888,0.444,0.059,1.974,-0.257
+clip ViT-B/32 image relative to its set: distractor,all sentences (185),185.0,0.287,2.525,0.166,0.465,2.946,0.426,0.108,2.1,-0.096
+resnet50: idiom_img,train (70),70.0,0.236,2.505,0.191,0.425,2.996,0.501,0.011,1.923,-0.177
+resnet50: idiom_img,all sentences (185),185.0,0.219,2.452,0.137,0.403,2.982,0.488,0.033,1.917,-0.217
+resnet50: lit_img,train (70),70.0,0.152,2.231,-0.12,0.022,1.813,-0.442,0.306,2.727,0.262
+resnet50: lit_img,all sentences (185),185.0,0.163,2.311,-0.04,0.022,1.857,-0.372,0.306,2.77,0.296
+resnet50: distractor,train (70),70.0,0.208,2.396,0.075,0.284,2.61,0.246,0.117,2.141,-0.129
+resnet50: distractor,all sentences (185),185.0,0.22,2.442,0.126,0.309,2.679,0.28,0.13,2.201,-0.031
+resnet50 relative to its set: idiom_img,train (70),70.0,0.233,2.509,0.192,0.428,3.008,0.501,0.002,1.917,-0.175
+resnet50 relative to its set: idiom_img,all sentences (185),185.0,0.218,2.449,0.13,0.403,2.978,0.481,0.032,1.914,-0.224
+resnet50 relative to its set: lit_img,train (70),70.0,0.142,2.218,-0.127,0.017,1.786,-0.467,0.29,2.731,0.276
+resnet50 relative to its set: lit_img,all sentences (185),185.0,0.16,2.309,-0.037,0.023,1.846,-0.383,0.299,2.778,0.312
+resnet50 relative to its set: distractor,train (70),70.0,0.211,2.389,0.063,0.302,2.632,0.24,0.102,2.101,-0.146
+resnet50 relative to its set: distractor,all sentences (185),185.0,0.225,2.447,0.121,0.329,2.717,0.291,0.121,2.175,-0.051

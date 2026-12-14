@@ -1,0 +1,25 @@
+method,target,accuracy,ci_low,ci_high
+colour histogram (logistic),idiom_img,0.425,0.34,0.514
+colour histogram (logistic),lit_img,0.259,0.194,0.324
+colour histogram (logistic),distractor,0.293,0.217,0.369
+colour histogram (forest),idiom_img,0.404,0.322,0.488
+colour histogram (forest),lit_img,0.174,0.126,0.224
+colour histogram (forest),distractor,0.334,0.258,0.41
+16x16 thumbnail (logistic),idiom_img,0.304,0.232,0.378
+16x16 thumbnail (logistic),lit_img,0.183,0.129,0.24
+16x16 thumbnail (logistic),distractor,0.237,0.176,0.3
+16x16 thumbnail (forest),idiom_img,0.316,0.24,0.4
+16x16 thumbnail (forest),lit_img,0.19,0.14,0.24
+16x16 thumbnail (forest),distractor,0.282,0.206,0.358
+edge shapes (HOG) (logistic),idiom_img,0.326,0.253,0.404
+edge shapes (HOG) (logistic),lit_img,0.251,0.188,0.32
+edge shapes (HOG) (logistic),distractor,0.256,0.19,0.326
+edge shapes (HOG) (forest),idiom_img,0.348,0.268,0.43
+edge shapes (HOG) (forest),lit_img,0.366,0.29,0.442
+edge shapes (HOG) (forest),distractor,0.324,0.248,0.402
+all three (logistic),idiom_img,0.336,0.263,0.409
+all three (logistic),lit_img,0.302,0.234,0.373
+all three (logistic),distractor,0.242,0.183,0.306
+all three (forest),idiom_img,0.36,0.28,0.444
+all three (forest),lit_img,0.26,0.2,0.322
+all three (forest),distractor,0.31,0.234,0.386

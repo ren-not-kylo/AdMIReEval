@@ -1,0 +1,4 @@
+subset,n,top1_all,dcg_all,spearman_all,top1_idiomatic,dcg_idiomatic,spearman_idiomatic,top1_literal,dcg_literal,spearman_literal
+train (70),70.0,0.241,2.449,0.08,0.36,2.803,0.348,0.101,2.028,-0.239
+test (15),15.0,0.225,2.39,-0.011,0.323,2.716,0.163,0.112,2.018,-0.21
+all sentences (185),185.0,0.232,2.423,0.048,0.36,2.81,0.323,0.104,2.031,-0.23

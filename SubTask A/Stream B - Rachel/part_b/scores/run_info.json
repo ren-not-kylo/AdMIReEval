@@ -1,0 +1,21 @@
+{
+  "models": {
+    "clip-vit-b32": {
+      "model": "clip-vit-b32",
+      "kind": "clip",
+      "clip_name": "ViT-B/32"
+    }
+  },
+  "prompt_sentence": "Sentence: {sentence}\nDoes this image show the meaning of '{compound}' as used in this sentence? Answer Yes or No.",
+  "prompt_compound_only": "Does this image show the meaning of '{compound}'? Answer Yes or No.",
+  "image_side_px": 448,
+  "seed": 0,
+  "variants": {
+    "original": "sentence",
+    "paraphrase": "paraphrase",
+    "sense_flip": "sense_flip",
+    "compound_only": null
+  },
+  "python": "3.13.18",
+  "torch": "2.15.0+cu132"
+}

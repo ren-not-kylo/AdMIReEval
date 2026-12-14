@@ -1,0 +1,5 @@
+model,condition,n,top1_correct,top1,top1_ci_low,top1_ci_high,dcg,spearman
+clip-vit-b32,original,31,15,0.484,0.323,0.645,2.94,0.506
+clip-vit-b32,paraphrase,31,14,0.452,0.29,0.613,2.9,0.471
+clip-vit-b32,sense_flip,31,17,0.548,0.387,0.71,2.909,0.406
+clip-vit-b32,compound_only,31,14,0.452,0.29,0.613,2.759,0.419

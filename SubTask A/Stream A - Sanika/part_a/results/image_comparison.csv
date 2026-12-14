@@ -1,0 +1,21 @@
+compared by,odd one out is,accuracy,ci_low,ci_high,split_sd
+colour histogram,distractor,0.15,0.09,0.22,0.0
+colour histogram,idiom_img,0.27,0.18,0.36,0.0
+colour histogram,lit_img,0.22,0.14,0.3,0.0
+colour histogram,idiom_rel,0.16,0.09,0.24,0.0
+colour histogram,lit_rel,0.2,0.13,0.28,0.0
+colour+texture features,distractor,0.28,0.2,0.37,0.0
+colour+texture features,idiom_img,0.18,0.11,0.26,0.0
+colour+texture features,lit_img,0.18,0.11,0.26,0.0
+colour+texture features,idiom_rel,0.15,0.09,0.22,0.0
+colour+texture features,lit_rel,0.21,0.13,0.29,0.0
+layout (32x32 greyscale),distractor,0.17,0.1,0.24,0.0
+layout (32x32 greyscale),idiom_img,0.39,0.29,0.49,0.0
+layout (32x32 greyscale),lit_img,0.11,0.05,0.18,0.0
+layout (32x32 greyscale),idiom_rel,0.14,0.08,0.21,0.0
+layout (32x32 greyscale),lit_rel,0.19,0.11,0.27,0.0
+caption wording (TF-IDF),distractor,0.43,0.33,0.53,0.0
+caption wording (TF-IDF),idiom_img,0.16,0.09,0.24,0.0
+caption wording (TF-IDF),lit_img,0.08,0.03,0.14,0.0
+caption wording (TF-IDF),idiom_rel,0.16,0.09,0.23,0.0
+caption wording (TF-IDF),lit_rel,0.17,0.1,0.25,0.0

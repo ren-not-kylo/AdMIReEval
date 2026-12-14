@@ -1,0 +1,9 @@
+model,condition,sense,n,top1_correct,top1,top1_ci_low,top1_ci_high,dcg
+clip-vit-b32,original,idiomatic,15,3,0.2,0.0,0.4,2.564
+clip-vit-b32,original,literal,16,12,0.75,0.5,0.938,3.292
+clip-vit-b32,paraphrase,idiomatic,15,4,0.267,0.067,0.533,2.555
+clip-vit-b32,paraphrase,literal,16,10,0.625,0.375,0.875,3.224
+clip-vit-b32,sense_flip,idiomatic,15,12,0.8,0.6,1.0,3.401
+clip-vit-b32,sense_flip,literal,16,5,0.312,0.125,0.562,2.448
+clip-vit-b32,compound_only,idiomatic,15,2,0.133,0.0,0.333,2.209
+clip-vit-b32,compound_only,literal,16,12,0.75,0.5,0.938,3.274

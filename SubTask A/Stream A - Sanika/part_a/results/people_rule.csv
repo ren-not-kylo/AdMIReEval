@@ -1,0 +1,4 @@
+method,target,accuracy,ci_low,ci_high,split_sd
+count people words,idiom_img,0.421,0.335,0.512,0.02
+count people words,lit_img,0.135,0.08,0.196,0.016
+count people words,distractor,0.119,0.068,0.177,0.016

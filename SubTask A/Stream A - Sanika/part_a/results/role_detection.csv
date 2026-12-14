@@ -1,0 +1,16 @@
+method,target,accuracy,ci_low,ci_high,split_sd
+shortest caption,idiom_img,0.22,0.14,0.3,0.0
+longest caption,idiom_img,0.18,0.11,0.26,0.0
+caption TF-IDF,idiom_img,0.542,0.454,0.63,0.028
+image colour+texture (logistic),idiom_img,0.334,0.259,0.413,0.02
+image colour+texture (forest),idiom_img,0.3,0.232,0.368,0.034
+shortest caption,lit_img,0.15,0.09,0.22,0.0
+longest caption,lit_img,0.22,0.14,0.3,0.0
+caption TF-IDF,lit_img,0.288,0.216,0.359,0.023
+image colour+texture (logistic),lit_img,0.254,0.185,0.326,0.025
+image colour+texture (forest),lit_img,0.28,0.214,0.344,0.03
+shortest caption,distractor,0.19,0.12,0.27,0.0
+longest caption,distractor,0.13,0.07,0.2,0.0
+caption TF-IDF,distractor,0.266,0.196,0.338,0.032
+image colour+texture (logistic),distractor,0.255,0.188,0.322,0.023
+image colour+texture (forest),distractor,0.297,0.236,0.361,0.04
