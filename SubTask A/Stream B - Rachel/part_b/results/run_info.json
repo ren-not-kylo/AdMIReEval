@@ -1,0 +1,59 @@
+{
+  "models": {
+    "llava-1.5-7b": {
+      "model": "llava-1.5-7b",
+      "kind": "vlm",
+      "hf": "llava-hf/llava-1.5-7b-hf",
+      "cls": "LlavaForConditionalGeneration",
+      "revision": null,
+      "dtype": "float16",
+      "load_4bit": true,
+      "yes_token_ids": [
+        8241,
+        3869,
+        3582,
+        4874
+      ],
+      "no_token_ids": [
+        3782,
+        1939,
+        1217,
+        694
+      ]
+    },
+    "qwen3-vl-8b": {
+      "model": "qwen3-vl-8b",
+      "kind": "vlm",
+      "hf": "Qwen/Qwen3-VL-8B-Instruct",
+      "cls": "Qwen3VLForConditionalGeneration",
+      "revision": null,
+      "dtype": "float16",
+      "load_4bit": true,
+      "yes_token_ids": [
+        9454,
+        7414,
+        9693,
+        9834
+      ],
+      "no_token_ids": [
+        2753,
+        2308,
+        2152,
+        902
+      ]
+    }
+  },
+  "prompt_sentence": "Sentence: {sentence}\nDoes this image show the meaning of '{compound}' as used in this sentence? Answer Yes or No.",
+  "prompt_compound_only": "Does this image show the meaning of '{compound}'? Answer Yes or No.",
+  "image_side_px": 448,
+  "seed": 0,
+  "variants": {
+    "original": "sentence",
+    "paraphrase": "paraphrase",
+    "sense_flip": "sense_flip",
+    "compound_only": null
+  },
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1"
+}

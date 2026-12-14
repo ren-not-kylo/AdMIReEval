@@ -1,0 +1,2 @@
+baseline,top1,dcg,spearman,n
+random ranking (exact expectation),0.2,2.359,0.0,31

@@ -1,0 +1,621 @@
+item_id,model,input_variant,image_idx,score,image_name,text
+sheet:elbow grease,qwen3-vl-8b,original,0,-2.187499874377991,35234427395.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,qwen3-vl-8b,original,1,1.5625001422139562,39938261459.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,qwen3-vl-8b,original,2,3.468750039932303,53378381715.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,qwen3-vl-8b,original,3,-11.343749988719857,54879908369.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,qwen3-vl-8b,original,4,-0.34374989766888575,74852536462.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,qwen3-vl-8b,paraphrase,0,-3.0937498678979267,35234427395.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,qwen3-vl-8b,paraphrase,1,2.781250174390557,39938261459.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,qwen3-vl-8b,paraphrase,2,4.968750035164675,53378381715.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,qwen3-vl-8b,paraphrase,3,-11.874999988722479,54879908369.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,qwen3-vl-8b,paraphrase,4,4.937500039733862,74852536462.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,qwen3-vl-8b,sense_flip,0,-1.656249878741022,35234427395.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,qwen3-vl-8b,sense_flip,1,-5.124999841874157,39938261459.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,qwen3-vl-8b,sense_flip,2,-0.6249999515703593,53378381715.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,qwen3-vl-8b,sense_flip,3,-11.499999990814587,54879908369.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,qwen3-vl-8b,sense_flip,4,2.5312500601164416,74852536462.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,qwen3-vl-8b,compound_only,0,4.812500121902083,35234427395.png,elbow grease
+sheet:elbow grease,qwen3-vl-8b,compound_only,1,6.812500105533687,39938261459.png,elbow grease
+sheet:elbow grease,qwen3-vl-8b,compound_only,2,8.71875004620626,53378381715.png,elbow grease
+sheet:elbow grease,qwen3-vl-8b,compound_only,3,-13.843749956037804,54879908369.png,elbow grease
+sheet:elbow grease,qwen3-vl-8b,compound_only,4,3.2812502515680535,74852536462.png,elbow grease
+sheet:night owl,qwen3-vl-8b,original,0,6.781250004337892,00982495584.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,qwen3-vl-8b,original,1,5.031250015657001,61697797701.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,qwen3-vl-8b,original,2,-1.2499999838530442,89375227504.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,qwen3-vl-8b,original,3,-3.3124999414338347,93189810779.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,qwen3-vl-8b,original,4,-11.124999911379874,93541983868.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,qwen3-vl-8b,paraphrase,0,7.031250006524857,00982495584.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,qwen3-vl-8b,paraphrase,1,5.250000009843966,61697797701.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,qwen3-vl-8b,paraphrase,2,-1.1562499775458903,89375227504.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,qwen3-vl-8b,paraphrase,3,-1.1249999515304552,93189810779.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,qwen3-vl-8b,paraphrase,4,-9.09374995995686,93541983868.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,qwen3-vl-8b,sense_flip,0,-1.2812499753201791,00982495584.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,qwen3-vl-8b,sense_flip,1,-2.312499970275738,61697797701.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,qwen3-vl-8b,sense_flip,2,-4.874999986132579,89375227504.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,qwen3-vl-8b,sense_flip,3,-7.406249981929648,93189810779.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,qwen3-vl-8b,sense_flip,4,-14.124999977756445,93541983868.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,qwen3-vl-8b,compound_only,0,7.750000065688127,00982495584.png,night owl
+sheet:night owl,qwen3-vl-8b,compound_only,1,9.562500021202595,61697797701.png,night owl
+sheet:night owl,qwen3-vl-8b,compound_only,2,-5.624999831202501,89375227504.png,night owl
+sheet:night owl,qwen3-vl-8b,compound_only,3,-7.062499887805494,93189810779.png,night owl
+sheet:night owl,qwen3-vl-8b,compound_only,4,-15.437499952668823,93541983868.png,night owl
+sheet:heart of gold,qwen3-vl-8b,original,0,0.28125002294726187,54240592941.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,qwen3-vl-8b,original,1,-6.218749934601135,78062290185.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,qwen3-vl-8b,original,2,-3.4999999288257797,86137977215.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,qwen3-vl-8b,original,3,-12.515624878373199,90660547751.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,qwen3-vl-8b,original,4,2.7187500395671407,92088849364.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,qwen3-vl-8b,paraphrase,0,-2.5624999682826015,54240592941.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,qwen3-vl-8b,paraphrase,1,-5.312499943083452,78062290185.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,qwen3-vl-8b,paraphrase,2,-8.468749954179458,86137977215.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,qwen3-vl-8b,paraphrase,3,-11.499999905017361,90660547751.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,qwen3-vl-8b,paraphrase,4,1.6250000356783119,92088849364.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,qwen3-vl-8b,sense_flip,0,-11.406249979353,54240592941.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,qwen3-vl-8b,sense_flip,1,-9.531249951784147,78062290185.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,qwen3-vl-8b,sense_flip,2,-6.7812499682369065,86137977215.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,qwen3-vl-8b,sense_flip,3,-15.906249966342166,90660547751.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,qwen3-vl-8b,sense_flip,4,-7.062499957168043,92088849364.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,qwen3-vl-8b,compound_only,0,-3.031249913769443,54240592941.png,heart of gold
+sheet:heart of gold,qwen3-vl-8b,compound_only,1,5.031250111629667,78062290185.png,heart of gold
+sheet:heart of gold,qwen3-vl-8b,compound_only,2,12.281250017011978,86137977215.png,heart of gold
+sheet:heart of gold,qwen3-vl-8b,compound_only,3,-6.312499666529483,90660547751.png,heart of gold
+sheet:heart of gold,qwen3-vl-8b,compound_only,4,4.343750290273384,92088849364.png,heart of gold
+sheet:agony aunt,qwen3-vl-8b,original,0,-14.328124948121303,02512838127.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,qwen3-vl-8b,original,1,-3.68749993039129,32964421720.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,qwen3-vl-8b,original,2,-13.640624946966028,57658144685.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,qwen3-vl-8b,original,3,-12.062499928668366,83600499282.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,qwen3-vl-8b,original,4,-6.343749946248174,92533456778.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,qwen3-vl-8b,paraphrase,0,-13.078124941229301,02512838127.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,qwen3-vl-8b,paraphrase,1,-2.687499938530671,32964421720.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,qwen3-vl-8b,paraphrase,2,-12.562499944094093,57658144685.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,qwen3-vl-8b,paraphrase,3,-10.499999921474753,83600499282.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,qwen3-vl-8b,paraphrase,4,-5.03124995121771,92533456778.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,qwen3-vl-8b,sense_flip,0,-17.06249993061589,02512838127.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,qwen3-vl-8b,sense_flip,1,-15.921874926869002,32964421720.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,qwen3-vl-8b,sense_flip,2,-17.31249995879549,57658144685.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,qwen3-vl-8b,sense_flip,3,-16.7499999454633,83600499282.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,qwen3-vl-8b,sense_flip,4,-16.843749942513867,92533456778.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,qwen3-vl-8b,compound_only,0,-11.656249756459452,02512838127.png,agony aunt
+sheet:agony aunt,qwen3-vl-8b,compound_only,1,-11.859374555203129,32964421720.png,agony aunt
+sheet:agony aunt,qwen3-vl-8b,compound_only,2,-8.53124975203039,57658144685.png,agony aunt
+sheet:agony aunt,qwen3-vl-8b,compound_only,3,-4.781249703443073,83600499282.png,agony aunt
+sheet:agony aunt,qwen3-vl-8b,compound_only,4,-8.281249686745078,92533456778.png,agony aunt
+sheet:shrinking violet,qwen3-vl-8b,original,0,-10.3749999185126,11844321898.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,qwen3-vl-8b,original,1,-5.7812498412473445,45394842176.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,qwen3-vl-8b,original,2,-9.562499569104965,68016869942.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,qwen3-vl-8b,original,3,-9.296874682685054,77861539717.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,qwen3-vl-8b,original,4,-13.124999803088148,97482048489.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,qwen3-vl-8b,paraphrase,0,-6.499999941799054,11844321898.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,qwen3-vl-8b,paraphrase,1,-2.624999895866594,45394842176.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,qwen3-vl-8b,paraphrase,2,-9.765624597487939,68016869942.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,qwen3-vl-8b,paraphrase,3,-7.437499711000079,77861539717.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,qwen3-vl-8b,paraphrase,4,-11.515624798053384,97482048489.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,qwen3-vl-8b,sense_flip,0,-11.31249997872743,11844321898.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,qwen3-vl-8b,sense_flip,1,-7.8124999366690915,45394842176.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,qwen3-vl-8b,sense_flip,2,-14.437499944902125,68016869942.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,qwen3-vl-8b,sense_flip,3,-12.124999920486765,77861539717.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,qwen3-vl-8b,sense_flip,4,-15.296874966390497,97482048489.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,qwen3-vl-8b,compound_only,0,-3.531249207277625,11844321898.png,shrinking violet
+sheet:shrinking violet,qwen3-vl-8b,compound_only,1,-1.9687489182249394,45394842176.png,shrinking violet
+sheet:shrinking violet,qwen3-vl-8b,compound_only,2,-6.781249559558631,68016869942.png,shrinking violet
+sheet:shrinking violet,qwen3-vl-8b,compound_only,3,-1.9374996220646423,77861539717.png,shrinking violet
+sheet:shrinking violet,qwen3-vl-8b,compound_only,4,-15.2343748751233,97482048489.png,shrinking violet
+sheet:banana republic,qwen3-vl-8b,original,0,-4.468749809148122,09384622843.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,original,1,-10.031249869521986,14331448769.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,original,2,-4.781249873562125,42960735833.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,original,3,-13.468749827667107,54445954523.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,original,4,-5.093749873010189,59540059198.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,paraphrase,0,-4.156249763587304,09384622843.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,paraphrase,1,-8.718749861527094,14331448769.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,paraphrase,2,-3.7187498697972288,42960735833.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,paraphrase,3,-13.328124844414575,54445954523.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,paraphrase,4,-3.7812498697809858,59540059198.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,qwen3-vl-8b,sense_flip,0,-8.562499919727522,09384622843.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,qwen3-vl-8b,sense_flip,1,-10.624999951299692,14331448769.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,qwen3-vl-8b,sense_flip,2,0.5625000736403436,42960735833.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,qwen3-vl-8b,sense_flip,3,-13.859374964037514,54445954523.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,qwen3-vl-8b,sense_flip,4,4.968750017565334,59540059198.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,qwen3-vl-8b,compound_only,0,-6.968749740043187,09384622843.png,banana republic
+sheet:banana republic,qwen3-vl-8b,compound_only,1,-14.765624893239632,14331448769.png,banana republic
+sheet:banana republic,qwen3-vl-8b,compound_only,2,-12.484374799344277,42960735833.png,banana republic
+sheet:banana republic,qwen3-vl-8b,compound_only,3,-15.781249909361122,54445954523.png,banana republic
+sheet:banana republic,qwen3-vl-8b,compound_only,4,-6.687499016461871,59540059198.png,banana republic
+sheet:private eye,qwen3-vl-8b,original,0,-14.468749790034312,37448041335.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,qwen3-vl-8b,original,1,-13.56249995191034,42541218123.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,qwen3-vl-8b,original,2,-11.718749969003369,66264001169.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,qwen3-vl-8b,original,3,-5.374999898004177,86990947307.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,qwen3-vl-8b,original,4,-16.156249967942408,95762945875.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,qwen3-vl-8b,paraphrase,0,-14.515624856839441,37448041335.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,qwen3-vl-8b,paraphrase,1,-14.99999997037385,42541218123.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,qwen3-vl-8b,paraphrase,2,-13.96874997440517,66264001169.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,qwen3-vl-8b,paraphrase,3,-6.062499909252992,86990947307.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,qwen3-vl-8b,paraphrase,4,-15.968749975445558,95762945875.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,qwen3-vl-8b,sense_flip,0,-12.37499994547072,37448041335.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,qwen3-vl-8b,sense_flip,1,-11.187499945257379,42541218123.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,qwen3-vl-8b,sense_flip,2,-9.531249970077639,66264001169.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,qwen3-vl-8b,sense_flip,3,-6.218749949905231,86990947307.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,qwen3-vl-8b,sense_flip,4,-13.562499962665157,95762945875.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,qwen3-vl-8b,compound_only,0,-10.40624952554468,37448041335.png,private eye
+sheet:private eye,qwen3-vl-8b,compound_only,1,-9.312499418400073,42541218123.png,private eye
+sheet:private eye,qwen3-vl-8b,compound_only,2,-7.749999786162384,66264001169.png,private eye
+sheet:private eye,qwen3-vl-8b,compound_only,3,3.0625001471081745,86990947307.png,private eye
+sheet:private eye,qwen3-vl-8b,compound_only,4,-12.546874745950465,95762945875.png,private eye
+sheet:pipe dream,qwen3-vl-8b,original,0,-0.37499994524802815,02795863019.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,original,1,-6.249999935358311,41486582831.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,original,2,0.5625001074266507,57336253001.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,original,3,-15.499999948031714,75172836336.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,original,4,3.0312500393800974,89899531949.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,paraphrase,0,-2.249999956846686,02795863019.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,paraphrase,1,-5.343749938598123,41486582831.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,paraphrase,2,-0.7812499181337316,57336253001.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,paraphrase,3,-13.531249918389207,75172836336.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,paraphrase,4,2.875000026184672,89899531949.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,qwen3-vl-8b,sense_flip,0,-2.9687499649681044,02795863019.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,qwen3-vl-8b,sense_flip,1,-7.7812499571239755,41486582831.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,qwen3-vl-8b,sense_flip,2,-7.3124999610644466,57336253001.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,qwen3-vl-8b,sense_flip,3,-13.21874996230411,75172836336.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,qwen3-vl-8b,sense_flip,4,-2.937499948695006,89899531949.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,qwen3-vl-8b,compound_only,0,-0.6562495503074786,02795863019.png,pipe dream
+sheet:pipe dream,qwen3-vl-8b,compound_only,1,-0.5624995146513143,41486582831.png,pipe dream
+sheet:pipe dream,qwen3-vl-8b,compound_only,2,5.656250226139186,57336253001.png,pipe dream
+sheet:pipe dream,qwen3-vl-8b,compound_only,3,-9.937499527693639,75172836336.png,pipe dream
+sheet:pipe dream,qwen3-vl-8b,compound_only,4,7.250000199138697,89899531949.png,pipe dream
+sheet:rocket science,qwen3-vl-8b,original,0,-2.9374999066614507,05490541317.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,original,1,-11.65624993199335,61309592117.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,original,2,-8.374999895863091,66888109136.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,original,3,-3.562499955701057,83472329575.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,original,4,-5.437499933930191,89043407312.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,paraphrase,0,-0.12499992308675445,05490541317.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,paraphrase,1,-12.67187486709835,61309592117.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,paraphrase,2,-9.468749818532451,66888109136.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,paraphrase,3,-2.4999999347215933,83472329575.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,paraphrase,4,-6.593749912065398,89043407312.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,qwen3-vl-8b,sense_flip,0,-9.406249881917553,05490541317.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,qwen3-vl-8b,sense_flip,1,-17.499999973799046,61309592117.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,qwen3-vl-8b,sense_flip,2,-14.374999942922678,66888109136.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,qwen3-vl-8b,sense_flip,3,-8.12499992326255,83472329575.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,qwen3-vl-8b,sense_flip,4,-11.718749948867178,89043407312.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,qwen3-vl-8b,compound_only,0,2.531250172201787,05490541317.png,rocket science
+sheet:rocket science,qwen3-vl-8b,compound_only,1,-17.124999943789113,61309592117.png,rocket science
+sheet:rocket science,qwen3-vl-8b,compound_only,2,-12.859374872828045,66888109136.png,rocket science
+sheet:rocket science,qwen3-vl-8b,compound_only,3,-10.187499817947021,83472329575.png,rocket science
+sheet:rocket science,qwen3-vl-8b,compound_only,4,-3.7812497642971934,89043407312.png,rocket science
+sheet:nest egg,qwen3-vl-8b,original,0,3.031250025830772,02370420010.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,qwen3-vl-8b,original,1,-8.249999910268542,18562114617.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,qwen3-vl-8b,original,2,5.781250005484608,23144357017.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,qwen3-vl-8b,original,3,7.65625000387643,61212005778.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,qwen3-vl-8b,original,4,-7.5937499469754925,62701169481.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,qwen3-vl-8b,paraphrase,0,3.093750023797064,02370420010.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,qwen3-vl-8b,paraphrase,1,-3.656249920570694,18562114617.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,qwen3-vl-8b,paraphrase,2,3.7812500074690973,23144357017.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,qwen3-vl-8b,paraphrase,3,3.8125000087621714,61212005778.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,qwen3-vl-8b,paraphrase,4,-7.687499946979379,62701169481.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,qwen3-vl-8b,sense_flip,0,1.3750000068134298,02370420010.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,qwen3-vl-8b,sense_flip,1,-8.53124997140496,18562114617.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,qwen3-vl-8b,sense_flip,2,-7.93749998833438,23144357017.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,qwen3-vl-8b,sense_flip,3,-9.468749993301138,61212005778.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,qwen3-vl-8b,sense_flip,4,-10.281249982597615,62701169481.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,qwen3-vl-8b,compound_only,0,6.281250048871392,02370420010.png,nest egg
+sheet:nest egg,qwen3-vl-8b,compound_only,1,-1.2812498608894387,18562114617.png,nest egg
+sheet:nest egg,qwen3-vl-8b,compound_only,2,-4.749999862001779,23144357017.png,nest egg
+sheet:nest egg,qwen3-vl-8b,compound_only,3,0.6875001206971021,61212005778.png,nest egg
+sheet:nest egg,qwen3-vl-8b,compound_only,4,-14.874999927383577,62701169481.png,nest egg
+sheet:bull market,qwen3-vl-8b,original,0,-15.421874969125543,02072099056.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,qwen3-vl-8b,original,1,5.156250099727885,16206684278.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,qwen3-vl-8b,original,2,-9.499999966652396,32267606120.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,qwen3-vl-8b,original,3,-6.15624994935645,52868171709.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,qwen3-vl-8b,original,4,8.812500006277041,55188636806.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,qwen3-vl-8b,paraphrase,0,-15.499999969619097,02072099056.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,qwen3-vl-8b,paraphrase,1,4.125000147799177,16206684278.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,qwen3-vl-8b,paraphrase,2,-13.46874997850017,32267606120.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,qwen3-vl-8b,paraphrase,3,-8.56249995127709,52868171709.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,qwen3-vl-8b,paraphrase,4,8.34375000702169,55188636806.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,qwen3-vl-8b,sense_flip,0,-17.812499988172313,02072099056.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,qwen3-vl-8b,sense_flip,1,-7.968749888089661,16206684278.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,qwen3-vl-8b,sense_flip,2,-15.281249993182378,32267606120.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,qwen3-vl-8b,sense_flip,3,-11.406249987342953,52868171709.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,qwen3-vl-8b,sense_flip,4,-9.406249962661406,55188636806.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,qwen3-vl-8b,compound_only,0,-16.359374941735823,02072099056.png,bull market
+sheet:bull market,qwen3-vl-8b,compound_only,1,-2.093749725005665,16206684278.png,bull market
+sheet:bull market,qwen3-vl-8b,compound_only,2,-12.656249907041257,32267606120.png,bull market
+sheet:bull market,qwen3-vl-8b,compound_only,3,-9.593749787886296,52868171709.png,bull market
+sheet:bull market,qwen3-vl-8b,compound_only,4,10.656250018141186,55188636806.png,bull market
+sheet:beached whale,qwen3-vl-8b,original,0,-16.28124996381212,10430203037.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,qwen3-vl-8b,original,1,-11.99999991797064,29988565894.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,qwen3-vl-8b,original,2,-6.843749970370126,37685710911.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,qwen3-vl-8b,original,3,-15.968749964308074,44697847461.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,qwen3-vl-8b,original,4,5.656250019978913,67110850257.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,qwen3-vl-8b,paraphrase,0,-16.54687496567751,10430203037.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,qwen3-vl-8b,paraphrase,1,-10.562499909903565,29988565894.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,qwen3-vl-8b,paraphrase,2,-5.062499978031923,37685710911.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,qwen3-vl-8b,paraphrase,3,-16.57812496641867,44697847461.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,qwen3-vl-8b,paraphrase,4,5.718750012276182,67110850257.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,qwen3-vl-8b,sense_flip,0,-17.718749948157864,10430203037.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,qwen3-vl-8b,sense_flip,1,-16.624999912942663,29988565894.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,qwen3-vl-8b,sense_flip,2,-15.859374956937426,37685710911.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,qwen3-vl-8b,sense_flip,3,-18.10937495465801,44697847461.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,qwen3-vl-8b,sense_flip,4,2.875000108647221,67110850257.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,qwen3-vl-8b,compound_only,0,-13.984374760853648,10430203037.png,beached whale
+sheet:beached whale,qwen3-vl-8b,compound_only,1,-10.531249761193124,29988565894.png,beached whale
+sheet:beached whale,qwen3-vl-8b,compound_only,2,-11.093749803202652,37685710911.png,beached whale
+sheet:beached whale,qwen3-vl-8b,compound_only,3,-14.796874847308391,44697847461.png,beached whale
+sheet:beached whale,qwen3-vl-8b,compound_only,4,9.718750030081267,67110850257.png,beached whale
+sheet:lounge lizard,qwen3-vl-8b,original,0,4.406250067869699,60914711661.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,qwen3-vl-8b,original,1,-13.515624948262015,71941017088.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,qwen3-vl-8b,original,2,-15.609374966700546,89810040757.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,qwen3-vl-8b,original,3,-6.187499914534328,90408626150.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,qwen3-vl-8b,original,4,0.6875000624321927,98466676612.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,qwen3-vl-8b,paraphrase,0,4.281250039553932,60914711661.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,qwen3-vl-8b,paraphrase,1,-12.65624995987664,71941017088.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,qwen3-vl-8b,paraphrase,2,-16.31249998129128,89810040757.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,qwen3-vl-8b,paraphrase,3,-1.2499999158250574,90408626150.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,qwen3-vl-8b,paraphrase,4,-0.3124999454181676,98466676612.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,qwen3-vl-8b,sense_flip,0,-13.28124996461662,60914711661.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,qwen3-vl-8b,sense_flip,1,-10.156249974457225,71941017088.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,qwen3-vl-8b,sense_flip,2,-14.187499975865357,89810040757.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,qwen3-vl-8b,sense_flip,3,-3.093749915341917,90408626150.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,qwen3-vl-8b,sense_flip,4,-15.124999986406081,98466676612.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,qwen3-vl-8b,compound_only,0,6.937500123731759,60914711661.png,lounge lizard
+sheet:lounge lizard,qwen3-vl-8b,compound_only,1,-1.9999994314455378,71941017088.png,lounge lizard
+sheet:lounge lizard,qwen3-vl-8b,compound_only,2,-14.437499863917996,89810040757.png,lounge lizard
+sheet:lounge lizard,qwen3-vl-8b,compound_only,3,6.343750217945782,90408626150.png,lounge lizard
+sheet:lounge lizard,qwen3-vl-8b,compound_only,4,-6.218749739548969,98466676612.png,lounge lizard
+sheet:bear market,qwen3-vl-8b,original,0,1.4687500127982887,34535041645.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,qwen3-vl-8b,original,1,7.156250008563411,41056104334.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,qwen3-vl-8b,original,2,-15.687499946489343,81444958673.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,qwen3-vl-8b,original,3,6.031250033443328,81955291670.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,qwen3-vl-8b,original,4,-5.093749942465017,99596916072.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,qwen3-vl-8b,paraphrase,0,1.2187500151220902,34535041645.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,qwen3-vl-8b,paraphrase,1,6.687500012668075,41056104334.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,qwen3-vl-8b,paraphrase,2,-15.95312495502451,81444958673.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,qwen3-vl-8b,paraphrase,3,5.937500039689816,81955291670.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,qwen3-vl-8b,paraphrase,4,-9.187499960985981,99596916072.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,qwen3-vl-8b,sense_flip,0,-13.593749979297854,34535041645.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,qwen3-vl-8b,sense_flip,1,-11.59374993159242,41056104334.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,qwen3-vl-8b,sense_flip,2,-17.07812496141942,81444958673.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,qwen3-vl-8b,sense_flip,3,-11.749999874256542,81955291670.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,qwen3-vl-8b,sense_flip,4,-13.578124936651559,99596916072.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,qwen3-vl-8b,compound_only,0,1.5625000875071677,34535041645.png,bear market
+sheet:bear market,qwen3-vl-8b,compound_only,1,8.312500040770082,41056104334.png,bear market
+sheet:bear market,qwen3-vl-8b,compound_only,2,-15.031249917196849,81444958673.png,bear market
+sheet:bear market,qwen3-vl-8b,compound_only,3,-2.9687497003343424,81955291670.png,bear market
+sheet:bear market,qwen3-vl-8b,compound_only,4,-9.687499816109366,99596916072.png,bear market
+sheet:white hat,qwen3-vl-8b,original,0,-1.9374999557037995,11696820520.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,qwen3-vl-8b,original,1,-5.593749979014959,12124292214.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,qwen3-vl-8b,original,2,9.437500003157346,13755461305.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,qwen3-vl-8b,original,3,-3.218749969959191,39481587509.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,qwen3-vl-8b,original,4,-9.187499982694177,50305046415.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,qwen3-vl-8b,paraphrase,0,-2.1249999611344776,11696820520.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,qwen3-vl-8b,paraphrase,1,-12.749999990594468,12124292214.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,qwen3-vl-8b,paraphrase,2,6.718750005761237,13755461305.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,qwen3-vl-8b,paraphrase,3,-0.6562499713367487,39481587509.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,qwen3-vl-8b,paraphrase,4,-10.78124999059714,50305046415.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,qwen3-vl-8b,sense_flip,0,-13.062499915619984,11696820520.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,qwen3-vl-8b,sense_flip,1,-12.218749933025997,12124292214.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,qwen3-vl-8b,sense_flip,2,3.250000077014917,13755461305.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,qwen3-vl-8b,sense_flip,3,-14.296874919896787,39481587509.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,qwen3-vl-8b,sense_flip,4,-15.312499961201997,50305046415.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,qwen3-vl-8b,compound_only,0,-7.749999365617988,11696820520.png,white hat
+sheet:white hat,qwen3-vl-8b,compound_only,1,-11.53124974872663,12124292214.png,white hat
+sheet:white hat,qwen3-vl-8b,compound_only,2,0.0937509572741888,13755461305.png,white hat
+sheet:white hat,qwen3-vl-8b,compound_only,3,-8.062499485007017,39481587509.png,white hat
+sheet:white hat,qwen3-vl-8b,compound_only,4,-7.374999584278314,50305046415.png,white hat
+sheet:green fingers,qwen3-vl-8b,original,0,-11.031249968222049,10027562830.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,qwen3-vl-8b,original,1,-5.49999986074279,38213294711.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,qwen3-vl-8b,original,2,-12.687499972733875,88406435457.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,qwen3-vl-8b,original,3,-12.343749927782309,88683770392.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,qwen3-vl-8b,original,4,-5.593749951804448,92628846416.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,qwen3-vl-8b,paraphrase,0,-9.468749965630856,10027562830.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,qwen3-vl-8b,paraphrase,1,-4.062499870343856,38213294711.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,qwen3-vl-8b,paraphrase,2,-11.374999966769046,88406435457.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,qwen3-vl-8b,paraphrase,3,-13.74999996355001,88683770392.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,qwen3-vl-8b,paraphrase,4,-3.6562499691115207,92628846416.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,qwen3-vl-8b,sense_flip,0,-12.687499993468727,10027562830.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,qwen3-vl-8b,sense_flip,1,3.9687500294241005,38213294711.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,qwen3-vl-8b,sense_flip,2,-14.687499994327524,88406435457.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,qwen3-vl-8b,sense_flip,3,-15.406249979719568,88683770392.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,qwen3-vl-8b,sense_flip,4,-1.968749974918147,92628846416.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,qwen3-vl-8b,compound_only,0,12.937500016687864,10027562830.png,green fingers
+sheet:green fingers,qwen3-vl-8b,compound_only,1,5.906250088556938,38213294711.png,green fingers
+sheet:green fingers,qwen3-vl-8b,compound_only,2,8.250000031738793,88406435457.png,green fingers
+sheet:green fingers,qwen3-vl-8b,compound_only,3,-15.843749953827718,88683770392.png,green fingers
+sheet:green fingers,qwen3-vl-8b,compound_only,4,-1.2187498930330563,92628846416.png,green fingers
+sheet:devil's advocate,qwen3-vl-8b,original,0,-13.609374951370615,11847407637.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,original,1,-8.59374992118174,45875492932.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,original,2,-11.312499922091945,77995675587.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,original,3,-14.953124958707622,86883605636.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,original,4,-15.609374965352288,95645261777.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,paraphrase,0,-12.828124882270302,11847407637.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,paraphrase,1,-8.874999866469508,45875492932.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,paraphrase,2,-10.187499845137552,77995675587.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,paraphrase,3,-13.531249908248473,86883605636.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,paraphrase,4,-14.187499928644183,95645261777.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,qwen3-vl-8b,sense_flip,0,-12.99999997505148,11847407637.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,qwen3-vl-8b,sense_flip,1,7.0000000076206135,45875492932.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,qwen3-vl-8b,sense_flip,2,-7.874999948285392,77995675587.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,qwen3-vl-8b,sense_flip,3,-9.999999971969451,86883605636.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,qwen3-vl-8b,sense_flip,4,-10.718749972113258,95645261777.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,qwen3-vl-8b,compound_only,0,-14.546874938571516,11847407637.png,devil's advocate
+sheet:devil's advocate,qwen3-vl-8b,compound_only,1,10.000000015887522,45875492932.png,devil's advocate
+sheet:devil's advocate,qwen3-vl-8b,compound_only,2,-7.9374998484499955,77995675587.png,devil's advocate
+sheet:devil's advocate,qwen3-vl-8b,compound_only,3,-15.859374943691975,86883605636.png,devil's advocate
+sheet:devil's advocate,qwen3-vl-8b,compound_only,4,-13.37499988479751,95645261777.png,devil's advocate
+sheet:piece of cake,qwen3-vl-8b,original,0,-12.781249959962125,04237996522.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,original,1,-14.093749946397935,55124577858.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,original,2,-10.46874989998991,78485019666.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,original,3,-14.281249929460202,84842839046.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,original,4,-13.328124897926724,96911519929.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,paraphrase,0,-12.374999933055854,04237996522.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,paraphrase,1,-14.296874917709896,55124577858.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,paraphrase,2,-11.281249858797203,78485019666.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,paraphrase,3,-13.687499885414478,84842839046.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,paraphrase,4,-13.703124855797213,96911519929.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,qwen3-vl-8b,sense_flip,0,-8.093749968332041,04237996522.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,qwen3-vl-8b,sense_flip,1,-8.718749954682487,55124577858.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,qwen3-vl-8b,sense_flip,2,-0.9999999331952694,78485019666.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,qwen3-vl-8b,sense_flip,3,-12.249999960473119,84842839046.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,qwen3-vl-8b,sense_flip,4,-11.06249994607684,96911519929.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,qwen3-vl-8b,compound_only,0,-4.531249606712713,04237996522.png,piece of cake
+sheet:piece of cake,qwen3-vl-8b,compound_only,1,-12.281249897609506,55124577858.png,piece of cake
+sheet:piece of cake,qwen3-vl-8b,compound_only,2,4.5625003187688975,78485019666.png,piece of cake
+sheet:piece of cake,qwen3-vl-8b,compound_only,3,-11.218749667641251,84842839046.png,piece of cake
+sheet:piece of cake,qwen3-vl-8b,compound_only,4,-7.468749636291861,96911519929.png,piece of cake
+sheet:brass ring,qwen3-vl-8b,original,0,-17.46874987284744,51003386336.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,qwen3-vl-8b,original,1,-18.531249975653967,65189326623.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,qwen3-vl-8b,original,2,-15.45312492724662,80706529304.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,qwen3-vl-8b,original,3,-18.421874962429882,95672336968.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,qwen3-vl-8b,original,4,-7.531249728631273,96956947028.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,qwen3-vl-8b,paraphrase,0,-16.3281247838629,51003386336.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,qwen3-vl-8b,paraphrase,1,-17.343749969183943,65189326623.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,qwen3-vl-8b,paraphrase,2,-14.718749897424601,80706529304.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,qwen3-vl-8b,paraphrase,3,-17.10937494812618,95672336968.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,qwen3-vl-8b,paraphrase,4,-6.781249630997159,96956947028.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,qwen3-vl-8b,sense_flip,0,-5.0312498138698345,51003386336.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,qwen3-vl-8b,sense_flip,1,-11.312499967938983,65189326623.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,qwen3-vl-8b,sense_flip,2,-10.84374995469473,80706529304.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,qwen3-vl-8b,sense_flip,3,-7.312499861584463,95672336968.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,qwen3-vl-8b,sense_flip,4,-4.468749932578561,96956947028.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,qwen3-vl-8b,compound_only,0,-12.921874634006286,51003386336.png,brass ring
+sheet:brass ring,qwen3-vl-8b,compound_only,1,-14.078124791535593,65189326623.png,brass ring
+sheet:brass ring,qwen3-vl-8b,compound_only,2,-8.124999157574791,80706529304.png,brass ring
+sheet:brass ring,qwen3-vl-8b,compound_only,3,-12.421874226539245,95672336968.png,brass ring
+sheet:brass ring,qwen3-vl-8b,compound_only,4,-0.4687492577006225,96956947028.png,brass ring
+sheet:ghost town,qwen3-vl-8b,original,0,-12.562499916384418,08510094453.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,qwen3-vl-8b,original,1,-6.593749841301232,77229322693.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,qwen3-vl-8b,original,2,-1.5312498312164422,81343436490.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,qwen3-vl-8b,original,3,-11.718749620702166,95676628446.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,qwen3-vl-8b,original,4,-15.656249834589886,96149834283.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,qwen3-vl-8b,paraphrase,0,-13.843749950569645,08510094453.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,qwen3-vl-8b,paraphrase,1,-10.156249914559659,77229322693.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,qwen3-vl-8b,paraphrase,2,-3.5312498711604903,81343436490.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,qwen3-vl-8b,paraphrase,3,-13.703124882369348,95676628446.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,qwen3-vl-8b,paraphrase,4,-17.23437494116328,96149834283.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,qwen3-vl-8b,sense_flip,0,-12.593749954723243,08510094453.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,qwen3-vl-8b,sense_flip,1,-9.906249904932587,77229322693.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,qwen3-vl-8b,sense_flip,2,8.343750013662437,81343436490.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,qwen3-vl-8b,sense_flip,3,-3.9374997450375915,95676628446.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,qwen3-vl-8b,sense_flip,4,-16.53124993873417,96149834283.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,qwen3-vl-8b,compound_only,0,-14.78124991412075,08510094453.png,ghost town
+sheet:ghost town,qwen3-vl-8b,compound_only,1,-7.249999744685347,77229322693.png,ghost town
+sheet:ghost town,qwen3-vl-8b,compound_only,2,4.937500167423757,81343436490.png,ghost town
+sheet:ghost town,qwen3-vl-8b,compound_only,3,-8.749999664923052,95676628446.png,ghost town
+sheet:ghost town,qwen3-vl-8b,compound_only,4,-16.562499951753345,96149834283.png,ghost town
+sheet:secret santa,qwen3-vl-8b,original,0,-5.874999936193909,43012219877.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,original,1,-14.499999962593158,43315095878.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,original,2,-12.093749946615425,53937857464.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,original,3,-14.843749972214809,73884284579.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,original,4,-16.390624970206435,83896740010.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,paraphrase,0,-3.5312499415770944,43012219877.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,paraphrase,1,-14.624999970930375,43315095878.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,paraphrase,2,-10.749999946684497,53937857464.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,paraphrase,3,-13.781249973076896,73884284579.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,paraphrase,4,-15.437499975726407,83896740010.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,qwen3-vl-8b,sense_flip,0,-7.249999888940813,43012219877.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,qwen3-vl-8b,sense_flip,1,-9.343749883416777,43315095878.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,qwen3-vl-8b,sense_flip,2,-8.562499874363077,53937857464.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,qwen3-vl-8b,sense_flip,3,-9.093749915913271,73884284579.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,qwen3-vl-8b,sense_flip,4,-12.374999889852347,83896740010.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,qwen3-vl-8b,compound_only,0,-11.749999907294807,43012219877.png,secret santa
+sheet:secret santa,qwen3-vl-8b,compound_only,1,3.12500009756819,43315095878.png,secret santa
+sheet:secret santa,qwen3-vl-8b,compound_only,2,-11.312499883829581,53937857464.png,secret santa
+sheet:secret santa,qwen3-vl-8b,compound_only,3,-3.343749910747981,73884284579.png,secret santa
+sheet:secret santa,qwen3-vl-8b,compound_only,4,-16.54687496851327,83896740010.png,secret santa
+sheet:dirty word,qwen3-vl-8b,original,0,-13.437499972156218,06993539786.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,qwen3-vl-8b,original,1,-12.624999940937165,14069763077.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,qwen3-vl-8b,original,2,-11.093749926511734,24899523859.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,qwen3-vl-8b,original,3,2.5625001004346046,36466202137.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,qwen3-vl-8b,original,4,-11.406249952657404,44754936991.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,qwen3-vl-8b,paraphrase,0,-14.781249978400176,06993539786.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,qwen3-vl-8b,paraphrase,1,-13.531249957926846,14069763077.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,qwen3-vl-8b,paraphrase,2,-12.781249953697447,24899523859.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,qwen3-vl-8b,paraphrase,3,-2.0937498476457748,36466202137.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,qwen3-vl-8b,paraphrase,4,-13.062499956363581,44754936991.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,qwen3-vl-8b,sense_flip,0,-13.453124927675944,06993539786.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,qwen3-vl-8b,sense_flip,1,-14.968749854829099,14069763077.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,qwen3-vl-8b,sense_flip,2,-13.671874881782244,24899523859.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,qwen3-vl-8b,sense_flip,3,4.718750089304471,36466202137.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,qwen3-vl-8b,sense_flip,4,-11.312499885301222,44754936991.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,qwen3-vl-8b,compound_only,0,-15.4374999336748,06993539786.png,dirty word
+sheet:dirty word,qwen3-vl-8b,compound_only,1,-14.374999833151175,14069763077.png,dirty word
+sheet:dirty word,qwen3-vl-8b,compound_only,2,-13.249999769387298,24899523859.png,dirty word
+sheet:dirty word,qwen3-vl-8b,compound_only,3,-0.9374994925610523,36466202137.png,dirty word
+sheet:dirty word,qwen3-vl-8b,compound_only,4,-9.109374461941673,44754936991.png,dirty word
+sheet:close shave,qwen3-vl-8b,original,0,-14.98437496288318,15095694666.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,qwen3-vl-8b,original,1,2.8437500809587206,36654367033.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,qwen3-vl-8b,original,2,-9.968749924667641,55410405875.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,qwen3-vl-8b,original,3,4.0937500787136685,61687169887.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,qwen3-vl-8b,original,4,-15.10937496220248,89483662888.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,qwen3-vl-8b,paraphrase,0,-16.296874946859273,15095694666.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,qwen3-vl-8b,paraphrase,1,-3.6249999118044727,36654367033.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,qwen3-vl-8b,paraphrase,2,-12.124999942303994,55410405875.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,qwen3-vl-8b,paraphrase,3,-0.249999831369486,61687169887.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,qwen3-vl-8b,paraphrase,4,-16.84374996890048,89483662888.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,qwen3-vl-8b,sense_flip,0,-14.249999893091843,15095694666.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,qwen3-vl-8b,sense_flip,1,-10.093749949304794,36654367033.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,qwen3-vl-8b,sense_flip,2,-7.937499840673482,55410405875.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,qwen3-vl-8b,sense_flip,3,-8.437499902565143,61687169887.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,qwen3-vl-8b,sense_flip,4,-14.640624922941136,89483662888.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,qwen3-vl-8b,compound_only,0,-14.156249804384878,15095694666.png,close shave
+sheet:close shave,qwen3-vl-8b,compound_only,1,-3.6874997521234008,36654367033.png,close shave
+sheet:close shave,qwen3-vl-8b,compound_only,2,2.8437503340249677,55410405875.png,close shave
+sheet:close shave,qwen3-vl-8b,compound_only,3,2.7500005743056235,61687169887.png,close shave
+sheet:close shave,qwen3-vl-8b,compound_only,4,-17.82812496793415,89483662888.png,close shave
+sheet:top dog,qwen3-vl-8b,original,0,-15.374999981690152,38568900802.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,qwen3-vl-8b,original,1,-14.374999979647754,43207170783.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,qwen3-vl-8b,original,2,-16.343749979430783,44297130521.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,qwen3-vl-8b,original,3,-9.843749964191112,62040589986.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,qwen3-vl-8b,original,4,-15.718749977705443,76177115752.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,qwen3-vl-8b,paraphrase,0,-15.906249968672395,38568900802.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,qwen3-vl-8b,paraphrase,1,-12.24999996737563,43207170783.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,qwen3-vl-8b,paraphrase,2,-16.23437497308999,44297130521.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,qwen3-vl-8b,paraphrase,3,-5.906249965992636,62040589986.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,qwen3-vl-8b,paraphrase,4,-16.546874975695193,76177115752.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,qwen3-vl-8b,sense_flip,0,-8.843749940400457,38568900802.png,We now face a future where we're no longer top dog 
+sheet:top dog,qwen3-vl-8b,sense_flip,1,-10.156249970832896,43207170783.png,We now face a future where we're no longer top dog 
+sheet:top dog,qwen3-vl-8b,sense_flip,2,-12.593749970852002,44297130521.png,We now face a future where we're no longer top dog 
+sheet:top dog,qwen3-vl-8b,sense_flip,3,-7.656249988600052,62040589986.png,We now face a future where we're no longer top dog 
+sheet:top dog,qwen3-vl-8b,sense_flip,4,-8.249999921349556,76177115752.png,We now face a future where we're no longer top dog 
+sheet:top dog,qwen3-vl-8b,compound_only,0,-11.249999752707588,38568900802.png,top dog
+sheet:top dog,qwen3-vl-8b,compound_only,1,-10.749999596332067,43207170783.png,top dog
+sheet:top dog,qwen3-vl-8b,compound_only,2,-14.390624879897285,44297130521.png,top dog
+sheet:top dog,qwen3-vl-8b,compound_only,3,4.218750170042853,62040589986.png,top dog
+sheet:top dog,qwen3-vl-8b,compound_only,4,-11.03124968554122,76177115752.png,top dog
+sheet:eye candy,qwen3-vl-8b,original,0,-17.359374988625486,00230957504.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,qwen3-vl-8b,original,1,0.031250023307165975,33933826748.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,qwen3-vl-8b,original,2,-5.624999978905649,67393713269.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,qwen3-vl-8b,original,3,0.7500000643751434,74941070286.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,qwen3-vl-8b,original,4,-12.937499973373015,77288299313.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,qwen3-vl-8b,paraphrase,0,-17.65624999048538,00230957504.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,qwen3-vl-8b,paraphrase,1,-4.468749979164755,33933826748.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,qwen3-vl-8b,paraphrase,2,-5.46874998231435,67393713269.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,qwen3-vl-8b,paraphrase,3,-2.9999999210954655,74941070286.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,qwen3-vl-8b,paraphrase,4,-11.84374996796521,77288299313.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,qwen3-vl-8b,sense_flip,0,-4.749999960195154,00230957504.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,qwen3-vl-8b,sense_flip,1,5.781250010383573,33933826748.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,qwen3-vl-8b,sense_flip,2,5.906250010129654,67393713269.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,qwen3-vl-8b,sense_flip,3,4.562500033010934,74941070286.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,qwen3-vl-8b,sense_flip,4,5.500000021675859,77288299313.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,qwen3-vl-8b,compound_only,0,-11.09374932558648,00230957504.png,eye candy
+sheet:eye candy,qwen3-vl-8b,compound_only,1,6.156250281623713,33933826748.png,eye candy
+sheet:eye candy,qwen3-vl-8b,compound_only,2,6.656250183054517,67393713269.png,eye candy
+sheet:eye candy,qwen3-vl-8b,compound_only,3,8.437500216138268,74941070286.png,eye candy
+sheet:eye candy,qwen3-vl-8b,compound_only,4,3.718750522424642,77288299313.png,eye candy
+sheet:hot potato,qwen3-vl-8b,original,0,-4.218749976362396,20231777670.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,qwen3-vl-8b,original,1,-14.374999949085908,31362616456.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,qwen3-vl-8b,original,2,-7.687499954121101,73009108593.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,qwen3-vl-8b,original,3,-11.999999963688829,84435539379.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,qwen3-vl-8b,original,4,-13.656249935493197,95656943243.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,qwen3-vl-8b,paraphrase,0,-2.843749969559198,20231777670.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,qwen3-vl-8b,paraphrase,1,-13.593749959149875,31362616456.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,qwen3-vl-8b,paraphrase,2,-5.71874996193899,73009108593.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,qwen3-vl-8b,paraphrase,3,-9.593749966351034,84435539379.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,qwen3-vl-8b,paraphrase,4,-12.031249951912045,95656943243.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,qwen3-vl-8b,sense_flip,0,-1.7187499653242497,20231777670.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,qwen3-vl-8b,sense_flip,1,-14.828124956599254,31362616456.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,qwen3-vl-8b,sense_flip,2,-2.5624999558363513,73009108593.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,qwen3-vl-8b,sense_flip,3,-12.749999980969775,84435539379.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,qwen3-vl-8b,sense_flip,4,-15.249999973212564,95656943243.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,qwen3-vl-8b,compound_only,0,-6.562499639462743,20231777670.png,hot potato
+sheet:hot potato,qwen3-vl-8b,compound_only,1,-12.124999896459443,31362616456.png,hot potato
+sheet:hot potato,qwen3-vl-8b,compound_only,2,-4.781249669177264,73009108593.png,hot potato
+sheet:hot potato,qwen3-vl-8b,compound_only,3,-9.437499861534981,84435539379.png,hot potato
+sheet:hot potato,qwen3-vl-8b,compound_only,4,-10.906249744249514,95656943243.png,hot potato
+sheet:black box,qwen3-vl-8b,original,0,-9.65624979975351,41077897719.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,qwen3-vl-8b,original,1,-18.53124995847744,60904898706.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,qwen3-vl-8b,original,2,-18.32812498729903,73920583487.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,qwen3-vl-8b,original,3,-12.171874693979742,76956198734.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,qwen3-vl-8b,original,4,-12.421874867695742,82295944756.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,qwen3-vl-8b,paraphrase,0,-4.218749740597701,41077897719.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,qwen3-vl-8b,paraphrase,1,-17.51562490889112,60904898706.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,qwen3-vl-8b,paraphrase,2,-18.421874975071372,73920583487.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,qwen3-vl-8b,paraphrase,3,-13.468749728831177,76956198734.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,qwen3-vl-8b,paraphrase,4,-12.453124781063575,82295944756.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,qwen3-vl-8b,sense_flip,0,-7.374999906726522,41077897719.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,qwen3-vl-8b,sense_flip,1,-11.218749977861897,60904898706.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,qwen3-vl-8b,sense_flip,2,-13.624999986076709,73920583487.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,qwen3-vl-8b,sense_flip,3,-10.031249874942944,76956198734.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,qwen3-vl-8b,sense_flip,4,-3.4062499138169855,82295944756.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,qwen3-vl-8b,compound_only,0,5.96875024542102,41077897719.png,black box
+sheet:black box,qwen3-vl-8b,compound_only,1,-12.531249852582512,60904898706.png,black box
+sheet:black box,qwen3-vl-8b,compound_only,2,-16.921874940761235,73920583487.png,black box
+sheet:black box,qwen3-vl-8b,compound_only,3,-9.374999442375966,76956198734.png,black box
+sheet:black box,qwen3-vl-8b,compound_only,4,-4.906249416942295,82295944756.png,black box
+sheet:acid test,qwen3-vl-8b,original,0,-13.96874993320425,02817176209.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,qwen3-vl-8b,original,1,-11.531249925343474,03133054749.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,qwen3-vl-8b,original,2,-13.562499955019796,38840705602.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,qwen3-vl-8b,original,3,-10.624999884231762,45105971201.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,qwen3-vl-8b,original,4,-13.390624955510091,76398012989.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,qwen3-vl-8b,paraphrase,0,-15.218749943090554,02817176209.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,qwen3-vl-8b,paraphrase,1,-13.828124940455599,03133054749.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,qwen3-vl-8b,paraphrase,2,-13.640624948845911,38840705602.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,qwen3-vl-8b,paraphrase,3,-12.15624990361335,45105971201.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,qwen3-vl-8b,paraphrase,4,-13.421874942814402,76398012989.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,qwen3-vl-8b,sense_flip,0,-15.609374938106601,02817176209.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,qwen3-vl-8b,sense_flip,1,-14.578124967525067,03133054749.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,qwen3-vl-8b,sense_flip,2,-15.999999971049135,38840705602.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,qwen3-vl-8b,sense_flip,3,-14.171874901339947,45105971201.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,qwen3-vl-8b,sense_flip,4,-15.484374962962079,76398012989.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,qwen3-vl-8b,compound_only,0,-15.343749863955011,02817176209.png,acid test
+sheet:acid test,qwen3-vl-8b,compound_only,1,-9.999999768970866,03133054749.png,acid test
+sheet:acid test,qwen3-vl-8b,compound_only,2,-8.81249973535332,38840705602.png,acid test
+sheet:acid test,qwen3-vl-8b,compound_only,3,-6.7499995254027425,45105971201.png,acid test
+sheet:acid test,qwen3-vl-8b,compound_only,4,-14.921874833879563,76398012989.png,acid test
+sheet:pins and needles,qwen3-vl-8b,original,0,-8.187499931100248,18951355308.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,qwen3-vl-8b,original,1,-9.031249927614908,24771463968.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,qwen3-vl-8b,original,2,-11.624999947225966,31343098424.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,qwen3-vl-8b,original,3,-10.937499960057515,62351469038.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,qwen3-vl-8b,original,4,-9.96874995332751,69262707128.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,qwen3-vl-8b,paraphrase,0,-9.468749956731301,18951355308.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,qwen3-vl-8b,paraphrase,1,-9.249999928725082,24771463968.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,qwen3-vl-8b,paraphrase,2,-12.374999944859809,31343098424.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,qwen3-vl-8b,paraphrase,3,-10.406249954030159,62351469038.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,qwen3-vl-8b,paraphrase,4,-10.593749961835961,69262707128.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,qwen3-vl-8b,sense_flip,0,-8.218749957846711,18951355308.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,qwen3-vl-8b,sense_flip,1,-1.624999931826622,24771463968.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,qwen3-vl-8b,sense_flip,2,-13.374999936844496,31343098424.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,qwen3-vl-8b,sense_flip,3,-13.062499957349317,62351469038.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,qwen3-vl-8b,sense_flip,4,-9.906249953124018,69262707128.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,qwen3-vl-8b,compound_only,0,0.5625008204306639,18951355308.png,pins and needles
+sheet:pins and needles,qwen3-vl-8b,compound_only,1,0.46875023130332494,24771463968.png,pins and needles
+sheet:pins and needles,qwen3-vl-8b,compound_only,2,-5.687499187256819,31343098424.png,pins and needles
+sheet:pins and needles,qwen3-vl-8b,compound_only,3,-11.781249857128074,62351469038.png,pins and needles
+sheet:pins and needles,qwen3-vl-8b,compound_only,4,-7.5624995670338535,69262707128.png,pins and needles
+sheet:bun in the oven,qwen3-vl-8b,original,0,-13.968749943089641,24126898562.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,qwen3-vl-8b,original,1,-15.921874937606201,50796495623.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,qwen3-vl-8b,original,2,-15.093749917100684,64309391652.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,qwen3-vl-8b,original,3,-15.17187495107882,68092803556.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,qwen3-vl-8b,original,4,-15.17187495107882,69447699784.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,qwen3-vl-8b,paraphrase,0,-14.156249959668745,24126898562.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,qwen3-vl-8b,paraphrase,1,-15.828124959709342,50796495623.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,qwen3-vl-8b,paraphrase,2,-15.718749957309559,64309391652.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,qwen3-vl-8b,paraphrase,3,-14.031249974867748,68092803556.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,qwen3-vl-8b,paraphrase,4,-14.031249974867748,69447699784.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,qwen3-vl-8b,sense_flip,0,7.968750009054986,24126898562.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,qwen3-vl-8b,sense_flip,1,-12.34374996655378,50796495623.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,qwen3-vl-8b,sense_flip,2,-14.937499972925458,64309391652.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,qwen3-vl-8b,sense_flip,3,-16.593749989199615,68092803556.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,qwen3-vl-8b,sense_flip,4,-16.593749989199615,69447699784.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,qwen3-vl-8b,compound_only,0,0.8750003522672003,24126898562.png,bun in the oven
+sheet:bun in the oven,qwen3-vl-8b,compound_only,1,-12.515624834678153,50796495623.png,bun in the oven
+sheet:bun in the oven,qwen3-vl-8b,compound_only,2,-13.203124723800176,64309391652.png,bun in the oven
+sheet:bun in the oven,qwen3-vl-8b,compound_only,3,-10.624999810502146,68092803556.png,bun in the oven
+sheet:bun in the oven,qwen3-vl-8b,compound_only,4,-10.624999810502146,69447699784.png,bun in the oven
+sheet:silver bullet,qwen3-vl-8b,original,0,-11.406249909232947,14577105224.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,qwen3-vl-8b,original,1,-10.749999781630983,42403978271.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,qwen3-vl-8b,original,2,-13.999999898722365,44193989525.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,qwen3-vl-8b,original,3,-11.749999906081776,48187131860.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,qwen3-vl-8b,original,4,-12.624999931497506,87765926961.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,qwen3-vl-8b,paraphrase,0,-9.593749858045442,14577105224.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,qwen3-vl-8b,paraphrase,1,-11.359374749638572,42403978271.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,qwen3-vl-8b,paraphrase,2,-14.593749864615468,44193989525.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,qwen3-vl-8b,paraphrase,3,-9.843749886833827,48187131860.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,qwen3-vl-8b,paraphrase,4,-14.031249905083197,87765926961.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,qwen3-vl-8b,sense_flip,0,-9.312499903388435,14577105224.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,qwen3-vl-8b,sense_flip,1,-12.156249880873009,42403978271.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,qwen3-vl-8b,sense_flip,2,-12.843749900276485,44193989525.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,qwen3-vl-8b,sense_flip,3,-14.5781249357821,48187131860.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,qwen3-vl-8b,sense_flip,4,-7.062499943251893,87765926961.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,qwen3-vl-8b,compound_only,0,-9.468749647811755,14577105224.png,silver bullet
+sheet:silver bullet,qwen3-vl-8b,compound_only,1,-7.5624990781235155,42403978271.png,silver bullet
+sheet:silver bullet,qwen3-vl-8b,compound_only,2,-14.453124865217724,44193989525.png,silver bullet
+sheet:silver bullet,qwen3-vl-8b,compound_only,3,-4.093749594059979,48187131860.png,silver bullet
+sheet:silver bullet,qwen3-vl-8b,compound_only,4,-14.43749988816488,87765926961.png,silver bullet

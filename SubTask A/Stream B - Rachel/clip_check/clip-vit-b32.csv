@@ -1,0 +1,621 @@
+item_id,model,input_variant,image_idx,score,image_name,text
+sheet:elbow grease,clip-vit-b32,original,0,0.1341618001461029,35234427395.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,clip-vit-b32,original,1,0.18821892142295837,39938261459.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,clip-vit-b32,original,2,0.19594131410121918,53378381715.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,clip-vit-b32,original,3,0.1737234741449356,54879908369.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,clip-vit-b32,original,4,0.14533281326293945,74852536462.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,clip-vit-b32,paraphrase,0,0.11373987793922424,35234427395.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,clip-vit-b32,paraphrase,1,0.18610833585262299,39938261459.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,clip-vit-b32,paraphrase,2,0.18994832038879395,53378381715.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,clip-vit-b32,paraphrase,3,0.14947691559791565,54879908369.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,clip-vit-b32,paraphrase,4,0.12876109778881073,74852536462.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,clip-vit-b32,sense_flip,0,0.21007823944091797,35234427395.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,clip-vit-b32,sense_flip,1,0.26065748929977417,39938261459.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,clip-vit-b32,sense_flip,2,0.2257501631975174,53378381715.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,clip-vit-b32,sense_flip,3,0.24074488878250122,54879908369.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,clip-vit-b32,sense_flip,4,0.2848275601863861,74852536462.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,clip-vit-b32,compound_only,0,0.22362075746059418,35234427395.png,elbow grease
+sheet:elbow grease,clip-vit-b32,compound_only,1,0.2863262891769409,39938261459.png,elbow grease
+sheet:elbow grease,clip-vit-b32,compound_only,2,0.2841262221336365,53378381715.png,elbow grease
+sheet:elbow grease,clip-vit-b32,compound_only,3,0.21596026420593262,54879908369.png,elbow grease
+sheet:elbow grease,clip-vit-b32,compound_only,4,0.2571469843387604,74852536462.png,elbow grease
+sheet:night owl,clip-vit-b32,original,0,0.23035398125648499,00982495584.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,clip-vit-b32,original,1,0.20469802618026733,61697797701.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,clip-vit-b32,original,2,0.20865504443645477,89375227504.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,clip-vit-b32,original,3,0.25623369216918945,93189810779.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,clip-vit-b32,original,4,0.1786196082830429,93541983868.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,clip-vit-b32,paraphrase,0,0.20339711010456085,00982495584.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,clip-vit-b32,paraphrase,1,0.1821964830160141,61697797701.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,clip-vit-b32,paraphrase,2,0.19597607851028442,89375227504.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,clip-vit-b32,paraphrase,3,0.2507282495498657,93189810779.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,clip-vit-b32,paraphrase,4,0.15677215158939362,93541983868.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,clip-vit-b32,sense_flip,0,0.2673126459121704,00982495584.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,clip-vit-b32,sense_flip,1,0.19996528327465057,61697797701.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,clip-vit-b32,sense_flip,2,0.25450366735458374,89375227504.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,clip-vit-b32,sense_flip,3,0.20123781263828278,93189810779.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,clip-vit-b32,sense_flip,4,0.14232733845710754,93541983868.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,clip-vit-b32,compound_only,0,0.28842902183532715,00982495584.png,night owl
+sheet:night owl,clip-vit-b32,compound_only,1,0.22331058979034424,61697797701.png,night owl
+sheet:night owl,clip-vit-b32,compound_only,2,0.26633843779563904,89375227504.png,night owl
+sheet:night owl,clip-vit-b32,compound_only,3,0.23779498040676117,93189810779.png,night owl
+sheet:night owl,clip-vit-b32,compound_only,4,0.17998044192790985,93541983868.png,night owl
+sheet:heart of gold,clip-vit-b32,original,0,0.13590197265148163,54240592941.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,clip-vit-b32,original,1,0.13957130908966064,78062290185.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,clip-vit-b32,original,2,0.16602595150470734,86137977215.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,clip-vit-b32,original,3,0.14165553450584412,90660547751.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,clip-vit-b32,original,4,0.20070061087608337,92088849364.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,clip-vit-b32,paraphrase,0,0.18424496054649353,54240592941.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,clip-vit-b32,paraphrase,1,0.20420384407043457,78062290185.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,clip-vit-b32,paraphrase,2,0.21777519583702087,86137977215.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,clip-vit-b32,paraphrase,3,0.1760593056678772,90660547751.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,clip-vit-b32,paraphrase,4,0.21898917853832245,92088849364.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,clip-vit-b32,sense_flip,0,0.24089975655078888,54240592941.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,clip-vit-b32,sense_flip,1,0.18253131210803986,78062290185.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,clip-vit-b32,sense_flip,2,0.1759691685438156,86137977215.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,clip-vit-b32,sense_flip,3,0.17905861139297485,90660547751.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,clip-vit-b32,sense_flip,4,0.2894354462623596,92088849364.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,clip-vit-b32,compound_only,0,0.2092360258102417,54240592941.png,heart of gold
+sheet:heart of gold,clip-vit-b32,compound_only,1,0.1829843670129776,78062290185.png,heart of gold
+sheet:heart of gold,clip-vit-b32,compound_only,2,0.19789725542068481,86137977215.png,heart of gold
+sheet:heart of gold,clip-vit-b32,compound_only,3,0.1619536429643631,90660547751.png,heart of gold
+sheet:heart of gold,clip-vit-b32,compound_only,4,0.2613831162452698,92088849364.png,heart of gold
+sheet:agony aunt,clip-vit-b32,original,0,0.13338087499141693,02512838127.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,clip-vit-b32,original,1,0.18087661266326904,32964421720.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,clip-vit-b32,original,2,0.18516460061073303,57658144685.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,clip-vit-b32,original,3,0.21117883920669556,83600499282.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,clip-vit-b32,original,4,0.18965008854866028,92533456778.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,clip-vit-b32,paraphrase,0,0.13257290422916412,02512838127.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,clip-vit-b32,paraphrase,1,0.17224626243114471,32964421720.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,clip-vit-b32,paraphrase,2,0.17130635678768158,57658144685.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,clip-vit-b32,paraphrase,3,0.20143820345401764,83600499282.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,clip-vit-b32,paraphrase,4,0.17898021638393402,92533456778.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,clip-vit-b32,sense_flip,0,0.23371729254722595,02512838127.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,clip-vit-b32,sense_flip,1,0.21109209954738617,32964421720.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,clip-vit-b32,sense_flip,2,0.19345779716968536,57658144685.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,clip-vit-b32,sense_flip,3,0.22414635121822357,83600499282.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,clip-vit-b32,sense_flip,4,0.20898045599460602,92533456778.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,clip-vit-b32,compound_only,0,0.1971539855003357,02512838127.png,agony aunt
+sheet:agony aunt,clip-vit-b32,compound_only,1,0.21080845594406128,32964421720.png,agony aunt
+sheet:agony aunt,clip-vit-b32,compound_only,2,0.1985366940498352,57658144685.png,agony aunt
+sheet:agony aunt,clip-vit-b32,compound_only,3,0.2319648116827011,83600499282.png,agony aunt
+sheet:agony aunt,clip-vit-b32,compound_only,4,0.2131568342447281,92533456778.png,agony aunt
+sheet:shrinking violet,clip-vit-b32,original,0,0.18808980286121368,11844321898.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,clip-vit-b32,original,1,0.18726615607738495,45394842176.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,clip-vit-b32,original,2,0.1578531265258789,68016869942.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,clip-vit-b32,original,3,0.14847593009471893,77861539717.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,clip-vit-b32,original,4,0.1556735336780548,97482048489.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,clip-vit-b32,paraphrase,0,0.1944323182106018,11844321898.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,clip-vit-b32,paraphrase,1,0.18543531000614166,45394842176.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,clip-vit-b32,paraphrase,2,0.15590961277484894,68016869942.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,clip-vit-b32,paraphrase,3,0.14874190092086792,77861539717.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,clip-vit-b32,paraphrase,4,0.16197533905506134,97482048489.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,clip-vit-b32,sense_flip,0,0.25384634733200073,11844321898.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,clip-vit-b32,sense_flip,1,0.261344313621521,45394842176.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,clip-vit-b32,sense_flip,2,0.18771810829639435,68016869942.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,clip-vit-b32,sense_flip,3,0.23648887872695923,77861539717.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,clip-vit-b32,sense_flip,4,0.17362403869628906,97482048489.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,clip-vit-b32,compound_only,0,0.23852649331092834,11844321898.png,shrinking violet
+sheet:shrinking violet,clip-vit-b32,compound_only,1,0.24219314754009247,45394842176.png,shrinking violet
+sheet:shrinking violet,clip-vit-b32,compound_only,2,0.21637937426567078,68016869942.png,shrinking violet
+sheet:shrinking violet,clip-vit-b32,compound_only,3,0.23138940334320068,77861539717.png,shrinking violet
+sheet:shrinking violet,clip-vit-b32,compound_only,4,0.20317724347114563,97482048489.png,shrinking violet
+sheet:banana republic,clip-vit-b32,original,0,0.1999928206205368,09384622843.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,original,1,0.23548182845115662,14331448769.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,original,2,0.1842680126428604,42960735833.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,original,3,0.15550321340560913,54445954523.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,original,4,0.23070965707302094,59540059198.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,paraphrase,0,0.20871342718601227,09384622843.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,paraphrase,1,0.24148201942443848,14331448769.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,paraphrase,2,0.178507000207901,42960735833.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,paraphrase,3,0.16637466847896576,54445954523.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,paraphrase,4,0.2261141836643219,59540059198.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,clip-vit-b32,sense_flip,0,0.2133098542690277,09384622843.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,clip-vit-b32,sense_flip,1,0.19624754786491394,14331448769.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,clip-vit-b32,sense_flip,2,0.25316914916038513,42960735833.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,clip-vit-b32,sense_flip,3,0.1859375238418579,54445954523.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,clip-vit-b32,sense_flip,4,0.2473771721124649,59540059198.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,clip-vit-b32,compound_only,0,0.2067386656999588,09384622843.png,banana republic
+sheet:banana republic,clip-vit-b32,compound_only,1,0.21026526391506195,14331448769.png,banana republic
+sheet:banana republic,clip-vit-b32,compound_only,2,0.268426775932312,42960735833.png,banana republic
+sheet:banana republic,clip-vit-b32,compound_only,3,0.17324569821357727,54445954523.png,banana republic
+sheet:banana republic,clip-vit-b32,compound_only,4,0.26332539319992065,59540059198.png,banana republic
+sheet:private eye,clip-vit-b32,original,0,0.19899293780326843,37448041335.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,clip-vit-b32,original,1,0.2061510533094406,42541218123.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,clip-vit-b32,original,2,0.21275115013122559,66264001169.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,clip-vit-b32,original,3,0.23286470770835876,86990947307.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,clip-vit-b32,original,4,0.16385911405086517,95762945875.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,clip-vit-b32,paraphrase,0,0.19020523130893707,37448041335.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,clip-vit-b32,paraphrase,1,0.20004968345165253,42541218123.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,clip-vit-b32,paraphrase,2,0.18926729261875153,66264001169.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,clip-vit-b32,paraphrase,3,0.2095990926027298,86990947307.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,clip-vit-b32,paraphrase,4,0.14836812019348145,95762945875.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,clip-vit-b32,sense_flip,0,0.18192720413208008,37448041335.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,clip-vit-b32,sense_flip,1,0.20275136828422546,42541218123.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,clip-vit-b32,sense_flip,2,0.20561011135578156,66264001169.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,clip-vit-b32,sense_flip,3,0.19317245483398438,86990947307.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,clip-vit-b32,sense_flip,4,0.2182316780090332,95762945875.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,clip-vit-b32,compound_only,0,0.1637416034936905,37448041335.png,private eye
+sheet:private eye,clip-vit-b32,compound_only,1,0.19849103689193726,42541218123.png,private eye
+sheet:private eye,clip-vit-b32,compound_only,2,0.2052014023065567,66264001169.png,private eye
+sheet:private eye,clip-vit-b32,compound_only,3,0.21701441705226898,86990947307.png,private eye
+sheet:private eye,clip-vit-b32,compound_only,4,0.16180816292762756,95762945875.png,private eye
+sheet:pipe dream,clip-vit-b32,original,0,0.23422101140022278,02795863019.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,original,1,0.2229217290878296,41486582831.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,original,2,0.27987271547317505,57336253001.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,original,3,0.20895914733409882,75172836336.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,original,4,0.2746974229812622,89899531949.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,paraphrase,0,0.2285614311695099,02795863019.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,paraphrase,1,0.21562570333480835,41486582831.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,paraphrase,2,0.285012423992157,57336253001.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,paraphrase,3,0.1878005415201187,75172836336.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,paraphrase,4,0.27728164196014404,89899531949.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,clip-vit-b32,sense_flip,0,0.20156653225421906,02795863019.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,clip-vit-b32,sense_flip,1,0.18704864382743835,41486582831.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,clip-vit-b32,sense_flip,2,0.22285673022270203,57336253001.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,clip-vit-b32,sense_flip,3,0.13687779009342194,75172836336.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,clip-vit-b32,sense_flip,4,0.2426762878894806,89899531949.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,clip-vit-b32,compound_only,0,0.23699665069580078,02795863019.png,pipe dream
+sheet:pipe dream,clip-vit-b32,compound_only,1,0.2342013567686081,41486582831.png,pipe dream
+sheet:pipe dream,clip-vit-b32,compound_only,2,0.22634756565093994,57336253001.png,pipe dream
+sheet:pipe dream,clip-vit-b32,compound_only,3,0.22995585203170776,75172836336.png,pipe dream
+sheet:pipe dream,clip-vit-b32,compound_only,4,0.26504674553871155,89899531949.png,pipe dream
+sheet:rocket science,clip-vit-b32,original,0,0.25766369700431824,05490541317.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,original,1,0.17487749457359314,61309592117.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,original,2,0.22707977890968323,66888109136.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,original,3,0.21152128279209137,83472329575.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,original,4,0.22933268547058105,89043407312.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,paraphrase,0,0.26022621989250183,05490541317.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,paraphrase,1,0.19757422804832458,61309592117.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,paraphrase,2,0.2379411906003952,66888109136.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,paraphrase,3,0.2268926352262497,83472329575.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,paraphrase,4,0.24435538053512573,89043407312.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,clip-vit-b32,sense_flip,0,0.2375493347644806,05490541317.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,clip-vit-b32,sense_flip,1,0.1771969199180603,61309592117.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,clip-vit-b32,sense_flip,2,0.18115293979644775,66888109136.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,clip-vit-b32,sense_flip,3,0.18293572962284088,83472329575.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,clip-vit-b32,sense_flip,4,0.16386856138706207,89043407312.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,clip-vit-b32,compound_only,0,0.25199031829833984,05490541317.png,rocket science
+sheet:rocket science,clip-vit-b32,compound_only,1,0.17781426012516022,61309592117.png,rocket science
+sheet:rocket science,clip-vit-b32,compound_only,2,0.2058255970478058,66888109136.png,rocket science
+sheet:rocket science,clip-vit-b32,compound_only,3,0.19914977252483368,83472329575.png,rocket science
+sheet:rocket science,clip-vit-b32,compound_only,4,0.20477668941020966,89043407312.png,rocket science
+sheet:nest egg,clip-vit-b32,original,0,0.24309207499027252,02370420010.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,clip-vit-b32,original,1,0.22234751284122467,18562114617.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,clip-vit-b32,original,2,0.2397884726524353,23144357017.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,clip-vit-b32,original,3,0.29120683670043945,61212005778.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,clip-vit-b32,original,4,0.22172409296035767,62701169481.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,clip-vit-b32,paraphrase,0,0.2591443955898285,02370420010.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,clip-vit-b32,paraphrase,1,0.23166589438915253,18562114617.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,clip-vit-b32,paraphrase,2,0.2500913739204407,23144357017.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,clip-vit-b32,paraphrase,3,0.2960258722305298,61212005778.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,clip-vit-b32,paraphrase,4,0.23010921478271484,62701169481.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,clip-vit-b32,sense_flip,0,0.12235241383314133,02370420010.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,clip-vit-b32,sense_flip,1,0.11819848418235779,18562114617.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,clip-vit-b32,sense_flip,2,0.23767313361167908,23144357017.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,clip-vit-b32,sense_flip,3,0.28399574756622314,61212005778.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,clip-vit-b32,sense_flip,4,0.17504827678203583,62701169481.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,clip-vit-b32,compound_only,0,0.2074083685874939,02370420010.png,nest egg
+sheet:nest egg,clip-vit-b32,compound_only,1,0.16781838238239288,18562114617.png,nest egg
+sheet:nest egg,clip-vit-b32,compound_only,2,0.27824023365974426,23144357017.png,nest egg
+sheet:nest egg,clip-vit-b32,compound_only,3,0.29934585094451904,61212005778.png,nest egg
+sheet:nest egg,clip-vit-b32,compound_only,4,0.19836226105690002,62701169481.png,nest egg
+sheet:bull market,clip-vit-b32,original,0,0.1661371886730194,02072099056.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,clip-vit-b32,original,1,0.23988208174705505,16206684278.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,clip-vit-b32,original,2,0.20286506414413452,32267606120.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,clip-vit-b32,original,3,0.2315921187400818,52868171709.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,clip-vit-b32,original,4,0.22869530320167542,55188636806.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,clip-vit-b32,paraphrase,0,0.17852017283439636,02072099056.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,clip-vit-b32,paraphrase,1,0.2389160394668579,16206684278.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,clip-vit-b32,paraphrase,2,0.22895000874996185,32267606120.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,clip-vit-b32,paraphrase,3,0.248822420835495,52868171709.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,clip-vit-b32,paraphrase,4,0.22202149033546448,55188636806.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,clip-vit-b32,sense_flip,0,0.17958663403987885,02072099056.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,clip-vit-b32,sense_flip,1,0.22970443964004517,16206684278.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,clip-vit-b32,sense_flip,2,0.2583909034729004,32267606120.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,clip-vit-b32,sense_flip,3,0.24146024882793427,52868171709.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,clip-vit-b32,sense_flip,4,0.19878706336021423,55188636806.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,clip-vit-b32,compound_only,0,0.2191518396139145,02072099056.png,bull market
+sheet:bull market,clip-vit-b32,compound_only,1,0.24834826588630676,16206684278.png,bull market
+sheet:bull market,clip-vit-b32,compound_only,2,0.27490827441215515,32267606120.png,bull market
+sheet:bull market,clip-vit-b32,compound_only,3,0.27649763226509094,52868171709.png,bull market
+sheet:bull market,clip-vit-b32,compound_only,4,0.23685619235038757,55188636806.png,bull market
+sheet:beached whale,clip-vit-b32,original,0,0.17686228454113007,10430203037.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,clip-vit-b32,original,1,0.2205866575241089,29988565894.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,clip-vit-b32,original,2,0.21994805335998535,37685710911.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,clip-vit-b32,original,3,0.1884339153766632,44697847461.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,clip-vit-b32,original,4,0.24778886139392853,67110850257.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,clip-vit-b32,paraphrase,0,0.19624292850494385,10430203037.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,clip-vit-b32,paraphrase,1,0.23179173469543457,29988565894.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,clip-vit-b32,paraphrase,2,0.23830804228782654,37685710911.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,clip-vit-b32,paraphrase,3,0.20603960752487183,44697847461.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,clip-vit-b32,paraphrase,4,0.2497616708278656,67110850257.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,clip-vit-b32,sense_flip,0,0.11023323237895966,10430203037.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,clip-vit-b32,sense_flip,1,0.16840395331382751,29988565894.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,clip-vit-b32,sense_flip,2,0.19381442666053772,37685710911.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,clip-vit-b32,sense_flip,3,0.13521438837051392,44697847461.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,clip-vit-b32,sense_flip,4,0.24228468537330627,67110850257.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,clip-vit-b32,compound_only,0,0.12811684608459473,10430203037.png,beached whale
+sheet:beached whale,clip-vit-b32,compound_only,1,0.21798443794250488,29988565894.png,beached whale
+sheet:beached whale,clip-vit-b32,compound_only,2,0.2396862506866455,37685710911.png,beached whale
+sheet:beached whale,clip-vit-b32,compound_only,3,0.1528078317642212,44697847461.png,beached whale
+sheet:beached whale,clip-vit-b32,compound_only,4,0.28664517402648926,67110850257.png,beached whale
+sheet:lounge lizard,clip-vit-b32,original,0,0.2519553303718567,60914711661.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,clip-vit-b32,original,1,0.18993283808231354,71941017088.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,clip-vit-b32,original,2,0.1935315579175949,89810040757.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,clip-vit-b32,original,3,0.23677313327789307,90408626150.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,clip-vit-b32,original,4,0.24328383803367615,98466676612.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,clip-vit-b32,paraphrase,0,0.24118304252624512,60914711661.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,clip-vit-b32,paraphrase,1,0.16277609765529633,71941017088.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,clip-vit-b32,paraphrase,2,0.18032224476337433,89810040757.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,clip-vit-b32,paraphrase,3,0.21359288692474365,90408626150.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,clip-vit-b32,paraphrase,4,0.22327806055545807,98466676612.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,clip-vit-b32,sense_flip,0,0.1729356050491333,60914711661.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,clip-vit-b32,sense_flip,1,0.1524120271205902,71941017088.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,clip-vit-b32,sense_flip,2,0.16171813011169434,89810040757.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,clip-vit-b32,sense_flip,3,0.2707688808441162,90408626150.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,clip-vit-b32,sense_flip,4,0.12363958358764648,98466676612.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,clip-vit-b32,compound_only,0,0.24025101959705353,60914711661.png,lounge lizard
+sheet:lounge lizard,clip-vit-b32,compound_only,1,0.19025620818138123,71941017088.png,lounge lizard
+sheet:lounge lizard,clip-vit-b32,compound_only,2,0.18062464892864227,89810040757.png,lounge lizard
+sheet:lounge lizard,clip-vit-b32,compound_only,3,0.28338512778282166,90408626150.png,lounge lizard
+sheet:lounge lizard,clip-vit-b32,compound_only,4,0.20763815939426422,98466676612.png,lounge lizard
+sheet:bear market,clip-vit-b32,original,0,0.239405557513237,34535041645.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,clip-vit-b32,original,1,0.24325688183307648,41056104334.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,clip-vit-b32,original,2,0.17400586605072021,81444958673.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,clip-vit-b32,original,3,0.2628428041934967,81955291670.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,clip-vit-b32,original,4,0.18669095635414124,99596916072.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,clip-vit-b32,paraphrase,0,0.22870656847953796,34535041645.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,clip-vit-b32,paraphrase,1,0.2616156339645386,41056104334.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,clip-vit-b32,paraphrase,2,0.17937590181827545,81444958673.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,clip-vit-b32,paraphrase,3,0.26399168372154236,81955291670.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,clip-vit-b32,paraphrase,4,0.1827889084815979,99596916072.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,clip-vit-b32,sense_flip,0,0.26772502064704895,34535041645.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,clip-vit-b32,sense_flip,1,0.21227948367595673,41056104334.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,clip-vit-b32,sense_flip,2,0.17649155855178833,81444958673.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,clip-vit-b32,sense_flip,3,0.19800446927547455,81955291670.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,clip-vit-b32,sense_flip,4,0.17690607905387878,99596916072.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,clip-vit-b32,compound_only,0,0.28049033880233765,34535041645.png,bear market
+sheet:bear market,clip-vit-b32,compound_only,1,0.25186753273010254,41056104334.png,bear market
+sheet:bear market,clip-vit-b32,compound_only,2,0.1901715099811554,81444958673.png,bear market
+sheet:bear market,clip-vit-b32,compound_only,3,0.2490183711051941,81955291670.png,bear market
+sheet:bear market,clip-vit-b32,compound_only,4,0.21004155278205872,99596916072.png,bear market
+sheet:white hat,clip-vit-b32,original,0,0.22280894219875336,11696820520.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,clip-vit-b32,original,1,0.20550833642482758,12124292214.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,clip-vit-b32,original,2,0.2716788649559021,13755461305.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,clip-vit-b32,original,3,0.26006948947906494,39481587509.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,clip-vit-b32,original,4,0.26059556007385254,50305046415.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,clip-vit-b32,paraphrase,0,0.21506650745868683,11696820520.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,clip-vit-b32,paraphrase,1,0.20923805236816406,12124292214.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,clip-vit-b32,paraphrase,2,0.254063218832016,13755461305.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,clip-vit-b32,paraphrase,3,0.24758310616016388,39481587509.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,clip-vit-b32,paraphrase,4,0.2567991018295288,50305046415.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,clip-vit-b32,sense_flip,0,0.20268240571022034,11696820520.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,clip-vit-b32,sense_flip,1,0.16874581575393677,12124292214.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,clip-vit-b32,sense_flip,2,0.27936500310897827,13755461305.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,clip-vit-b32,sense_flip,3,0.1848745048046112,39481587509.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,clip-vit-b32,sense_flip,4,0.16910123825073242,50305046415.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,clip-vit-b32,compound_only,0,0.22614647448062897,11696820520.png,white hat
+sheet:white hat,clip-vit-b32,compound_only,1,0.1593727320432663,12124292214.png,white hat
+sheet:white hat,clip-vit-b32,compound_only,2,0.2809803783893585,13755461305.png,white hat
+sheet:white hat,clip-vit-b32,compound_only,3,0.1904458999633789,39481587509.png,white hat
+sheet:white hat,clip-vit-b32,compound_only,4,0.1643579751253128,50305046415.png,white hat
+sheet:green fingers,clip-vit-b32,original,0,0.2072935700416565,10027562830.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,clip-vit-b32,original,1,0.2886149287223816,38213294711.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,clip-vit-b32,original,2,0.23278358578681946,88406435457.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,clip-vit-b32,original,3,0.13466116786003113,88683770392.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,clip-vit-b32,original,4,0.21703752875328064,92628846416.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,clip-vit-b32,paraphrase,0,0.2076425701379776,10027562830.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,clip-vit-b32,paraphrase,1,0.3127078413963318,38213294711.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,clip-vit-b32,paraphrase,2,0.2338522970676422,88406435457.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,clip-vit-b32,paraphrase,3,0.13898161053657532,88683770392.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,clip-vit-b32,paraphrase,4,0.2317786067724228,92628846416.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,clip-vit-b32,sense_flip,0,0.2340914011001587,10027562830.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,clip-vit-b32,sense_flip,1,0.24361802637577057,38213294711.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,clip-vit-b32,sense_flip,2,0.19798196852207184,88406435457.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,clip-vit-b32,sense_flip,3,0.1088687926530838,88683770392.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,clip-vit-b32,sense_flip,4,0.1671977937221527,92628846416.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,clip-vit-b32,compound_only,0,0.2628551125526428,10027562830.png,green fingers
+sheet:green fingers,clip-vit-b32,compound_only,1,0.25577226281166077,38213294711.png,green fingers
+sheet:green fingers,clip-vit-b32,compound_only,2,0.2684478461742401,88406435457.png,green fingers
+sheet:green fingers,clip-vit-b32,compound_only,3,0.17913474142551422,88683770392.png,green fingers
+sheet:green fingers,clip-vit-b32,compound_only,4,0.2683260440826416,92628846416.png,green fingers
+sheet:devil's advocate,clip-vit-b32,original,0,0.21490885317325592,11847407637.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,original,1,0.21254977583885193,45875492932.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,original,2,0.19775539636611938,77995675587.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,original,3,0.18018528819084167,86883605636.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,original,4,0.167461097240448,95645261777.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,paraphrase,0,0.21939407289028168,11847407637.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,paraphrase,1,0.21140089631080627,45875492932.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,paraphrase,2,0.18424786627292633,77995675587.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,paraphrase,3,0.1691378802061081,86883605636.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,paraphrase,4,0.16276752948760986,95645261777.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,clip-vit-b32,sense_flip,0,0.24051308631896973,11847407637.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,clip-vit-b32,sense_flip,1,0.29307112097740173,45875492932.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,clip-vit-b32,sense_flip,2,0.24876365065574646,77995675587.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,clip-vit-b32,sense_flip,3,0.2637718617916107,86883605636.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,clip-vit-b32,sense_flip,4,0.2449178397655487,95645261777.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,clip-vit-b32,compound_only,0,0.18846824765205383,11847407637.png,devil's advocate
+sheet:devil's advocate,clip-vit-b32,compound_only,1,0.29050201177597046,45875492932.png,devil's advocate
+sheet:devil's advocate,clip-vit-b32,compound_only,2,0.21335189044475555,77995675587.png,devil's advocate
+sheet:devil's advocate,clip-vit-b32,compound_only,3,0.20218248665332794,86883605636.png,devil's advocate
+sheet:devil's advocate,clip-vit-b32,compound_only,4,0.1873251497745514,95645261777.png,devil's advocate
+sheet:piece of cake,clip-vit-b32,original,0,0.26445502042770386,04237996522.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,clip-vit-b32,original,1,0.23196159303188324,55124577858.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,clip-vit-b32,original,2,0.28259968757629395,78485019666.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,clip-vit-b32,original,3,0.1973082423210144,84842839046.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,clip-vit-b32,original,4,0.20717069506645203,96911519929.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,clip-vit-b32,paraphrase,0,0.25080129504203796,04237996522.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,clip-vit-b32,paraphrase,1,0.21763768792152405,55124577858.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,clip-vit-b32,paraphrase,2,0.26759472489356995,78485019666.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,clip-vit-b32,paraphrase,3,0.17147459089756012,84842839046.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,clip-vit-b32,paraphrase,4,0.19388321042060852,96911519929.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,clip-vit-b32,sense_flip,0,0.21574340760707855,04237996522.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,clip-vit-b32,sense_flip,1,0.1882779747247696,55124577858.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,clip-vit-b32,sense_flip,2,0.21980808675289154,78485019666.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,clip-vit-b32,sense_flip,3,0.191599041223526,84842839046.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,clip-vit-b32,sense_flip,4,0.16463327407836914,96911519929.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,clip-vit-b32,compound_only,0,0.2708445191383362,04237996522.png,piece of cake
+sheet:piece of cake,clip-vit-b32,compound_only,1,0.21365411579608917,55124577858.png,piece of cake
+sheet:piece of cake,clip-vit-b32,compound_only,2,0.2862357497215271,78485019666.png,piece of cake
+sheet:piece of cake,clip-vit-b32,compound_only,3,0.19090114533901215,84842839046.png,piece of cake
+sheet:piece of cake,clip-vit-b32,compound_only,4,0.19276712834835052,96911519929.png,piece of cake
+sheet:brass ring,clip-vit-b32,original,0,0.2011471688747406,51003386336.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,clip-vit-b32,original,1,0.16853351891040802,65189326623.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,clip-vit-b32,original,2,0.2377728521823883,80706529304.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,clip-vit-b32,original,3,0.17649556696414948,95672336968.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,clip-vit-b32,original,4,0.2705748975276947,96956947028.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,clip-vit-b32,paraphrase,0,0.20969578623771667,51003386336.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,clip-vit-b32,paraphrase,1,0.1941693127155304,65189326623.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,clip-vit-b32,paraphrase,2,0.2347223311662674,80706529304.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,clip-vit-b32,paraphrase,3,0.2032690942287445,95672336968.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,clip-vit-b32,paraphrase,4,0.27398350834846497,96956947028.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,clip-vit-b32,sense_flip,0,0.24211041629314423,51003386336.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,clip-vit-b32,sense_flip,1,0.21266138553619385,65189326623.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,clip-vit-b32,sense_flip,2,0.2596105933189392,80706529304.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,clip-vit-b32,sense_flip,3,0.2070157676935196,95672336968.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,clip-vit-b32,sense_flip,4,0.26331448554992676,96956947028.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,clip-vit-b32,compound_only,0,0.1822606921195984,51003386336.png,brass ring
+sheet:brass ring,clip-vit-b32,compound_only,1,0.18139274418354034,65189326623.png,brass ring
+sheet:brass ring,clip-vit-b32,compound_only,2,0.2597256302833557,80706529304.png,brass ring
+sheet:brass ring,clip-vit-b32,compound_only,3,0.17903733253479004,95672336968.png,brass ring
+sheet:brass ring,clip-vit-b32,compound_only,4,0.2861212491989136,96956947028.png,brass ring
+sheet:ghost town,clip-vit-b32,original,0,0.21673721075057983,08510094453.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,clip-vit-b32,original,1,0.2630557715892792,77229322693.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,clip-vit-b32,original,2,0.2570280432701111,81343436490.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,clip-vit-b32,original,3,0.17185042798519135,95676628446.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,clip-vit-b32,original,4,0.2025190144777298,96149834283.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,clip-vit-b32,paraphrase,0,0.21432049572467804,08510094453.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,clip-vit-b32,paraphrase,1,0.25446537137031555,77229322693.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,clip-vit-b32,paraphrase,2,0.26969191431999207,81343436490.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,clip-vit-b32,paraphrase,3,0.18659712374210358,95676628446.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,clip-vit-b32,paraphrase,4,0.19207364320755005,96149834283.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,clip-vit-b32,sense_flip,0,0.1883174031972885,08510094453.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,clip-vit-b32,sense_flip,1,0.21543556451797485,77229322693.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,clip-vit-b32,sense_flip,2,0.24322649836540222,81343436490.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,clip-vit-b32,sense_flip,3,0.18070492148399353,95676628446.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,clip-vit-b32,sense_flip,4,0.16619792580604553,96149834283.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,clip-vit-b32,compound_only,0,0.22840656340122223,08510094453.png,ghost town
+sheet:ghost town,clip-vit-b32,compound_only,1,0.28139838576316833,77229322693.png,ghost town
+sheet:ghost town,clip-vit-b32,compound_only,2,0.25903138518333435,81343436490.png,ghost town
+sheet:ghost town,clip-vit-b32,compound_only,3,0.19864493608474731,95676628446.png,ghost town
+sheet:ghost town,clip-vit-b32,compound_only,4,0.20527340471744537,96149834283.png,ghost town
+sheet:secret santa,clip-vit-b32,original,0,0.26784923672676086,43012219877.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,clip-vit-b32,original,1,0.19002306461334229,43315095878.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,clip-vit-b32,original,2,0.30412569642066956,53937857464.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,clip-vit-b32,original,3,0.21109990775585175,73884284579.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,clip-vit-b32,original,4,0.18206381797790527,83896740010.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,clip-vit-b32,paraphrase,0,0.280596524477005,43012219877.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,clip-vit-b32,paraphrase,1,0.20019163191318512,43315095878.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,clip-vit-b32,paraphrase,2,0.3089078664779663,53937857464.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,clip-vit-b32,paraphrase,3,0.21691268682479858,73884284579.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,clip-vit-b32,paraphrase,4,0.18930290639400482,83896740010.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,clip-vit-b32,sense_flip,0,0.22945231199264526,43012219877.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,clip-vit-b32,sense_flip,1,0.18204562366008759,43315095878.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,clip-vit-b32,sense_flip,2,0.21763387322425842,53937857464.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,clip-vit-b32,sense_flip,3,0.24696104228496552,73884284579.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,clip-vit-b32,sense_flip,4,0.16651269793510437,83896740010.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,clip-vit-b32,compound_only,0,0.2609427571296692,43012219877.png,secret santa
+sheet:secret santa,clip-vit-b32,compound_only,1,0.2353421151638031,43315095878.png,secret santa
+sheet:secret santa,clip-vit-b32,compound_only,2,0.2629694938659668,53937857464.png,secret santa
+sheet:secret santa,clip-vit-b32,compound_only,3,0.26291441917419434,73884284579.png,secret santa
+sheet:secret santa,clip-vit-b32,compound_only,4,0.19860363006591797,83896740010.png,secret santa
+sheet:dirty word,clip-vit-b32,original,0,0.17528757452964783,06993539786.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,clip-vit-b32,original,1,0.14483849704265594,14069763077.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,clip-vit-b32,original,2,0.14889732003211975,24899523859.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,clip-vit-b32,original,3,0.22460384666919708,36466202137.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,clip-vit-b32,original,4,0.1830229014158249,44754936991.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,clip-vit-b32,paraphrase,0,0.17494843900203705,06993539786.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,clip-vit-b32,paraphrase,1,0.13751325011253357,14069763077.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,clip-vit-b32,paraphrase,2,0.14974795281887054,24899523859.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,clip-vit-b32,paraphrase,3,0.21456103026866913,36466202137.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,clip-vit-b32,paraphrase,4,0.1792314648628235,44754936991.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,clip-vit-b32,sense_flip,0,0.2213624119758606,06993539786.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,clip-vit-b32,sense_flip,1,0.1896820068359375,14069763077.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,clip-vit-b32,sense_flip,2,0.18921832740306854,24899523859.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,clip-vit-b32,sense_flip,3,0.23145899176597595,36466202137.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,clip-vit-b32,sense_flip,4,0.22601830959320068,44754936991.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,clip-vit-b32,compound_only,0,0.20246179401874542,06993539786.png,dirty word
+sheet:dirty word,clip-vit-b32,compound_only,1,0.1930839568376541,14069763077.png,dirty word
+sheet:dirty word,clip-vit-b32,compound_only,2,0.16870899498462677,24899523859.png,dirty word
+sheet:dirty word,clip-vit-b32,compound_only,3,0.2327968329191208,36466202137.png,dirty word
+sheet:dirty word,clip-vit-b32,compound_only,4,0.21027520298957825,44754936991.png,dirty word
+sheet:close shave,clip-vit-b32,original,0,0.14515897631645203,15095694666.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,clip-vit-b32,original,1,0.26113349199295044,36654367033.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,clip-vit-b32,original,2,0.18348994851112366,55410405875.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,clip-vit-b32,original,3,0.2873353362083435,61687169887.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,clip-vit-b32,original,4,0.14309930801391602,89483662888.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,clip-vit-b32,paraphrase,0,0.16814465820789337,15095694666.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,clip-vit-b32,paraphrase,1,0.2567926049232483,36654367033.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,clip-vit-b32,paraphrase,2,0.202225461602211,55410405875.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,clip-vit-b32,paraphrase,3,0.28829139471054077,61687169887.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,clip-vit-b32,paraphrase,4,0.1473563015460968,89483662888.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,clip-vit-b32,sense_flip,0,0.12874704599380493,15095694666.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,clip-vit-b32,sense_flip,1,0.17684969305992126,36654367033.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,clip-vit-b32,sense_flip,2,0.18234291672706604,55410405875.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,clip-vit-b32,sense_flip,3,0.18168297410011292,61687169887.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,clip-vit-b32,sense_flip,4,0.09570774435997009,89483662888.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,clip-vit-b32,compound_only,0,0.18476499617099762,15095694666.png,close shave
+sheet:close shave,clip-vit-b32,compound_only,1,0.23833024501800537,36654367033.png,close shave
+sheet:close shave,clip-vit-b32,compound_only,2,0.21439515054225922,55410405875.png,close shave
+sheet:close shave,clip-vit-b32,compound_only,3,0.286981463432312,61687169887.png,close shave
+sheet:close shave,clip-vit-b32,compound_only,4,0.17928218841552734,89483662888.png,close shave
+sheet:top dog,clip-vit-b32,original,0,0.16601698100566864,38568900802.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,clip-vit-b32,original,1,0.20527471601963043,43207170783.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,clip-vit-b32,original,2,0.19797387719154358,44297130521.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,clip-vit-b32,original,3,0.2056337296962738,62040589986.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,clip-vit-b32,original,4,0.11175860464572906,76177115752.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,clip-vit-b32,paraphrase,0,0.1625155210494995,38568900802.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,clip-vit-b32,paraphrase,1,0.20767493546009064,43207170783.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,clip-vit-b32,paraphrase,2,0.20500177145004272,44297130521.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,clip-vit-b32,paraphrase,3,0.2093946933746338,62040589986.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,clip-vit-b32,paraphrase,4,0.11489465087652206,76177115752.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,clip-vit-b32,sense_flip,0,0.1973101943731308,38568900802.png,We now face a future where we're no longer top dog 
+sheet:top dog,clip-vit-b32,sense_flip,1,0.22253207862377167,43207170783.png,We now face a future where we're no longer top dog 
+sheet:top dog,clip-vit-b32,sense_flip,2,0.21242655813694,44297130521.png,We now face a future where we're no longer top dog 
+sheet:top dog,clip-vit-b32,sense_flip,3,0.2470177412033081,62040589986.png,We now face a future where we're no longer top dog 
+sheet:top dog,clip-vit-b32,sense_flip,4,0.21846503019332886,76177115752.png,We now face a future where we're no longer top dog 
+sheet:top dog,clip-vit-b32,compound_only,0,0.18981154263019562,38568900802.png,top dog
+sheet:top dog,clip-vit-b32,compound_only,1,0.24117478728294373,43207170783.png,top dog
+sheet:top dog,clip-vit-b32,compound_only,2,0.19968798756599426,44297130521.png,top dog
+sheet:top dog,clip-vit-b32,compound_only,3,0.2689242660999298,62040589986.png,top dog
+sheet:top dog,clip-vit-b32,compound_only,4,0.1877846121788025,76177115752.png,top dog
+sheet:eye candy,clip-vit-b32,original,0,0.1464795172214508,00230957504.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,clip-vit-b32,original,1,0.2614477574825287,33933826748.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,clip-vit-b32,original,2,0.19630850851535797,67393713269.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,clip-vit-b32,original,3,0.25213822722435,74941070286.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,clip-vit-b32,original,4,0.1585536003112793,77288299313.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,clip-vit-b32,paraphrase,0,0.13838620483875275,00230957504.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,clip-vit-b32,paraphrase,1,0.2721620798110962,33933826748.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,clip-vit-b32,paraphrase,2,0.20728257298469543,67393713269.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,clip-vit-b32,paraphrase,3,0.256376177072525,74941070286.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,clip-vit-b32,paraphrase,4,0.16255809366703033,77288299313.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,clip-vit-b32,sense_flip,0,0.2026703804731369,00230957504.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,clip-vit-b32,sense_flip,1,0.21267832815647125,33933826748.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,clip-vit-b32,sense_flip,2,0.2064216434955597,67393713269.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,clip-vit-b32,sense_flip,3,0.16407227516174316,74941070286.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,clip-vit-b32,sense_flip,4,0.21536517143249512,77288299313.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,clip-vit-b32,compound_only,0,0.19246280193328857,00230957504.png,eye candy
+sheet:eye candy,clip-vit-b32,compound_only,1,0.24955333769321442,33933826748.png,eye candy
+sheet:eye candy,clip-vit-b32,compound_only,2,0.221784308552742,67393713269.png,eye candy
+sheet:eye candy,clip-vit-b32,compound_only,3,0.20902007818222046,74941070286.png,eye candy
+sheet:eye candy,clip-vit-b32,compound_only,4,0.19177371263504028,77288299313.png,eye candy
+sheet:hot potato,clip-vit-b32,original,0,0.18829625844955444,20231777670.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,clip-vit-b32,original,1,0.12717768549919128,31362616456.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,clip-vit-b32,original,2,0.18814362585544586,73009108593.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,clip-vit-b32,original,3,0.11004065722227097,84435539379.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,clip-vit-b32,original,4,0.131656676530838,95656943243.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,clip-vit-b32,paraphrase,0,0.19313514232635498,20231777670.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,clip-vit-b32,paraphrase,1,0.13483405113220215,31362616456.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,clip-vit-b32,paraphrase,2,0.21148936450481415,73009108593.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,clip-vit-b32,paraphrase,3,0.12961915135383606,84435539379.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,clip-vit-b32,paraphrase,4,0.14765655994415283,95656943243.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,clip-vit-b32,sense_flip,0,0.17198896408081055,20231777670.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,clip-vit-b32,sense_flip,1,0.21019980311393738,31362616456.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,clip-vit-b32,sense_flip,2,0.21603143215179443,73009108593.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,clip-vit-b32,sense_flip,3,0.18599489331245422,84435539379.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,clip-vit-b32,sense_flip,4,0.17967267334461212,95656943243.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,clip-vit-b32,compound_only,0,0.260252982378006,20231777670.png,hot potato
+sheet:hot potato,clip-vit-b32,compound_only,1,0.1803179234266281,31362616456.png,hot potato
+sheet:hot potato,clip-vit-b32,compound_only,2,0.2751751244068146,73009108593.png,hot potato
+sheet:hot potato,clip-vit-b32,compound_only,3,0.1610865592956543,84435539379.png,hot potato
+sheet:hot potato,clip-vit-b32,compound_only,4,0.15933246910572052,95656943243.png,hot potato
+sheet:black box,clip-vit-b32,original,0,0.29123860597610474,41077897719.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,clip-vit-b32,original,1,0.21800333261489868,60904898706.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,clip-vit-b32,original,2,0.15360569953918457,73920583487.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,clip-vit-b32,original,3,0.20504826307296753,76956198734.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,clip-vit-b32,original,4,0.20935845375061035,82295944756.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,clip-vit-b32,paraphrase,0,0.26343798637390137,41077897719.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,clip-vit-b32,paraphrase,1,0.2134239375591278,60904898706.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,clip-vit-b32,paraphrase,2,0.10406956821680069,73920583487.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,clip-vit-b32,paraphrase,3,0.18277031183242798,76956198734.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,clip-vit-b32,paraphrase,4,0.20886853337287903,82295944756.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,clip-vit-b32,sense_flip,0,0.30040857195854187,41077897719.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,clip-vit-b32,sense_flip,1,0.2665616571903229,60904898706.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,clip-vit-b32,sense_flip,2,0.19875440001487732,73920583487.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,clip-vit-b32,sense_flip,3,0.218349888920784,76956198734.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,clip-vit-b32,sense_flip,4,0.26429370045661926,82295944756.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,clip-vit-b32,compound_only,0,0.27354082465171814,41077897719.png,black box
+sheet:black box,clip-vit-b32,compound_only,1,0.2568743824958801,60904898706.png,black box
+sheet:black box,clip-vit-b32,compound_only,2,0.1729503870010376,73920583487.png,black box
+sheet:black box,clip-vit-b32,compound_only,3,0.20111176371574402,76956198734.png,black box
+sheet:black box,clip-vit-b32,compound_only,4,0.1956845074892044,82295944756.png,black box
+sheet:acid test,clip-vit-b32,original,0,0.25858551263809204,02817176209.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,clip-vit-b32,original,1,0.2504519820213318,03133054749.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,clip-vit-b32,original,2,0.20320630073547363,38840705602.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,clip-vit-b32,original,3,0.23440822958946228,45105971201.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,clip-vit-b32,original,4,0.20491357147693634,76398012989.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,clip-vit-b32,paraphrase,0,0.25256699323654175,02817176209.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,clip-vit-b32,paraphrase,1,0.2595030665397644,03133054749.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,clip-vit-b32,paraphrase,2,0.20313279330730438,38840705602.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,clip-vit-b32,paraphrase,3,0.25049757957458496,45105971201.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,clip-vit-b32,paraphrase,4,0.1914512664079666,76398012989.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,clip-vit-b32,sense_flip,0,0.15719221532344818,02817176209.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,clip-vit-b32,sense_flip,1,0.17413534224033356,03133054749.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,clip-vit-b32,sense_flip,2,0.12912632524967194,38840705602.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,clip-vit-b32,sense_flip,3,0.15858228504657745,45105971201.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,clip-vit-b32,sense_flip,4,0.1489790976047516,76398012989.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,clip-vit-b32,compound_only,0,0.22422271966934204,02817176209.png,acid test
+sheet:acid test,clip-vit-b32,compound_only,1,0.24645526707172394,03133054749.png,acid test
+sheet:acid test,clip-vit-b32,compound_only,2,0.17492178082466125,38840705602.png,acid test
+sheet:acid test,clip-vit-b32,compound_only,3,0.2234097123146057,45105971201.png,acid test
+sheet:acid test,clip-vit-b32,compound_only,4,0.1895415186882019,76398012989.png,acid test
+sheet:pins and needles,clip-vit-b32,original,0,0.16104157269001007,18951355308.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,clip-vit-b32,original,1,0.1410699337720871,24771463968.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,clip-vit-b32,original,2,0.10288383811712265,31343098424.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,clip-vit-b32,original,3,0.1618414968252182,62351469038.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,clip-vit-b32,original,4,0.18886590003967285,69262707128.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,clip-vit-b32,paraphrase,0,0.1808268278837204,18951355308.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,clip-vit-b32,paraphrase,1,0.150941401720047,24771463968.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,clip-vit-b32,paraphrase,2,0.13046246767044067,31343098424.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,clip-vit-b32,paraphrase,3,0.1681019365787506,62351469038.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,clip-vit-b32,paraphrase,4,0.19365626573562622,69262707128.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,clip-vit-b32,sense_flip,0,0.21807074546813965,18951355308.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,clip-vit-b32,sense_flip,1,0.25164514780044556,24771463968.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,clip-vit-b32,sense_flip,2,0.20897755026817322,31343098424.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,clip-vit-b32,sense_flip,3,0.21276621520519257,62351469038.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,clip-vit-b32,sense_flip,4,0.220693901181221,69262707128.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,clip-vit-b32,compound_only,0,0.24245619773864746,18951355308.png,pins and needles
+sheet:pins and needles,clip-vit-b32,compound_only,1,0.22268101572990417,24771463968.png,pins and needles
+sheet:pins and needles,clip-vit-b32,compound_only,2,0.22304849326610565,31343098424.png,pins and needles
+sheet:pins and needles,clip-vit-b32,compound_only,3,0.2009515017271042,62351469038.png,pins and needles
+sheet:pins and needles,clip-vit-b32,compound_only,4,0.20888929069042206,69262707128.png,pins and needles
+sheet:bun in the oven,clip-vit-b32,original,0,0.22372017800807953,24126898562.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,clip-vit-b32,original,1,0.22550801932811737,50796495623.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,clip-vit-b32,original,2,0.1886017620563507,64309391652.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,clip-vit-b32,original,3,0.25390154123306274,68092803556.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,clip-vit-b32,original,4,0.25390154123306274,69447699784.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,clip-vit-b32,paraphrase,0,0.20097792148590088,24126898562.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,clip-vit-b32,paraphrase,1,0.20263344049453735,50796495623.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,clip-vit-b32,paraphrase,2,0.20406973361968994,64309391652.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,clip-vit-b32,paraphrase,3,0.26231124997138977,68092803556.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,clip-vit-b32,paraphrase,4,0.26231124997138977,69447699784.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,clip-vit-b32,sense_flip,0,0.2336021214723587,24126898562.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,clip-vit-b32,sense_flip,1,0.21688948571681976,50796495623.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,clip-vit-b32,sense_flip,2,0.18383002281188965,64309391652.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,clip-vit-b32,sense_flip,3,0.2011764794588089,68092803556.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,clip-vit-b32,sense_flip,4,0.2011764794588089,69447699784.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,clip-vit-b32,compound_only,0,0.23341037333011627,24126898562.png,bun in the oven
+sheet:bun in the oven,clip-vit-b32,compound_only,1,0.20183627307415009,50796495623.png,bun in the oven
+sheet:bun in the oven,clip-vit-b32,compound_only,2,0.18454600870609283,64309391652.png,bun in the oven
+sheet:bun in the oven,clip-vit-b32,compound_only,3,0.22396424412727356,68092803556.png,bun in the oven
+sheet:bun in the oven,clip-vit-b32,compound_only,4,0.22396424412727356,69447699784.png,bun in the oven
+sheet:silver bullet,clip-vit-b32,original,0,0.1639653444290161,14577105224.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,clip-vit-b32,original,1,0.22809800505638123,42403978271.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,clip-vit-b32,original,2,0.16343450546264648,44193989525.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,clip-vit-b32,original,3,0.18494145572185516,48187131860.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,clip-vit-b32,original,4,0.1796761453151703,87765926961.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,clip-vit-b32,paraphrase,0,0.17549002170562744,14577105224.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,clip-vit-b32,paraphrase,1,0.24629315733909607,42403978271.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,clip-vit-b32,paraphrase,2,0.17797307670116425,44193989525.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,clip-vit-b32,paraphrase,3,0.21232318878173828,48187131860.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,clip-vit-b32,paraphrase,4,0.19064056873321533,87765926961.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,clip-vit-b32,sense_flip,0,0.2048487514257431,14577105224.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,clip-vit-b32,sense_flip,1,0.2206689417362213,42403978271.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,clip-vit-b32,sense_flip,2,0.22920027375221252,44193989525.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,clip-vit-b32,sense_flip,3,0.1965866982936859,48187131860.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,clip-vit-b32,sense_flip,4,0.21169798076152802,87765926961.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,clip-vit-b32,compound_only,0,0.1722865104675293,14577105224.png,silver bullet
+sheet:silver bullet,clip-vit-b32,compound_only,1,0.21049098670482635,42403978271.png,silver bullet
+sheet:silver bullet,clip-vit-b32,compound_only,2,0.17821961641311646,44193989525.png,silver bullet
+sheet:silver bullet,clip-vit-b32,compound_only,3,0.18601153790950775,48187131860.png,silver bullet
+sheet:silver bullet,clip-vit-b32,compound_only,4,0.1534551978111267,87765926961.png,silver bullet
