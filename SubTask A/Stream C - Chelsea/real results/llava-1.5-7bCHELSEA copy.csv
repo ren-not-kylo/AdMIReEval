@@ -1,0 +1,621 @@
+item_id,model,input_variant,image_idx,score,image_name,text
+sheet:elbow grease,llava-1.5-7b,original,0,0.1874969237360702,35234427395.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,llava-1.5-7b,original,1,0.6093723874685892,39938261459.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,llava-1.5-7b,original,2,0.2499970652458181,53378381715.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,llava-1.5-7b,original,3,-0.984379004946689,54879908369.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,llava-1.5-7b,original,4,-0.3281282072328402,74852536462.png,It took a lot of elbow grease to get the old engine running again.
+sheet:elbow grease,llava-1.5-7b,paraphrase,0,0.8749973562429716,35234427395.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,llava-1.5-7b,paraphrase,1,1.4687480851249326,39938261459.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,llava-1.5-7b,paraphrase,2,1.0937478442937874,53378381715.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,llava-1.5-7b,paraphrase,3,-0.48437863950572435,54879908369.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,llava-1.5-7b,paraphrase,4,0.18749707435056706,74852536462.png,Getting the old engine to run again required quite a bit of elbow grease.
+sheet:elbow grease,llava-1.5-7b,sense_flip,0,-0.2343771992715169,35234427395.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,llava-1.5-7b,sense_flip,1,-0.3437521018407672,39938261459.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,llava-1.5-7b,sense_flip,2,-0.2656268089431073,53378381715.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,llava-1.5-7b,sense_flip,3,-1.359377656995214,54879908369.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,llava-1.5-7b,sense_flip,4,-0.359377056321037,74852536462.png,"After a long day supporting herself with her arms, she applied some elbow grease to soothe her dry, cracked skin."
+sheet:elbow grease,llava-1.5-7b,compound_only,0,2.203124194151144,35234427395.png,elbow grease
+sheet:elbow grease,llava-1.5-7b,compound_only,1,2.6718742304316265,39938261459.png,elbow grease
+sheet:elbow grease,llava-1.5-7b,compound_only,2,2.906249251664242,53378381715.png,elbow grease
+sheet:elbow grease,llava-1.5-7b,compound_only,3,-0.625001147533677,54879908369.png,elbow grease
+sheet:elbow grease,llava-1.5-7b,compound_only,4,1.2187491397675778,74852536462.png,elbow grease
+sheet:night owl,llava-1.5-7b,original,0,0.4374985079280549,00982495584.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,llava-1.5-7b,original,1,-0.15625137371930364,61697797701.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,llava-1.5-7b,original,2,-0.3906268562885913,89375227504.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,llava-1.5-7b,original,3,-0.8281264678715665,93189810779.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,llava-1.5-7b,original,4,-1.3125016380255872,93541983868.png,"It's a constant battle for us, as he is a morning person and I am a night owl, so I find that going to sleep at 9.30 really cuts out the best hours."
+sheet:night owl,llava-1.5-7b,paraphrase,0,0.32812353632484204,00982495584.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,llava-1.5-7b,paraphrase,1,-0.31250128640580144,61697797701.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,llava-1.5-7b,paraphrase,2,-0.32812667500997605,89375227504.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,llava-1.5-7b,paraphrase,3,-0.781251249909932,93189810779.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,llava-1.5-7b,paraphrase,4,-1.2656267095867406,93541983868.png,"He’s more of a morning person and I’m a night owl, so 9:30 bedtime cuts out the best hours. It really is a constant battle."
+sheet:night owl,llava-1.5-7b,sense_flip,0,2.07812383449642,00982495584.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,llava-1.5-7b,sense_flip,1,0.7656235831376108,61697797701.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,llava-1.5-7b,sense_flip,2,1.2499980953666814,89375227504.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,llava-1.5-7b,sense_flip,3,0.24999844700683127,93189810779.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,llava-1.5-7b,sense_flip,4,-0.6093772316881818,93541983868.png,The photographer stayed up until midnight to capture a perfect shot of the elusive night owl.
+sheet:night owl,llava-1.5-7b,compound_only,0,3.281249325359404,00982495584.png,night owl
+sheet:night owl,llava-1.5-7b,compound_only,1,2.6249992674405114,61697797701.png,night owl
+sheet:night owl,llava-1.5-7b,compound_only,2,1.8749992168112364,89375227504.png,night owl
+sheet:night owl,llava-1.5-7b,compound_only,3,2.2187491560515937,93189810779.png,night owl
+sheet:night owl,llava-1.5-7b,compound_only,4,-0.8125013098556373,93541983868.png,night owl
+sheet:heart of gold,llava-1.5-7b,original,0,1.0781230346557003,54240592941.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,llava-1.5-7b,original,1,1.1249972216315172,78062290185.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,llava-1.5-7b,original,2,1.0312474280004658,86137977215.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,llava-1.5-7b,original,3,-0.32812802040960776,90660547751.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,llava-1.5-7b,original,4,0.749997730781093,92088849364.png,Even the somewhat seedy failed private eye has a heart of gold (and a bad hairstyle).
+sheet:heart of gold,llava-1.5-7b,paraphrase,0,1.0156230488693083,54240592941.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,llava-1.5-7b,paraphrase,1,1.140622300449973,78062290185.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,llava-1.5-7b,paraphrase,2,0.6406220558219395,86137977215.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,llava-1.5-7b,paraphrase,3,-0.8125035925523783,90660547751.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,llava-1.5-7b,paraphrase,4,0.7031227524972117,92088849364.png,"Even the shabby, washed-up detective turns out to have a heart of gold (along with an unfortunate haircut)."
+sheet:heart of gold,llava-1.5-7b,sense_flip,0,0.046872920123028905,54240592941.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,llava-1.5-7b,sense_flip,1,-1.0000028566306405,78062290185.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,llava-1.5-7b,sense_flip,2,-1.2187528468069964,86137977215.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,llava-1.5-7b,sense_flip,3,-1.3593771724696921,90660547751.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,llava-1.5-7b,sense_flip,4,0.6406229730257813,92088849364.png,"Among the museum's rarest items they found a priceless heart of gold, gleaming under the soft lights."
+sheet:heart of gold,llava-1.5-7b,compound_only,0,2.0312492944445566,54240592941.png,heart of gold
+sheet:heart of gold,llava-1.5-7b,compound_only,1,1.2499991812268192,78062290185.png,heart of gold
+sheet:heart of gold,llava-1.5-7b,compound_only,2,0.8749990610225673,86137977215.png,heart of gold
+sheet:heart of gold,llava-1.5-7b,compound_only,3,-0.6875010912323951,90660547751.png,heart of gold
+sheet:heart of gold,llava-1.5-7b,compound_only,4,1.5937491584844103,92088849364.png,heart of gold
+sheet:agony aunt,llava-1.5-7b,original,0,-1.1250029685592047,02512838127.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,llava-1.5-7b,original,1,-0.8281277012398078,32964421720.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,llava-1.5-7b,original,2,-1.156253250024566,57658144685.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,llava-1.5-7b,original,3,-1.2656277389266322,83600499282.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,llava-1.5-7b,original,4,-1.2968775957057943,92533456778.png,"ESA's Space Weather Office is like Europe's stellar agony aunt, offering forecasts, advice and information for any organisation, individual or institution vulnerable to space phenomena."
+sheet:agony aunt,llava-1.5-7b,paraphrase,0,-1.1250031543473114,02512838127.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,llava-1.5-7b,paraphrase,1,-0.9062527721083171,32964421720.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,llava-1.5-7b,paraphrase,2,-1.078128390043343,57658144685.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,llava-1.5-7b,paraphrase,3,-1.0937529312762315,83600499282.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,llava-1.5-7b,paraphrase,4,-1.2343776415169572,92533456778.png,"ESA's Space Weather Office acts as Europe's stellar agony aunt, providing forecasts, guidance and information to any organisation or person at risk from space phenomena."
+sheet:agony aunt,llava-1.5-7b,sense_flip,0,0.46874762858291064,02512838127.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,llava-1.5-7b,sense_flip,1,-0.1875022726281408,32964421720.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,llava-1.5-7b,sense_flip,2,-1.0937535627109725,57658144685.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,llava-1.5-7b,sense_flip,3,-0.9218778195617325,83600499282.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,llava-1.5-7b,sense_flip,4,-1.2968783909743316,92533456778.png,"The agony aunt crawls the ruins of the city with her nieces, harvesting the pain and suffering of the souls trapped there."
+sheet:agony aunt,llava-1.5-7b,compound_only,0,1.515624261747167,02512838127.png,agony aunt
+sheet:agony aunt,llava-1.5-7b,compound_only,1,1.17187406877526,32964421720.png,agony aunt
+sheet:agony aunt,llava-1.5-7b,compound_only,2,0.18749891905773453,57658144685.png,agony aunt
+sheet:agony aunt,llava-1.5-7b,compound_only,3,-0.5625011225436651,83600499282.png,agony aunt
+sheet:agony aunt,llava-1.5-7b,compound_only,4,-0.8593761717245023,92533456778.png,agony aunt
+sheet:shrinking violet,llava-1.5-7b,original,0,-2.2031290058362103,11844321898.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,llava-1.5-7b,original,1,-1.3750043225493087,45394842176.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,llava-1.5-7b,original,2,-2.984379683256755,68016869942.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,llava-1.5-7b,original,3,-3.0625042713349515,77861539717.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,llava-1.5-7b,original,4,-3.078129605545975,97482048489.png,"This aged, rich wine is no shrinking violet with its with peppery, meaty focus and its broad yet tannic palatal impressions."
+sheet:shrinking violet,llava-1.5-7b,paraphrase,0,-1.703129269015836,11844321898.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,llava-1.5-7b,paraphrase,1,-1.3750044502796683,45394842176.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,llava-1.5-7b,paraphrase,2,-2.843754016321334,68016869942.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,llava-1.5-7b,paraphrase,3,-2.500003871681603,77861539717.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,llava-1.5-7b,paraphrase,4,-2.6562549384602683,97482048489.png,"This mature, full-bodied wine is anything but a shrinking violet, with peppery, meaty depth and broad, tannic structure on the palate."
+sheet:shrinking violet,llava-1.5-7b,sense_flip,0,-0.6562524459265902,11844321898.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,llava-1.5-7b,sense_flip,1,-0.1562525779070576,45394842176.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,llava-1.5-7b,sense_flip,2,-1.8593772001373026,68016869942.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,llava-1.5-7b,sense_flip,3,-1.1875022172111684,77861539717.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,llava-1.5-7b,sense_flip,4,-1.7031277603323502,97482048489.png,"In her garden, she noticed a shrinking violet that seemed to be suffering from the lack of sunlight."
+sheet:shrinking violet,llava-1.5-7b,compound_only,0,-0.3750009992712684,11844321898.png,shrinking violet
+sheet:shrinking violet,llava-1.5-7b,compound_only,1,0.7187490163073562,45394842176.png,shrinking violet
+sheet:shrinking violet,llava-1.5-7b,compound_only,2,-1.0000010577963465,68016869942.png,shrinking violet
+sheet:shrinking violet,llava-1.5-7b,compound_only,3,-0.07812610290133648,77861539717.png,shrinking violet
+sheet:shrinking violet,llava-1.5-7b,compound_only,4,-1.328126019153789,97482048489.png,shrinking violet
+sheet:banana republic,llava-1.5-7b,original,0,-0.6406282475252105,09384622843.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,original,1,-0.718752396770185,14331448769.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,original,2,-0.4062528076228773,42960735833.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,original,3,-1.6406270472538296,54445954523.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,original,4,-0.5781280617357147,59540059198.png,"They are a boogeyman he scares you with while he colludes with your enemies, turns your country into a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,paraphrase,0,-0.5468782562851331,09384622843.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,paraphrase,1,-0.6875024471753939,14331448769.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,paraphrase,2,-0.3906277802298277,42960735833.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,paraphrase,3,-1.4062520881088325,54445954523.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,paraphrase,4,-0.40625328145263495,59540059198.png,"They are a bogeyman he frightens you with while he cooperates with your enemies, reduces your country to a banana republic and uses the office to enrich himself."
+sheet:banana republic,llava-1.5-7b,sense_flip,0,-0.18750236076883198,09384622843.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,llava-1.5-7b,sense_flip,1,-0.26562694036477197,14331448769.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,llava-1.5-7b,sense_flip,2,0.4999981613116944,42960735833.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,llava-1.5-7b,sense_flip,3,-0.8281272948501446,54445954523.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,llava-1.5-7b,sense_flip,4,0.1562477492882799,59540059198.png,"Your fruit kingdom can become an apple empire, banana republic or strawberry theocracy, with unique development options for each."
+sheet:banana republic,llava-1.5-7b,compound_only,0,1.3906243295291745,09384622843.png,banana republic
+sheet:banana republic,llava-1.5-7b,compound_only,1,0.3281241939909165,14331448769.png,banana republic
+sheet:banana republic,llava-1.5-7b,compound_only,2,-0.14062598262343684,42960735833.png,banana republic
+sheet:banana republic,llava-1.5-7b,compound_only,3,-0.09375096633153746,54445954523.png,banana republic
+sheet:banana republic,llava-1.5-7b,compound_only,4,-0.15625080213943932,59540059198.png,banana republic
+sheet:private eye,llava-1.5-7b,original,0,-1.2343754479576106,37448041335.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,llava-1.5-7b,original,1,-1.1406262422390618,42541218123.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,llava-1.5-7b,original,2,-0.7812512868025188,66264001169.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,llava-1.5-7b,original,3,-0.3125012555159188,86990947307.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,llava-1.5-7b,original,4,-0.21875161321098346,95762945875.png,"If you want dirt, the private eye suggested, you should steal the man's garbage."
+sheet:private eye,llava-1.5-7b,paraphrase,0,-1.093750810295763,37448041335.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,llava-1.5-7b,paraphrase,1,-1.0156264447928898,42541218123.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,llava-1.5-7b,paraphrase,2,-0.8593762738191266,66264001169.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,llava-1.5-7b,paraphrase,3,-0.10937661480418015,86990947307.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,llava-1.5-7b,paraphrase,4,-0.1875020738287141,95762945875.png,"If it's dirt you want, the private eye said, you should take the man's rubbish."
+sheet:private eye,llava-1.5-7b,sense_flip,0,-0.7343768254481695,37448041335.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,llava-1.5-7b,sense_flip,1,-0.046877061312564194,42541218123.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,llava-1.5-7b,sense_flip,2,-0.25000234222471107,66264001169.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,llava-1.5-7b,sense_flip,3,0.21874788368735665,86990947307.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,llava-1.5-7b,sense_flip,4,0.28124755499992204,95762945875.png,"The actor insists on wearing contacts at all times to keep his private eye from the public gaze; paranoia, or sensible caution in the age of biometrics?"
+sheet:private eye,llava-1.5-7b,compound_only,0,-1.2343761382194813,37448041335.png,private eye
+sheet:private eye,llava-1.5-7b,compound_only,1,-0.9687510655592,42541218123.png,private eye
+sheet:private eye,llava-1.5-7b,compound_only,2,0.640623985664714,66264001169.png,private eye
+sheet:private eye,llava-1.5-7b,compound_only,3,1.29687421966063,86990947307.png,private eye
+sheet:private eye,llava-1.5-7b,compound_only,4,1.6406242738862673,95762945875.png,private eye
+sheet:pipe dream,llava-1.5-7b,original,0,-0.37500225700905787,02795863019.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,original,1,-0.34375208038882477,41486582831.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,original,2,-0.5156274315599845,57336253001.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,original,3,-1.2343771489626327,75172836336.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,original,4,0.18749800533858973,89899531949.png,"The result is that whether you sleep on your back or your side, the ultimate night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,paraphrase,0,-0.5156271140000861,02795863019.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,paraphrase,1,-0.5312519570133816,41486582831.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,paraphrase,2,-0.5468772947107752,57336253001.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,paraphrase,3,-1.1093771081475339,75172836336.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,paraphrase,4,0.03124803635123996,89899531949.png,"As a result, whether you sleep on your side or your back, a perfect night's sleep is no longer a pipe dream."
+sheet:pipe dream,llava-1.5-7b,sense_flip,0,0.14062278946019902,02795863019.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,llava-1.5-7b,sense_flip,1,0.2968727508199791,41486582831.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,llava-1.5-7b,sense_flip,2,-0.17187759810969538,57336253001.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,llava-1.5-7b,sense_flip,3,-0.7343772424324833,75172836336.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,llava-1.5-7b,sense_flip,4,0.21874745030096676,89899531949.png,"I don't smoke often, but when I do I often experience some weird things in my sleep; my latest pipe dream had me sharing a hookah with the caterpillar from Alice in Wonderland."
+sheet:pipe dream,llava-1.5-7b,compound_only,0,1.7968741794119474,02795863019.png,pipe dream
+sheet:pipe dream,llava-1.5-7b,compound_only,1,1.406249112467627,41486582831.png,pipe dream
+sheet:pipe dream,llava-1.5-7b,compound_only,2,0.7187488460374745,57336253001.png,pipe dream
+sheet:pipe dream,llava-1.5-7b,compound_only,3,0.1718737710011169,75172836336.png,pipe dream
+sheet:pipe dream,llava-1.5-7b,compound_only,4,2.4531242405344535,89899531949.png,pipe dream
+sheet:rocket science,llava-1.5-7b,original,0,-1.6562515935602775,05490541317.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,original,1,-3.1718760876353436,61309592117.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,original,2,-2.9843758132102423,66888109136.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,original,3,-1.765626411043943,83472329575.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,original,4,-2.890626342788039,89043407312.png,"This isn't rocket science: he talks about basic business skills like negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,paraphrase,0,-1.6562522873061845,05490541317.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,paraphrase,1,-2.7656267705589705,61309592117.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,paraphrase,2,-2.921876816776777,66888109136.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,paraphrase,3,-1.7500026000644482,83472329575.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,paraphrase,4,-2.8281267761468882,89043407312.png,"This is hardly rocket science: he covers basic business skills such as negotiation, time management and creativity."
+sheet:rocket science,llava-1.5-7b,sense_flip,0,-0.5625022724051831,05490541317.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,llava-1.5-7b,sense_flip,1,-1.8281275625009847,61309592117.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,llava-1.5-7b,sense_flip,2,-1.7031277890285388,66888109136.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,llava-1.5-7b,sense_flip,3,-0.9531275410610931,83472329575.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,llava-1.5-7b,sense_flip,4,-1.9062528671195018,89043407312.png,"Long before the development of modern rockets, Sir Isaac Newton described the principles of rocket science in three laws of motion."
+sheet:rocket science,llava-1.5-7b,compound_only,0,1.3593742647834688,05490541317.png,rocket science
+sheet:rocket science,llava-1.5-7b,compound_only,1,-3.312500789874143,61309592117.png,rocket science
+sheet:rocket science,llava-1.5-7b,compound_only,2,-2.265625824377423,66888109136.png,rocket science
+sheet:rocket science,llava-1.5-7b,compound_only,3,0.5781241227061074,83472329575.png,rocket science
+sheet:rocket science,llava-1.5-7b,compound_only,4,-1.9375007816514405,89043407312.png,rocket science
+sheet:nest egg,llava-1.5-7b,original,0,-0.10937765398468713,02370420010.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,llava-1.5-7b,original,1,-1.0156277926655974,18562114617.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,llava-1.5-7b,original,2,-0.07812751346565605,23144357017.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,llava-1.5-7b,original,3,0.4218726143038687,61212005778.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,llava-1.5-7b,original,4,-0.6093786652831525,62701169481.png,Some would be better off with no insurance and using the money saved to build a nest egg to see them through lean times or pay off their debt.
+sheet:nest egg,llava-1.5-7b,paraphrase,0,0.20312277352988062,02370420010.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,llava-1.5-7b,paraphrase,1,-1.0312522872431558,18562114617.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,llava-1.5-7b,paraphrase,2,0.046873019171083996,23144357017.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,llava-1.5-7b,paraphrase,3,0.24999798750686963,61212005778.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,llava-1.5-7b,paraphrase,4,-0.6875032398279473,62701169481.png,Some people would do better skipping insurance and putting the money they save into a nest egg to carry them through lean periods or clear their debts.
+sheet:nest egg,llava-1.5-7b,sense_flip,0,-0.06250307357525386,02370420010.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,llava-1.5-7b,sense_flip,1,-1.0000030311076706,18562114617.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,llava-1.5-7b,sense_flip,2,0.6874979170475797,23144357017.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,llava-1.5-7b,sense_flip,3,0.8749981786923939,61212005778.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,llava-1.5-7b,sense_flip,4,-0.9531293946816106,62701169481.png,"I climbed the tree to get a closer look, and to my surprise, I found a nest egg tucked away in the branches."
+sheet:nest egg,llava-1.5-7b,compound_only,0,2.062499288954502,02370420010.png,nest egg
+sheet:nest egg,llava-1.5-7b,compound_only,1,-0.7500009903001796,18562114617.png,nest egg
+sheet:nest egg,llava-1.5-7b,compound_only,2,1.296874258651421,23144357017.png,nest egg
+sheet:nest egg,llava-1.5-7b,compound_only,3,1.7499992709785275,61212005778.png,nest egg
+sheet:nest egg,llava-1.5-7b,compound_only,4,-2.43750095474379,62701169481.png,nest egg
+sheet:bull market,llava-1.5-7b,original,0,-1.2343783075307115,02072099056.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,llava-1.5-7b,original,1,0.34374732162432053,16206684278.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,llava-1.5-7b,original,2,-0.953127908626719,32267606120.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,llava-1.5-7b,original,3,-0.8281276907341599,52868171709.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,llava-1.5-7b,original,4,-0.0937526314203403,55188636806.png,The three year bull market in equities has certainly boosted the fortunes of these companies by increasing the value of their assets.
+sheet:bull market,llava-1.5-7b,paraphrase,0,-0.984377971969085,02072099056.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,llava-1.5-7b,paraphrase,1,0.6874977701916123,16206684278.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,llava-1.5-7b,paraphrase,2,-0.953128091870802,32267606120.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,llava-1.5-7b,paraphrase,3,-0.7656275343784067,52868171709.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,llava-1.5-7b,paraphrase,4,-2.3859928077740733e-06,55188636806.png,The equity bull market of the past three years has clearly lifted these companies' fortunes by raising the value of their assets.
+sheet:bull market,llava-1.5-7b,sense_flip,0,-1.6250015582943398,02072099056.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,llava-1.5-7b,sense_flip,1,0.24999812406037236,16206684278.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,llava-1.5-7b,sense_flip,2,-1.234376476790544,32267606120.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,llava-1.5-7b,sense_flip,3,-0.9687517464975741,52868171709.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,llava-1.5-7b,sense_flip,4,-0.3593766444056534,55188636806.png,"Desperate for a solution to her family's financial worries, she headed to the annual bull market with their prize stud in tow."
+sheet:bull market,llava-1.5-7b,compound_only,0,-3.0468758190923424,02072099056.png,bull market
+sheet:bull market,llava-1.5-7b,compound_only,1,0.6562487223010507,16206684278.png,bull market
+sheet:bull market,llava-1.5-7b,compound_only,2,-1.328126061222573,32267606120.png,bull market
+sheet:bull market,llava-1.5-7b,compound_only,3,-1.1562510314840964,52868171709.png,bull market
+sheet:bull market,llava-1.5-7b,compound_only,4,1.265624181304478,55188636806.png,bull market
+sheet:beached whale,llava-1.5-7b,original,0,-1.000003577417953,10430203037.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,llava-1.5-7b,original,1,-0.5781284519727272,29988565894.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,llava-1.5-7b,original,2,-0.43750364402872677,37685710911.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,llava-1.5-7b,original,3,-1.1093782792196514,44697847461.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,llava-1.5-7b,original,4,1.0312475901331553,67110850257.png,"One scene is the Strip, which he described as a beached whale, and the neighborhood dining scene, which is making successful efforts to adapt."
+sheet:beached whale,llava-1.5-7b,paraphrase,0,-1.3906300373678917,10430203037.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,llava-1.5-7b,paraphrase,1,-1.2187548384080351,29988565894.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,llava-1.5-7b,paraphrase,2,-0.8906306751335755,37685710911.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,llava-1.5-7b,paraphrase,3,-1.7343793189377905,44697847461.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,llava-1.5-7b,paraphrase,4,0.9062465475462105,67110850257.png,"One setting is the Strip, which he likened to a beached whale, and the local dining scene, which is working to adapt."
+sheet:beached whale,llava-1.5-7b,sense_flip,0,-1.0937540429035515,10430203037.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,llava-1.5-7b,sense_flip,1,-1.0781279200381952,29988565894.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,llava-1.5-7b,sense_flip,2,-0.2812534956873982,37685710911.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,llava-1.5-7b,sense_flip,3,-1.5937530807389813,44697847461.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,llava-1.5-7b,sense_flip,4,0.7499971104262855,67110850257.png,"Emotions flowed over the beached whale that washed up on the shores of Paraparaumu on Wednesday, and was subsequently buried yesterday."
+sheet:beached whale,llava-1.5-7b,compound_only,0,-1.8750010759363533,10430203037.png,beached whale
+sheet:beached whale,llava-1.5-7b,compound_only,1,1.5312491301275024,29988565894.png,beached whale
+sheet:beached whale,llava-1.5-7b,compound_only,2,0.5468739485425615,37685710911.png,beached whale
+sheet:beached whale,llava-1.5-7b,compound_only,3,-2.1406262324441343,44697847461.png,beached whale
+sheet:beached whale,llava-1.5-7b,compound_only,4,2.3906242206884087,67110850257.png,beached whale
+sheet:lounge lizard,llava-1.5-7b,original,0,1.2499987677186049,60914711661.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,llava-1.5-7b,original,1,-1.2031270794165856,71941017088.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,llava-1.5-7b,original,2,-0.7187517786975128,89810040757.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,llava-1.5-7b,original,3,0.2656231803714739,90408626150.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,llava-1.5-7b,original,4,0.37499828906867094,98466676612.png,"Barry was the first, an archetypal lounge lizard in his shiny suit and overpowering aftershave; I met him in my local nightclub."
+sheet:lounge lizard,llava-1.5-7b,paraphrase,0,1.781248811226206,60914711661.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,llava-1.5-7b,paraphrase,1,-0.7187522803982382,71941017088.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,llava-1.5-7b,paraphrase,2,-0.2500017976128781,89810040757.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,llava-1.5-7b,paraphrase,3,0.9687482873167959,90408626150.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,llava-1.5-7b,paraphrase,4,0.9999984604806968,98466676612.png,"Barry came first: the classic lounge lizard in a glossy suit and heavy aftershave, whom I met at my neighbourhood nightclub."
+sheet:lounge lizard,llava-1.5-7b,sense_flip,0,1.3437483109576327,60914711661.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,llava-1.5-7b,sense_flip,1,0.2656223307104071,71941017088.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,llava-1.5-7b,sense_flip,2,-0.4531274146196189,89810040757.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,llava-1.5-7b,sense_flip,3,1.4531233159020402,90408626150.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,llava-1.5-7b,sense_flip,4,0.10937204821541258,98466676612.png,Our lounge lizard likes to sit on the arm of the couch and warm his scales in a sunbeam while we watch TV.
+sheet:lounge lizard,llava-1.5-7b,compound_only,0,2.499999316477883,60914711661.png,lounge lizard
+sheet:lounge lizard,llava-1.5-7b,compound_only,1,1.531249152608769,71941017088.png,lounge lizard
+sheet:lounge lizard,llava-1.5-7b,compound_only,2,-0.0312510722604884,89810040757.png,lounge lizard
+sheet:lounge lizard,llava-1.5-7b,compound_only,3,3.1249993480494567,90408626150.png,lounge lizard
+sheet:lounge lizard,llava-1.5-7b,compound_only,4,1.0781241817556193,98466676612.png,lounge lizard
+sheet:bear market,llava-1.5-7b,original,0,-0.25000140281412087,34535041645.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,llava-1.5-7b,original,1,-0.2656265809943683,41056104334.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,llava-1.5-7b,original,2,-0.5468776097327961,81444958673.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,llava-1.5-7b,original,3,0.7656234039545851,81955291670.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,llava-1.5-7b,original,4,-0.828126682878711,99596916072.png,"Our exposure to technology, sector bets, and decision to increase equity exposure during the depth of the bear market helped position the fund to outperform."
+sheet:bear market,llava-1.5-7b,paraphrase,0,-0.5312513589862995,34535041645.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,llava-1.5-7b,paraphrase,1,-0.2500015091796257,41056104334.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,llava-1.5-7b,paraphrase,2,-0.8281272910002428,81444958673.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,llava-1.5-7b,paraphrase,3,0.6874984748359907,81955291670.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,llava-1.5-7b,paraphrase,4,-0.7656265015832524,99596916072.png,"Our technology exposure, sector bets and choice to raise equity exposure at the bottom of the bear market positioned the fund to outperform."
+sheet:bear market,llava-1.5-7b,sense_flip,0,-1.1093762874167226,34535041645.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,llava-1.5-7b,sense_flip,1,-0.45312656344134083,41056104334.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,llava-1.5-7b,sense_flip,2,-1.3906267655150764,81444958673.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,llava-1.5-7b,sense_flip,3,0.1249982197611601,81955291670.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,llava-1.5-7b,sense_flip,4,-1.4375014258122754,99596916072.png,I was shocked to have stumbled across a back-street bear market where the poor animals were caged and prodded with sticks to enrage them.
+sheet:bear market,llava-1.5-7b,compound_only,0,0.4218740745456415,34535041645.png,bear market
+sheet:bear market,llava-1.5-7b,compound_only,1,0.42187413741169166,41056104334.png,bear market
+sheet:bear market,llava-1.5-7b,compound_only,2,-2.1718759400774417,81444958673.png,bear market
+sheet:bear market,llava-1.5-7b,compound_only,3,0.5624990752340366,81955291670.png,bear market
+sheet:bear market,llava-1.5-7b,compound_only,4,-1.1250009944245214,99596916072.png,bear market
+sheet:white hat,llava-1.5-7b,original,0,-0.1250027333054966,11696820520.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,llava-1.5-7b,original,1,0.031247659006847783,12124292214.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,llava-1.5-7b,original,2,1.4374979127242185,13755461305.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,llava-1.5-7b,original,3,-0.2031277627373136,39481587509.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,llava-1.5-7b,original,4,-0.35937786494673674,50305046415.png,"We only use white hat, ethical search engine optimization techniques that will lead to long term success and unlike many SEO firms we will never use any tactics that have a risk of harming your site."
+sheet:white hat,llava-1.5-7b,paraphrase,0,0.32812313341369403,11696820520.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,llava-1.5-7b,paraphrase,1,-0.1250016673134624,12124292214.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,llava-1.5-7b,paraphrase,2,1.4062485947428236,13755461305.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,llava-1.5-7b,paraphrase,3,0.1718735316937341,39481587509.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,llava-1.5-7b,paraphrase,4,0.031248470194377376,50305046415.png,"We rely solely on ethical, white hat search engine optimization methods that build lasting success, and unlike many SEO firms we never use tactics that could damage your site."
+sheet:white hat,llava-1.5-7b,sense_flip,0,-0.2656277783693284,11696820520.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,llava-1.5-7b,sense_flip,1,-1.8593772412652854,12124292214.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,llava-1.5-7b,sense_flip,2,0.3749971647248387,13755461305.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,llava-1.5-7b,sense_flip,3,-2.2187523396933777,39481587509.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,llava-1.5-7b,sense_flip,4,-2.343752440265323,50305046415.png,"In an elegant black dress, a triple string of pearls and a white hat, she was dressed to start a new life."
+sheet:white hat,llava-1.5-7b,compound_only,0,-0.7031261341333348,11696820520.png,white hat
+sheet:white hat,llava-1.5-7b,compound_only,1,-1.3125010746716121,12124292214.png,white hat
+sheet:white hat,llava-1.5-7b,compound_only,2,1.2031240223213509,13755461305.png,white hat
+sheet:white hat,llava-1.5-7b,compound_only,3,-1.7812509900110172,39481587509.png,white hat
+sheet:white hat,llava-1.5-7b,compound_only,4,-2.0000010501512193,50305046415.png,white hat
+sheet:green fingers,llava-1.5-7b,original,0,0.3437477671333724,10027562830.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,llava-1.5-7b,original,1,1.031246860127876,38213294711.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,llava-1.5-7b,original,2,-0.03125346375136928,88406435457.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,llava-1.5-7b,original,3,-1.3593783536537813,88683770392.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,llava-1.5-7b,original,4,0.3593725076344185,92628846416.png,The toddler ran in and proudly held up a picture of a tree as her green fingers threatened to smear paint on the kitchen walls and cupboards.
+sheet:green fingers,llava-1.5-7b,paraphrase,0,0.5312475564096886,10027562830.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,llava-1.5-7b,paraphrase,1,0.9999966152029316,38213294711.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,llava-1.5-7b,paraphrase,2,-0.015628242586107177,88406435457.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,llava-1.5-7b,paraphrase,3,-1.6250037019002193,88683770392.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,llava-1.5-7b,paraphrase,4,0.343747182041124,92628846416.png,"The toddler nearly smeared paint on the kitchen walls and cupboards as she ran into the kitchen with green fingers, proudly holding up a picture of a tree."
+sheet:green fingers,llava-1.5-7b,sense_flip,0,1.593748636699729,10027562830.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,llava-1.5-7b,sense_flip,1,1.218747483363682,38213294711.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,llava-1.5-7b,sense_flip,2,0.6718728439344481,88406435457.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,llava-1.5-7b,sense_flip,3,-1.0000020671589631,88683770392.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,llava-1.5-7b,sense_flip,4,0.17187285355677062,92628846416.png,The children already have green fingers as they help out with their school's vegetable plot and enthusiastically responded to questions.
+sheet:green fingers,llava-1.5-7b,compound_only,0,2.624999277067282,10027562830.png,green fingers
+sheet:green fingers,llava-1.5-7b,compound_only,1,2.765624213041729,38213294711.png,green fingers
+sheet:green fingers,llava-1.5-7b,compound_only,2,1.2343740252551996,88406435457.png,green fingers
+sheet:green fingers,llava-1.5-7b,compound_only,3,-2.062501117990891,88683770392.png,green fingers
+sheet:green fingers,llava-1.5-7b,compound_only,4,0.4999988928489145,92628846416.png,green fingers
+sheet:devil's advocate,llava-1.5-7b,original,0,-1.2187516279585182,11847407637.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,original,1,-0.2968770630827997,45875492932.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,original,2,-1.609376888964512,77995675587.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,original,3,-1.5156263105974084,86883605636.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,original,4,-1.7031273353440355,95645261777.png,"The manga follows Hinata, who gives up his job as the Devil's advocate and abandons the afterlife to pursue his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,paraphrase,0,-1.6406266651436319,11847407637.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,paraphrase,1,-0.6875022001494777,45875492932.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,paraphrase,2,-2.031251731403408,77995675587.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,paraphrase,3,-2.0625014496892575,86883605636.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,paraphrase,4,-1.968752351756443,95645261777.png,"Hinata, the manga’s protagonist, gives up his job as the Devil’s advocate, abandoning the afterlife and pursuing his dream of opening an American diner."
+sheet:devil's advocate,llava-1.5-7b,sense_flip,0,0.03124918941721333,11847407637.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,llava-1.5-7b,sense_flip,1,0.7812489803643956,45875492932.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,llava-1.5-7b,sense_flip,2,0.14062388619231925,77995675587.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,llava-1.5-7b,sense_flip,3,0.20312415716790966,86883605636.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,llava-1.5-7b,sense_flip,4,0.26562362713553256,95645261777.png,"I do advise them on ideas for content, she said, ""and play devil's advocate to make sure that their story ideas are solid and they have a plan for a good angle and reporting."""
+sheet:devil's advocate,llava-1.5-7b,compound_only,0,-0.9843757949542002,11847407637.png,devil's advocate
+sheet:devil's advocate,llava-1.5-7b,compound_only,1,1.4999994294408552,45875492932.png,devil's advocate
+sheet:devil's advocate,llava-1.5-7b,compound_only,2,0.5781243082445258,77995675587.png,devil's advocate
+sheet:devil's advocate,llava-1.5-7b,compound_only,3,0.46874923376615385,86883605636.png,devil's advocate
+sheet:devil's advocate,llava-1.5-7b,compound_only,4,-0.06250088796031861,95645261777.png,devil's advocate
+sheet:piece of cake,llava-1.5-7b,original,0,-0.15625382787278141,04237996522.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,original,1,-1.5625021514658677,55124577858.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,original,2,0.4531222037989622,78485019666.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,original,3,-0.6406283713243646,84842839046.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,original,4,-1.562502363424656,96911519929.png,"He picked up the piece of cake and took a large bite, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,paraphrase,0,-0.2500036584430525,04237996522.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,paraphrase,1,-1.26562747466307,55124577858.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,paraphrase,2,0.343747095120559,78485019666.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,paraphrase,3,-0.6718784913415341,84842839046.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,paraphrase,4,-1.2343776606681445,96911519929.png,"He took a large bite of the piece of cake, chewing noisily."
+sheet:piece of cake,llava-1.5-7b,sense_flip,0,-0.3125049879043047,04237996522.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,llava-1.5-7b,sense_flip,1,-0.9062532250408282,55124577858.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,llava-1.5-7b,sense_flip,2,-0.18750379406690953,78485019666.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,llava-1.5-7b,sense_flip,3,-0.9218792903752941,84842839046.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,llava-1.5-7b,sense_flip,4,-1.0156283867931926,96911519929.png,"I thought the exam was going to be a piece of cake, but I was surprised by the second question."
+sheet:piece of cake,llava-1.5-7b,compound_only,0,1.4218741342418078,04237996522.png,piece of cake
+sheet:piece of cake,llava-1.5-7b,compound_only,1,-0.703125871197301,55124577858.png,piece of cake
+sheet:piece of cake,llava-1.5-7b,compound_only,2,2.23437425893923,78485019666.png,piece of cake
+sheet:piece of cake,llava-1.5-7b,compound_only,3,0.1874991342075738,84842839046.png,piece of cake
+sheet:piece of cake,llava-1.5-7b,compound_only,4,-0.8593758091010422,96911519929.png,piece of cake
+sheet:brass ring,llava-1.5-7b,original,0,-0.25000303792232614,51003386336.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,llava-1.5-7b,original,1,-0.4687536538989754,65189326623.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,llava-1.5-7b,original,2,0.7187473563091125,80706529304.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,llava-1.5-7b,original,3,-0.3750032888006949,95672336968.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,llava-1.5-7b,original,4,0.6249972332347653,96956947028.png,A composite gaming chip which includes a strong frame made of a brass ring with axial protrusions and a central aperature with notches.
+sheet:brass ring,llava-1.5-7b,paraphrase,0,-0.5781277542274914,51003386336.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,llava-1.5-7b,paraphrase,1,-0.7812536017830389,65189326623.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,llava-1.5-7b,paraphrase,2,0.4843723947746206,80706529304.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,llava-1.5-7b,paraphrase,3,-0.5625031260036017,95672336968.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,llava-1.5-7b,paraphrase,4,0.4062473369038351,96956947028.png,"A composite gaming chip is made up of a brass ring frame, axial protrusions, and a notched central aperature."
+sheet:brass ring,llava-1.5-7b,sense_flip,0,-0.9062523593716456,51003386336.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,llava-1.5-7b,sense_flip,1,-0.8437523847376127,65189326623.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,llava-1.5-7b,sense_flip,2,-0.9062528651369846,80706529304.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,llava-1.5-7b,sense_flip,3,-0.6875021617120858,95672336968.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,llava-1.5-7b,sense_flip,4,-0.7968780769373751,96956947028.png,Too many fantasy writers have tried for the brass ring and failed miserably in the attempt.
+sheet:brass ring,llava-1.5-7b,compound_only,0,-1.34375098436837,51003386336.png,brass ring
+sheet:brass ring,llava-1.5-7b,compound_only,1,-0.7812509473572185,65189326623.png,brass ring
+sheet:brass ring,llava-1.5-7b,compound_only,2,1.203124089674418,80706529304.png,brass ring
+sheet:brass ring,llava-1.5-7b,compound_only,3,-0.29687591742598585,95672336968.png,brass ring
+sheet:brass ring,llava-1.5-7b,compound_only,4,1.0156241281156113,96956947028.png,brass ring
+sheet:ghost town,llava-1.5-7b,original,0,-0.7656283204681671,08510094453.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,llava-1.5-7b,original,1,0.4999979483016048,77229322693.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,llava-1.5-7b,original,2,0.46874793089870437,81343436490.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,llava-1.5-7b,original,3,-1.4062532156042735,95676628446.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,llava-1.5-7b,original,4,-1.4218773521654349,96149834283.png,"Our wanderings had led us perilously close to the walls of the ghost town where restless spirits haunted the streets, eager to absorb the vitatlity of the living."
+sheet:ghost town,llava-1.5-7b,paraphrase,0,-0.6406276499557677,08510094453.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,llava-1.5-7b,paraphrase,1,0.3749983226151379,77229322693.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,llava-1.5-7b,paraphrase,2,0.45312341360831,81343436490.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,llava-1.5-7b,paraphrase,3,-1.312502588526602,95676628446.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,llava-1.5-7b,paraphrase,4,-1.3281269662743753,96149834283.png,"We wandered dangerously close to the walls of the ghost town, and the threat of restless spirits haunting the streets and eager to suck the life out of the living."
+sheet:ghost town,llava-1.5-7b,sense_flip,0,-0.593752284751293,08510094453.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,llava-1.5-7b,sense_flip,1,0.24999792120895492,77229322693.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,llava-1.5-7b,sense_flip,2,0.7656232652910049,81343436490.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,llava-1.5-7b,sense_flip,3,-1.0156273427589895,95676628446.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,llava-1.5-7b,sense_flip,4,-1.0000019074263768,96149834283.png,"With the mines closing down in the early 1990's it tumbled into the darkness of a small, quiet ghost town."
+sheet:ghost town,llava-1.5-7b,compound_only,0,-1.3906260375239228,08510094453.png,ghost town
+sheet:ghost town,llava-1.5-7b,compound_only,1,0.9687489678513899,77229322693.png,ghost town
+sheet:ghost town,llava-1.5-7b,compound_only,2,1.7343738648341223,81343436490.png,ghost town
+sheet:ghost town,llava-1.5-7b,compound_only,3,-2.1718760982910723,95676628446.png,ghost town
+sheet:ghost town,llava-1.5-7b,compound_only,4,-2.968750820532339,96149834283.png,ghost town
+sheet:secret santa,llava-1.5-7b,original,0,0.4062479568345907,43012219877.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,original,1,0.5156225266617689,43315095878.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,original,2,0.4687479211231036,53937857464.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,original,3,0.18749787104803062,73884284579.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,original,4,-0.4687531907399425,83896740010.png,"St Nicholas becomes a secret santa in this fun adventure, going undercover to keep an eye on the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,paraphrase,0,0.06249827692057508,43012219877.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,paraphrase,1,0.34374797015183844,43315095878.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,paraphrase,2,0.3281233311772702,53937857464.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,paraphrase,3,0.015623189448465524,73884284579.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,paraphrase,4,-0.5937526305281011,83896740010.png,"In this fun adventure, Saint Nicholas goes undercover as a secret santa to watch over the elves in his workshop."
+sheet:secret santa,llava-1.5-7b,sense_flip,0,-0.3593767854035974,43012219877.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,llava-1.5-7b,sense_flip,1,-0.07812740375461047,43315095878.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,llava-1.5-7b,sense_flip,2,-0.4218770323892329,53937857464.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,llava-1.5-7b,sense_flip,3,-0.4531267936349259,73884284579.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,llava-1.5-7b,sense_flip,4,-0.8593772983600942,83896740010.png,She got very annoyed when some wag got her a puncture repair kit as a secret santa.
+sheet:secret santa,llava-1.5-7b,compound_only,0,1.1093741498779366,43012219877.png,secret santa
+sheet:secret santa,llava-1.5-7b,compound_only,1,2.9843743963090823,43315095878.png,secret santa
+sheet:secret santa,llava-1.5-7b,compound_only,2,1.3124992069548256,53937857464.png,secret santa
+sheet:secret santa,llava-1.5-7b,compound_only,3,2.5312493325752143,73884284579.png,secret santa
+sheet:secret santa,llava-1.5-7b,compound_only,4,0.24999879164645833,83896740010.png,secret santa
+sheet:dirty word,llava-1.5-7b,original,0,-1.2343799597118696,06993539786.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,llava-1.5-7b,original,1,-1.5000043672939185,14069763077.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,llava-1.5-7b,original,2,-0.5781309870742213,24899523859.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,llava-1.5-7b,original,3,0.3124961729987241,36466202137.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,llava-1.5-7b,original,4,-0.7656306699328859,44754936991.png,"They traced the letters onto the window in mud with their fingers, forming a dirty word which they hoped would lead the others to their location."
+sheet:dirty word,llava-1.5-7b,paraphrase,0,-1.8593780790001837,06993539786.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,llava-1.5-7b,paraphrase,1,-2.2968786289376837,14069763077.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,llava-1.5-7b,paraphrase,2,-1.2031296860580554,24899523859.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,llava-1.5-7b,paraphrase,3,-0.3281280719611388,36466202137.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,llava-1.5-7b,paraphrase,4,-1.1406286619167325,44754936991.png,"As a hopeful signal to others about their whereabouts, they traced their muddy fingers along the window, spelling out a dirty word."
+sheet:dirty word,llava-1.5-7b,sense_flip,0,-1.6562521244797423,06993539786.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,llava-1.5-7b,sense_flip,1,-2.0468767958260408,14069763077.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,llava-1.5-7b,sense_flip,2,-0.9687536645218273,24899523859.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,llava-1.5-7b,sense_flip,3,0.5312482408779609,36466202137.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,llava-1.5-7b,sense_flip,4,-1.328127346979521,44754936991.png,We spend our formative years being obsessed by the city and considering suburb as a dirty word.
+sheet:dirty word,llava-1.5-7b,compound_only,0,-0.8437512010463841,06993539786.png,dirty word
+sheet:dirty word,llava-1.5-7b,compound_only,1,-0.8593761787121821,14069763077.png,dirty word
+sheet:dirty word,llava-1.5-7b,compound_only,2,0.43749880849643574,24899523859.png,dirty word
+sheet:dirty word,llava-1.5-7b,compound_only,3,1.7812491817552605,36466202137.png,dirty word
+sheet:dirty word,llava-1.5-7b,compound_only,4,-0.21875114137564466,44754936991.png,dirty word
+sheet:close shave,llava-1.5-7b,original,0,-0.2968780991199367,15095694666.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,llava-1.5-7b,original,1,1.156248293111915,36654367033.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,llava-1.5-7b,original,2,-0.2500020982952229,55410405875.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,llava-1.5-7b,original,3,1.0624979839735005,61687169887.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,llava-1.5-7b,original,4,0.04687198418006133,89483662888.png,"This kind of close shave is optimal for many men, but for others can contribute to skin irritation or a propensity for ingrown hairs."
+sheet:close shave,llava-1.5-7b,paraphrase,0,-1.2812526995031952,15095694666.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,llava-1.5-7b,paraphrase,1,1.0156236625075756,36654367033.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,llava-1.5-7b,paraphrase,2,-1.2187516219270442,55410405875.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,llava-1.5-7b,paraphrase,3,0.3749981272465135,61687169887.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,llava-1.5-7b,paraphrase,4,-0.6250022107243716,89483662888.png,"Many men aim for a close shave, but others may experience skin irritation or ingrown hairs as a result."
+sheet:close shave,llava-1.5-7b,sense_flip,0,-0.7500034090722743,15095694666.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,llava-1.5-7b,sense_flip,1,-0.4375026893951315,36654367033.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,llava-1.5-7b,sense_flip,2,-0.8437526591491142,55410405875.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,llava-1.5-7b,sense_flip,3,-0.5625031108627745,61687169887.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,llava-1.5-7b,sense_flip,4,-0.5156280870575713,89483662888.png,But Swindon had a similar close shave in the last seconds of full time as Philliskirk hit the crossbar and the game went into extra time.
+sheet:close shave,llava-1.5-7b,compound_only,0,-2.1562511240809847,15095694666.png,close shave
+sheet:close shave,llava-1.5-7b,compound_only,1,0.8437490740282207,36654367033.png,close shave
+sheet:close shave,llava-1.5-7b,compound_only,2,0.062498933198199325,55410405875.png,close shave
+sheet:close shave,llava-1.5-7b,compound_only,3,1.0468739135870955,61687169887.png,close shave
+sheet:close shave,llava-1.5-7b,compound_only,4,-1.8906260409412567,89483662888.png,close shave
+sheet:top dog,llava-1.5-7b,original,0,-0.5625022478065738,38568900802.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,llava-1.5-7b,original,1,0.0781228495905637,43207170783.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,llava-1.5-7b,original,2,-1.234376853731451,44297130521.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,llava-1.5-7b,original,3,0.7656233036044284,62040589986.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,llava-1.5-7b,original,4,-1.3437523861762024,76177115752.png,The top dog in the neighborhood seemed to be guarding the alley from passing cats all day.
+sheet:top dog,llava-1.5-7b,paraphrase,0,0.015622939385956158,38568900802.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,llava-1.5-7b,paraphrase,1,0.3124979171854072,43207170783.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,llava-1.5-7b,paraphrase,2,-0.1250018669766959,44297130521.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,llava-1.5-7b,paraphrase,3,0.7812482434149608,62040589986.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,llava-1.5-7b,paraphrase,4,-1.0312525706290394,76177115752.png,The neighborhood top dog guarded the alley all day from stray cats passing by.
+sheet:top dog,llava-1.5-7b,sense_flip,0,-1.5156263238657814,38568900802.png,We now face a future where we're no longer top dog 
+sheet:top dog,llava-1.5-7b,sense_flip,1,-0.968751950044048,43207170783.png,We now face a future where we're no longer top dog 
+sheet:top dog,llava-1.5-7b,sense_flip,2,-1.5156264814568665,44297130521.png,We now face a future where we're no longer top dog 
+sheet:top dog,llava-1.5-7b,sense_flip,3,0.12499798187308642,62040589986.png,We now face a future where we're no longer top dog 
+sheet:top dog,llava-1.5-7b,sense_flip,4,-1.0000020497282307,76177115752.png,We now face a future where we're no longer top dog 
+sheet:top dog,llava-1.5-7b,compound_only,0,0.4999990463208164,38568900802.png,top dog
+sheet:top dog,llava-1.5-7b,compound_only,1,1.5624990827814393,43207170783.png,top dog
+sheet:top dog,llava-1.5-7b,compound_only,2,0.29687389596955427,44297130521.png,top dog
+sheet:top dog,llava-1.5-7b,compound_only,3,2.249999135495706,62040589986.png,top dog
+sheet:top dog,llava-1.5-7b,compound_only,4,0.7812491950201768,76177115752.png,top dog
+sheet:eye candy,llava-1.5-7b,original,0,0.09374672807869189,00230957504.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,llava-1.5-7b,original,1,1.4999980501393715,33933826748.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,llava-1.5-7b,original,2,1.2968724617425913,67393713269.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,llava-1.5-7b,original,3,1.8906233342982723,74941070286.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,llava-1.5-7b,original,4,0.6249976480711616,77288299313.png,"There was plenty of delicious eye candy on offer at the Halloween party, and the group enjoyed eating the various themed snacks on display."
+sheet:eye candy,llava-1.5-7b,paraphrase,0,-0.15625227925562513,00230957504.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,llava-1.5-7b,paraphrase,1,2.0156238075874384,33933826748.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,llava-1.5-7b,paraphrase,2,1.640623313750428,67393713269.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,llava-1.5-7b,paraphrase,3,2.328123717836906,74941070286.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,llava-1.5-7b,paraphrase,4,0.39062305634881866,77288299313.png,The halloween party had plenty of spooky themed snacks on display. The eye candy was particularly delicious.
+sheet:eye candy,llava-1.5-7b,sense_flip,0,1.0781229358484694,00230957504.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,llava-1.5-7b,sense_flip,1,2.203123780370941,33933826748.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,llava-1.5-7b,sense_flip,2,1.7499984792884078,67393713269.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,llava-1.5-7b,sense_flip,3,1.9374984252469751,74941070286.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,llava-1.5-7b,sense_flip,4,1.9218738790625238,77288299313.png,They gave me the impression that the development team has been focusing too much on eye candy rather than actual gameplay or level design.
+sheet:eye candy,llava-1.5-7b,compound_only,0,1.4374988180206536,00230957504.png,eye candy
+sheet:eye candy,llava-1.5-7b,compound_only,1,2.859374108466387,33933826748.png,eye candy
+sheet:eye candy,llava-1.5-7b,compound_only,2,2.9531240668957075,67393713269.png,eye candy
+sheet:eye candy,llava-1.5-7b,compound_only,3,3.187498975296055,74941070286.png,eye candy
+sheet:eye candy,llava-1.5-7b,compound_only,4,2.6093741427194423,77288299313.png,eye candy
+sheet:hot potato,llava-1.5-7b,original,0,0.671873230619763,20231777670.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,llava-1.5-7b,original,1,-0.5781274264222525,31362616456.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,llava-1.5-7b,original,2,-0.2343774869660784,73009108593.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,llava-1.5-7b,original,3,-0.4218779562412607,84435539379.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,llava-1.5-7b,original,4,-0.4687532516592299,95656943243.png,"The kransky wasn't amazing, and the poached eggs were good, but the apple compote as well as the hot potato and cauliflower slaw were great."
+sheet:hot potato,llava-1.5-7b,paraphrase,0,0.4999980222843021,20231777670.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,llava-1.5-7b,paraphrase,1,-0.5468773930097228,31362616456.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,llava-1.5-7b,paraphrase,2,-0.43750225946976684,73009108593.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,llava-1.5-7b,paraphrase,3,-0.4218776108716682,84435539379.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,llava-1.5-7b,paraphrase,4,-0.6875029797894285,95656943243.png,"I thought the apple compote, cauliflower slaw and the hot potato were great, but the kransky wasn’t good and the poached eggs were just alright."
+sheet:hot potato,llava-1.5-7b,sense_flip,0,-0.12500248728514052,20231777670.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,llava-1.5-7b,sense_flip,1,-0.4218778167693067,31362616456.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,llava-1.5-7b,sense_flip,2,-0.7187525533555572,73009108593.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,llava-1.5-7b,sense_flip,3,-0.562503172633118,84435539379.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,llava-1.5-7b,sense_flip,4,-0.7031283182813794,95656943243.png,"The pipeline is set to create a human rights disaster in the region, and has become such a hot potato that the Bank has postponed the decision."
+sheet:hot potato,llava-1.5-7b,compound_only,0,1.2656239882593958,20231777670.png,hot potato
+sheet:hot potato,llava-1.5-7b,compound_only,1,-1.781251183422949,31362616456.png,hot potato
+sheet:hot potato,llava-1.5-7b,compound_only,2,0.5156237566923352,73009108593.png,hot potato
+sheet:hot potato,llava-1.5-7b,compound_only,3,-0.3906261101383137,84435539379.png,hot potato
+sheet:hot potato,llava-1.5-7b,compound_only,4,-0.4687511306586849,95656943243.png,hot potato
+sheet:black box,llava-1.5-7b,original,0,0.8124976143619982,41077897719.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,llava-1.5-7b,original,1,-0.37500457030348855,60904898706.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,llava-1.5-7b,original,2,-1.3593786522005722,73920583487.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,llava-1.5-7b,original,3,0.23437081112846414,76956198734.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,llava-1.5-7b,original,4,-0.4531284685171535,82295944756.png,The unit is encased in an attractive anodized black box that provides EMI/RFI shielding and allows for secure mounting with its threaded inserts on the bottom of its chassis.
+sheet:black box,llava-1.5-7b,paraphrase,0,0.656247857207557,41077897719.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,llava-1.5-7b,paraphrase,1,-0.6093785269981957,60904898706.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,llava-1.5-7b,paraphrase,2,-1.500003911813458,73920583487.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,llava-1.5-7b,paraphrase,3,-0.03125353820308874,76956198734.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,llava-1.5-7b,paraphrase,4,-0.5156280316163055,82295944756.png,"Engineers store the unit in an anodized black box that provides EMI/RFI shielding. This allows for secure mounting, threading inserts on the bottom of its chassis."
+sheet:black box,llava-1.5-7b,sense_flip,0,0.6406234752905675,41077897719.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,llava-1.5-7b,sense_flip,1,-1.9309927949962002e-06,60904898706.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,llava-1.5-7b,sense_flip,2,-0.4843767605980709,73920583487.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,llava-1.5-7b,sense_flip,3,0.1406227525891417,76956198734.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,llava-1.5-7b,sense_flip,4,0.20312344261731496,82295944756.png,Smart sensors are sold as black boxes despite the fact that their safety justification might require knowledge of their internal structure and development process.
+sheet:black box,llava-1.5-7b,compound_only,0,1.2968740646934904,41077897719.png,black box
+sheet:black box,llava-1.5-7b,compound_only,1,-0.6093761118025043,60904898706.png,black box
+sheet:black box,llava-1.5-7b,compound_only,2,-2.984375870263616,73920583487.png,black box
+sheet:black box,llava-1.5-7b,compound_only,3,-0.46875111413987014,76956198734.png,black box
+sheet:black box,llava-1.5-7b,compound_only,4,-0.45312611265376646,82295944756.png,black box
+sheet:acid test,llava-1.5-7b,original,0,-2.2500057223500924,02817176209.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,llava-1.5-7b,original,1,-1.6875052153073078,03133054749.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,llava-1.5-7b,original,2,-2.1093808600079385,38840705602.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,llava-1.5-7b,original,3,-1.7343780884062667,45105971201.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,llava-1.5-7b,original,4,-2.265630134954691,76398012989.png,"There are qualitative chemical physiologies, for example, the acid test for gold and the Kastle-Meyer test for the presence of blood."
+sheet:acid test,llava-1.5-7b,paraphrase,0,-1.9687541160385216,02817176209.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,llava-1.5-7b,paraphrase,1,-1.1093783521868623,03133054749.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,llava-1.5-7b,paraphrase,2,-1.9062540278194469,38840705602.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,llava-1.5-7b,paraphrase,3,-1.3750024314821339,45105971201.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,llava-1.5-7b,paraphrase,4,-2.0781286649794914,76398012989.png,The acid test for gold and the Kastle-Meyer test for blood presence are examples of qualitative chemical physiologies.
+sheet:acid test,llava-1.5-7b,sense_flip,0,-2.2656279508636956,02817176209.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,llava-1.5-7b,sense_flip,1,-1.3906284386130103,03133054749.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,llava-1.5-7b,sense_flip,2,-2.2187527667349016,38840705602.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,llava-1.5-7b,sense_flip,3,-1.6250022717136545,45105971201.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,llava-1.5-7b,sense_flip,4,-2.453127457395926,76398012989.png,"It is one thing leading the pack in January, however, another is the acid test that Sunday's trip to champions Liverpool will provide."
+sheet:acid test,llava-1.5-7b,compound_only,0,-1.4218761862950977,02817176209.png,acid test
+sheet:acid test,llava-1.5-7b,compound_only,1,-0.46875130324552217,03133054749.png,acid test
+sheet:acid test,llava-1.5-7b,compound_only,2,-2.281251218019694,38840705602.png,acid test
+sheet:acid test,llava-1.5-7b,compound_only,3,-1.3750012635251885,45105971201.png,acid test
+sheet:acid test,llava-1.5-7b,compound_only,4,-2.578126030681858,76398012989.png,acid test
+sheet:pins and needles,llava-1.5-7b,original,0,0.5312481407106411,18951355308.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,llava-1.5-7b,original,1,-0.9531275433439887,24771463968.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,llava-1.5-7b,original,2,0.18749770699601598,31343098424.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,llava-1.5-7b,original,3,-0.8593779095722169,62351469038.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,llava-1.5-7b,original,4,-1.4218774352553325,69262707128.png,"I did a sweep for stray pins and needles and packaged up the tissue paper pattern pieces, folding along my muslin adjustments with them."
+sheet:pins and needles,llava-1.5-7b,paraphrase,0,0.3749979908695913,18951355308.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,llava-1.5-7b,paraphrase,1,-0.9531276883842388,24771463968.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,llava-1.5-7b,paraphrase,2,0.10937261771469053,31343098424.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,llava-1.5-7b,paraphrase,3,-0.9218784262999513,62351469038.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,llava-1.5-7b,paraphrase,4,-1.3593774222346262,69262707128.png,"I cleaned up any stray pins and needles and packed my tissue paper pattern pieces up, taking care to fold along my muslin adjustments."
+sheet:pins and needles,llava-1.5-7b,sense_flip,0,0.09374764779646227,18951355308.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,llava-1.5-7b,sense_flip,1,-0.031252372286992625,24771463968.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,llava-1.5-7b,sense_flip,2,-0.5625030388581962,31343098424.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,llava-1.5-7b,sense_flip,3,-1.250003058643184,62351469038.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,llava-1.5-7b,sense_flip,4,-1.4843778918138533,69262707128.png,Everyone can get pins and needles but see a GP if you keep getting it or it lasts a long time.
+sheet:pins and needles,llava-1.5-7b,compound_only,0,1.7343740600984319,18951355308.png,pins and needles
+sheet:pins and needles,llava-1.5-7b,compound_only,1,1.5312490030782193,24771463968.png,pins and needles
+sheet:pins and needles,llava-1.5-7b,compound_only,2,0.9374990326084998,31343098424.png,pins and needles
+sheet:pins and needles,llava-1.5-7b,compound_only,3,-1.0937513782624713,62351469038.png,pins and needles
+sheet:pins and needles,llava-1.5-7b,compound_only,4,-0.5468762352317498,69262707128.png,pins and needles
+sheet:bun in the oven,llava-1.5-7b,original,0,-0.26562771649714634,24126898562.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,llava-1.5-7b,original,1,-1.0312535450018494,50796495623.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,llava-1.5-7b,original,2,-1.328128277930226,64309391652.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,llava-1.5-7b,original,3,-0.1875027526084878,68092803556.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,llava-1.5-7b,original,4,-0.1875027526084878,69447699784.png,Popping a stale bun in the oven for a few minutes will let you make tasty lunches for an extra day or two.
+sheet:bun in the oven,llava-1.5-7b,paraphrase,0,-0.10937830426082584,24126898562.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,llava-1.5-7b,paraphrase,1,-0.9531296053258522,50796495623.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,llava-1.5-7b,paraphrase,2,-1.1406290420030665,64309391652.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,llava-1.5-7b,paraphrase,3,-0.328127824544751,68092803556.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,llava-1.5-7b,paraphrase,4,-0.328127824544751,69447699784.png,You can extend the life of your pastries for an extra day or two by popping a stale bun in the oven for a few minutes.
+sheet:bun in the oven,llava-1.5-7b,sense_flip,0,0.7812469470387491,24126898562.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,llava-1.5-7b,sense_flip,1,-0.09375455855878911,50796495623.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,llava-1.5-7b,sense_flip,2,-1.0000046767069364,64309391652.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,llava-1.5-7b,sense_flip,3,-0.06250358919323062,68092803556.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,llava-1.5-7b,sense_flip,4,-0.06250358919323062,69447699784.png,"Regardless, Jemma has now taken to social media to show a side-on view of her bun in the oven."
+sheet:bun in the oven,llava-1.5-7b,compound_only,0,2.6718742011388166,24126898562.png,bun in the oven
+sheet:bun in the oven,llava-1.5-7b,compound_only,1,0.6406239467393391,50796495623.png,bun in the oven
+sheet:bun in the oven,llava-1.5-7b,compound_only,2,-2.8906260779912287,64309391652.png,bun in the oven
+sheet:bun in the oven,llava-1.5-7b,compound_only,3,-0.10937627306679332,68092803556.png,bun in the oven
+sheet:bun in the oven,llava-1.5-7b,compound_only,4,-0.10937627306679332,69447699784.png,bun in the oven
+sheet:silver bullet,llava-1.5-7b,original,0,-1.0156279562669646,14577105224.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,llava-1.5-7b,original,1,-0.3750029961814825,42403978271.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,llava-1.5-7b,original,2,-1.2656288331196173,44193989525.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,llava-1.5-7b,original,3,-0.8750033499952323,48187131860.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,llava-1.5-7b,original,4,-1.6093791322537712,87765926961.png,Chastel had loaded a custom made silver bullet into his gun with which he fired on the creature and killed the beast with a single shot.
+sheet:silver bullet,llava-1.5-7b,paraphrase,0,-0.7812529459350763,14577105224.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,llava-1.5-7b,paraphrase,1,-0.09375254921741316,42403978271.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,llava-1.5-7b,paraphrase,2,-1.0156282557790846,44193989525.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,llava-1.5-7b,paraphrase,3,-0.5781278806951775,48187131860.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,llava-1.5-7b,paraphrase,4,-1.500002984358165,87765926961.png,"Chastel fired his gun, killing the beast with a single shot of his custom made silver bullet."
+sheet:silver bullet,llava-1.5-7b,sense_flip,0,0.2031229288212657,14577105224.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,llava-1.5-7b,sense_flip,1,0.3437482743252396,42403978271.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,llava-1.5-7b,sense_flip,2,0.15624771362697132,44193989525.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,llava-1.5-7b,sense_flip,3,0.21874784373253675,48187131860.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,llava-1.5-7b,sense_flip,4,-0.40625269181003176,87765926961.png,Many of these approaches are simply the current wave of silver bullets that will not substantially resolve data disparity or improve data resource quality.
+sheet:silver bullet,llava-1.5-7b,compound_only,0,-0.40625133259244706,14577105224.png,silver bullet
+sheet:silver bullet,llava-1.5-7b,compound_only,1,-0.32812634035894206,42403978271.png,silver bullet
+sheet:silver bullet,llava-1.5-7b,compound_only,2,-1.0468761271625162,44193989525.png,silver bullet
+sheet:silver bullet,llava-1.5-7b,compound_only,3,-0.281251293403038,48187131860.png,silver bullet
+sheet:silver bullet,llava-1.5-7b,compound_only,4,-1.6406259347069359,87765926961.png,silver bullet
